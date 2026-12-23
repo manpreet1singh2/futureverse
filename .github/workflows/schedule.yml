@@ -1,0 +1,19 @@
+# Runs on your own computer, only by hand, only in a private repository, and only after you set the
+# repository variable FUTUREVERSE_RUNNER to "on". The local worker already does this job every 30 seconds.
+name: Health check
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+concurrency: {group: futureverse-schedule, cancel-in-progress: false}
+jobs:
+  run:
+    if: vars.FUTUREVERSE_RUNNER == 'on' && github.event.repository.private
+    runs-on: [self-hosted, futureverse]
+    timeout-minutes: 30
+    steps:
+      - name: Use the installed copy, its database and its .env
+        run: |
+          cd "$HOME/futureverse"
+          source .venv/bin/activate
+          python -m futureverse cost
+          python -m futureverse simulate
