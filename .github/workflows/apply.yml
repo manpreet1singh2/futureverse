@@ -1,0 +1,34 @@
+# Joins the pieces in updates/, checks them against updates/manifest.txt, applies the update and starts the tests.
+name: Apply update pieces
+on:
+  workflow_dispatch:
+permissions: {contents: write, actions: write}
+concurrency: {group: futureverse-update, cancel-in-progress: false}
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, glob, hashlib, lzma, os
+          total, *want = open("updates/manifest.txt").read().split()
+          parts = [open(f).read().strip() for f in sorted(glob.glob("updates/part*.txt"))]
+          got = [hashlib.sha256(p.encode()).hexdigest()[:12] for p in parts]
+          print("pieces", len(parts), "bad", [i for i, (a, b) in enumerate(zip(got, want)) if a != b])
+          assert got == want
+          s = "".join(parts)
+          data = lzma.decompress(base64.urlsafe_b64decode(s + "=" * (-len(s) % 4)))
+          assert hashlib.sha256(data).hexdigest() == total
+          open(os.environ["RUNNER_TEMP"] + "/update.patch", "wb").write(data)
+          PY
+          git rm -rq updates
+          git apply "$RUNNER_TEMP/update.patch"
+          python3 scripts/build_content.py
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Apply update"
+          git push
+          gh workflow run validate.yml --ref main
