@@ -1,7 +1,7 @@
 """Local speech (Kokoro, Apache-2.0) with a fixed voice and effect per character."""
 import json, threading
 import numpy as np, soundfile as sf
-from .config import folder
+from .config import folder, settings
 from .media import ff
 from .stories import characters
 
@@ -26,14 +26,25 @@ def engine():
         return _engine
 
 
-def speak(speaker, text, out, urgent=False):
+LANGS = {"a": "en-us", "b": "en-gb", "h": "hi"}
+
+
+def spoken(line):
+    """The words that are spoken. Subtitles always use line["text"]."""
+    lang = settings()["audio_language"]
+    return line.get(lang) or line["text"] if lang != "en" else line["text"]
+
+
+def speak(speaker, line, out, urgent=False):
     """Write a 48 kHz mono line and return its length in seconds."""
-    v = characters()[speaker]["voice"]
-    audio, rate = engine().create(text, voice=v["name"], speed=v["speed"], lang="en-gb" if v["name"][0] == "b" else "en-us")
+    c, lang = characters()[speaker], settings()["audio_language"]
+    v = c["voice_" + lang] if lang != "en" and line.get(lang) and c.get("voice_" + lang) else c["voice"]
+    text = line.get(lang) if v is not c["voice"] else line["text"]
+    audio, rate = engine().create(text, voice=v["name"], speed=v["speed"], lang=LANGS[v["name"][0]])
     loud = np.flatnonzero(np.abs(audio) > 0.01)
     audio = audio[max(0, loud[0] - 600): loud[-1] + 2400] if len(loud) else audio
     raw = out.with_suffix(".raw.wav")
     sf.write(raw, audio, rate)
-    ff("-i", raw, "-filter_complex", EFFECTS["announcer" if urgent else v["effect"]] + ",aresample=48000", "-ac", "1", out)
+    ff("-i", raw, "-filter_complex", EFFECTS["announcer" if urgent else c["voice"]["effect"]] + ",aresample=48000", "-ac", "1", out)
     raw.unlink()
     return sf.info(out).duration

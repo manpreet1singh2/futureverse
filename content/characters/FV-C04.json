@@ -13,6 +13,12 @@
   "speed": 0.96,
   "effect": null
  },
+ "voice_hi": {
+  "engine": "kokoro",
+  "name": "hf_beta",
+  "speed": 0.96,
+  "effect": null
+ },
  "subtitle_color": "#d9c3f3",
  "personality": "Exact, warm underneath, keeps secrets",
  "backstory": "Maintains the last relic that still answers.",

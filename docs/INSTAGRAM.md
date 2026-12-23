@@ -12,3 +12,5 @@ You do every sign-in, code and approval yourself. Never put a password in this p
 Every Reel is sent with Meta's `is_ai_generated` label. Meta's documentation gives both 50 and 100 posts per 24 hours, so the program asks the live limit endpoint before each post.
 
 Instagram has no private Reels. The first real publish is public.
+
+Spacing: 13 a day means one Reel about every 111 minutes. Change it in Settings (13, 10 or 5).

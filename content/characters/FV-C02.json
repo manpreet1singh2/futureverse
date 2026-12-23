@@ -13,6 +13,12 @@
   "speed": 0.98,
   "effect": null
  },
+ "voice_hi": {
+  "engine": "kokoro",
+  "name": "hm_psi",
+  "speed": 0.97,
+  "effect": null
+ },
  "subtitle_color": "#c3d8f3",
  "personality": "Calm, guarded, precise",
  "backstory": "Lost his crew in the Kestrel Fire and still keeps their schedules.",

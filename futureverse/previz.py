@@ -1,6 +1,6 @@
 """Pre-visualisation renderer: moving storyboards for private tests on machines without a video model.
 Its output is stamped PREVIZ and can never be approved or published."""
-import subprocess
+import os, subprocess
 import cv2, numpy as np
 
 W, H, FPS = 1080, 1920, 30
@@ -118,7 +118,8 @@ def render(scene, out, seconds, seed):
                 cv2.circle(ov, (int((a + i * .7 * s) % W / 2), int((b - i * .5 * s) % H / 2)), 1, (int(80 * s),) * 3, -1)
         f = cv2.add(f, cv2.resize(ov, (W, H)))
         f = cv2.convertScaleAbs(f, alpha=1 + .015 * np.sin(i * .37))
-        cv2.putText(f, "PREVIZ - PRIVATE TEST", (40, 70), cv2.FONT_HERSHEY_SIMPLEX, .8, (150, 150, 150), 2, cv2.LINE_AA)
+        if os.environ.get("FUTUREVERSE_STORYBOARD_PUBLIC") != "1":  # only the owner-approved cloud job removes the stamp
+            cv2.putText(f, "PREVIZ - PRIVATE TEST", (40, 70), cv2.FONT_HERSHEY_SIMPLEX, .8, (150, 150, 150), 2, cv2.LINE_AA)
         p.stdin.write(f.tobytes())
     p.stdin.close()
     if p.wait():

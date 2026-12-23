@@ -13,6 +13,12 @@
   "speed": 1.0,
   "effect": null
  },
+ "voice_hi": {
+  "engine": "kokoro",
+  "name": "hf_alpha",
+  "speed": 1.0,
+  "effect": null
+ },
  "subtitle_color": "#f3e3c3",
  "personality": "Patient, stubborn, dry humour",
  "backstory": "Recovers messages from dead machines. Her grandmother was the last person LATTICE spoke to.",

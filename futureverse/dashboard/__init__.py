@@ -47,7 +47,7 @@ def state():
             "worker": bool(beat and now - beat < 180), "capacity": pipeline.capacity(),
             "counts": {"made": n("reels WHERE rendered>?", day), "waiting": n("reels WHERE is_test=0 AND status='review'"), "published": n("publications WHERE state='published' AND published>?", day),
                        "failed": n("reels WHERE status='failed'"), "queue": n("reels WHERE status IN ('draft','generating')"), "ready": n("reels WHERE status='approved'")},
-            "reels": reels, "platforms": plats, "settings": {k: s[k] for k in ("posts_per_24h", "require_human_approval", "min_quality_score", "keyframe_mode", "timezone", "reserve_target")},
+            "reels": reels, "platforms": plats, "settings": {k: s[k] for k in ("audio_language", "posts_per_24h", "require_human_approval", "min_quality_score", "keyframe_mode", "timezone", "reserve_target")},
             "yt_visibility": s["platforms"]["youtube"]["visibility"],
             "hardware": json.loads(hw.read_text()) if hw.exists() else None, "gpu": gpu(), "comfy": comfy_memory(),
             "storage": {"free_gb": round(du.free / 1e9, 1), "total_gb": round(du.total / 1e9, 1), **{d: round(size(d), 2) for d in ("videos", "review", "work", "models")}},

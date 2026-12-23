@@ -13,6 +13,12 @@
   "speed": 0.94,
   "effect": "robot"
  },
+ "voice_hi": {
+  "engine": "kokoro",
+  "name": "hm_omega",
+  "speed": 0.92,
+  "effect": "robot"
+ },
  "subtitle_color": "#ffc46b",
  "personality": "Gentle, literal, evasive about the past",
  "backstory": "Built for a children's ward in 2151. Was present at the Refusal.",

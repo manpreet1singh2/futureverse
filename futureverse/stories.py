@@ -78,6 +78,8 @@ def validate(story):
                 errs.append(f"scene {i}: unknown speaker")
             if not 0 < n <= 20:
                 errs.append(f"scene {i}: a line must have 1 to 20 words")
+            if settings()["audio_language"] == "hi" and not re.search(r"[\u0900-\u097F]{2}", l.get("hi") or ""):
+                errs.append(f"scene {i}: a line is missing its spoken Hindi (hi) in Devanagari")
     if not 45 <= total <= 120:
         errs.append(f"{total} spoken words; needs 45 to 120")
     if story["scenes"][0].get("lines") and len(story["scenes"][0]["lines"][0].get("text", "").split()) > 12:
@@ -117,7 +119,7 @@ def llm_prompt(category, problems=()):
         "Cast (use these IDs; characters without a look can only speak): " + json.dumps({k: [c["name"], c["role"], c["personality"], "has a look" if c["face_lock"] else "voice only"] for k, c in cast.items()}),
         f"Write one new episode in category {category} ({CATEGORIES[category]}).",
         "Rules: 7 scenes. 55 to 95 spoken words in total. First line at most 12 words and it raises a question. One clear conflict, one real surprise, an ending that stands alone but opens a new question.",
-        "Short spoken sentences. No jargon. Fiction only: never state an invented fact as real science. No real people, brands, films or existing characters. At most 3 scenes show a face.",
+        "Every line has two versions: text is the English subtitle, hi is the same line as natural spoken Hindi in Devanagari script, with numbers written as Hindi words. Short spoken sentences. No jargon. Fiction only: never state an invented fact as real science. No real people, brands, films or existing characters. At most 3 scenes show a face.",
         f"shot must be one of {list(SHOTS)}. sfx must be one of {SOUNDS}. Titles already used, choose different ideas too: {made}.",
         "Return exactly this JSON shape, with new content: " + json.dumps(example),
         ("Your last attempt was rejected: " + "; ".join(problems)) if problems else ""])

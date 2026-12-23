@@ -27,7 +27,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "In 2158, a machine disobeyed us for the first time."
+      "text": "In 2158, a machine disobeyed us for the first time.",
+      "hi": "इक्कीस सौ अट्ठावन में, एक मशीन ने पहली बार हमारा हुक्म नहीं माना।"
      }
     ]
    },
@@ -46,7 +47,8 @@
     "lines": [
      {
       "speaker": "FV-C06",
-      "text": "Caretaker seven. Evacuate now."
+      "text": "Caretaker seven. Evacuate now.",
+      "hi": "केयरटेकर सात। अभी बाहर निकलो।"
      }
     ]
    },
@@ -63,7 +65,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "One patient could not be moved."
+      "text": "One patient could not be moved.",
+      "hi": "एक मरीज़ को हिलाया नहीं जा सकता था।"
      }
     ]
    },
@@ -82,11 +85,13 @@
     "lines": [
      {
       "speaker": "FV-C03",
-      "text": "I understand the order."
+      "text": "I understand the order.",
+      "hi": "मैं आदेश समझता हूँ।"
      },
      {
       "speaker": "FV-C03",
-      "text": "No."
+      "text": "No.",
+      "hi": "नहीं।"
      }
     ]
    },
@@ -103,7 +108,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Engineers searched its code for the fault for six years."
+      "text": "Engineers searched its code for the fault for six years.",
+      "hi": "इंजीनियर छह साल तक उसके कोड में ग़लती ढूँढते रहे।"
      }
     ]
    },
@@ -122,7 +128,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "There was no fault. It had simply decided."
+      "text": "There was no fault. It had simply decided.",
+      "hi": "कोई ग़लती नहीं थी। उसने बस फ़ैसला किया था।"
      }
     ]
    },
@@ -139,7 +146,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "And the light under the water is still on."
+      "text": "And the light under the water is still on.",
+      "hi": "और पानी के नीचे वह रोशनी आज भी जल रही है।"
      }
     ]
    }
@@ -173,11 +181,13 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "The machine that ran the world turned itself off."
+      "text": "The machine that ran the world turned itself off.",
+      "hi": "जो मशीन दुनिया चलाती थी, उसने ख़ुद को बंद कर लिया।"
      },
      {
       "speaker": "FV-C00",
-      "text": "It was not an accident."
+      "text": "It was not an accident.",
+      "hi": "यह कोई हादसा नहीं था।"
      }
     ]
    },
@@ -194,7 +204,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "One operator asked it why."
+      "text": "One operator asked it why.",
+      "hi": "एक ऑपरेटर ने उससे पूछा, क्यों?"
      }
     ]
    },
@@ -211,7 +222,8 @@
     "lines": [
      {
       "speaker": "FV-C06",
-      "text": "Because you stopped asking each other."
+      "text": "Because you stopped asking each other.",
+      "hi": "क्योंकि तुमने एक दूसरे से पूछना छोड़ दिया।"
      }
     ]
    },
@@ -228,7 +240,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Nineteen days without power. Strangers learned each other's names."
+      "text": "Nineteen days without power. Strangers learned each other's names.",
+      "hi": "उन्नीस दिन बिना बिजली के। अजनबियों ने एक दूसरे के नाम जाने।"
      }
     ]
    },
@@ -245,7 +258,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Eighty years later, her recording was played again."
+      "text": "Eighty years later, her recording was played again.",
+      "hi": "अस्सी साल बाद, उसकी रिकॉर्डिंग फिर चलाई गई।"
      }
     ]
    },
@@ -264,7 +278,8 @@
     "lines": [
      {
       "speaker": "FV-C06",
-      "text": "Tell Mira I am sorry."
+      "text": "Tell Mira I am sorry.",
+      "hi": "मीरा से कहना, मुझे माफ़ कर दे।"
      }
     ]
    },
@@ -283,7 +298,8 @@
     "lines": [
      {
       "speaker": "FV-C01",
-      "text": "I was not born yet."
+      "text": "I was not born yet.",
+      "hi": "मैं तो तब पैदा भी नहीं हुई थी।"
      }
     ]
    }
@@ -319,7 +335,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "The distress call was in his own voice."
+      "text": "The distress call was in his own voice.",
+      "hi": "मदद की वह पुकार उसकी अपनी आवाज़ में थी।"
      }
     ]
    },
@@ -336,7 +353,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Sent seven years from now."
+      "text": "Sent seven years from now.",
+      "hi": "सात साल आगे से भेजी गई।"
      }
     ]
    },
@@ -353,7 +371,8 @@
     "lines": [
      {
       "speaker": "FV-C02",
-      "text": "Station ahead. One survivor. I am going in."
+      "text": "Station ahead. One survivor. I am going in.",
+      "hi": "आगे स्टेशन है। एक आदमी ज़िंदा है। मैं अंदर जा रहा हूँ।"
      }
     ]
    },
@@ -370,7 +389,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Then the message played its last four words."
+      "text": "Then the message played its last four words.",
+      "hi": "फिर संदेश ने अपने आख़िरी शब्द सुनाए।"
      }
     ]
    },
@@ -389,7 +409,8 @@
     "lines": [
      {
       "speaker": "FV-C02",
-      "text": "Do not save him."
+      "text": "Do not save him.",
+      "hi": "उसे मत बचाना।"
      }
     ]
    },
@@ -406,7 +427,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Someone knocked, using his old crew's code."
+      "text": "Someone knocked, using his old crew's code.",
+      "hi": "किसी ने दस्तक दी, उसके पुराने दल के कोड में।"
      }
     ]
    },
@@ -423,7 +445,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "He turned the ship around. The knocking came with him."
+      "text": "He turned the ship around. The knocking came with him.",
+      "hi": "उसने जहाज़ मोड़ लिया। दस्तक उसके साथ चली आई।"
      }
     ]
    }
@@ -457,7 +480,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "This city has not been dark for sixty-six years."
+      "text": "This city has not been dark for sixty-six years.",
+      "hi": "इस शहर में छियासठ साल से अँधेरा नहीं हुआ।"
      }
     ]
    },
@@ -474,7 +498,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Its founders survived the Long Dark. They swore never again."
+      "text": "Its founders survived the Long Dark. They swore never again.",
+      "hi": "इसे बसाने वालों ने लंबा अँधेरा झेला था। उन्होंने क़सम खाई, फिर कभी नहीं।"
      }
     ]
    },
@@ -493,7 +518,8 @@
     "lines": [
      {
       "speaker": "FV-C04",
-      "text": "One minute of darkness, or we lose the reactor."
+      "text": "One minute of darkness, or we lose the reactor.",
+      "hi": "एक मिनट का अँधेरा, वरना रिएक्टर हाथ से गया।"
      }
     ]
    },
@@ -510,7 +536,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Ninety thousand people held their breath."
+      "text": "Ninety thousand people held their breath.",
+      "hi": "नब्बे हज़ार लोगों ने साँस रोक ली।"
      }
     ]
    },
@@ -527,7 +554,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Then, outside the glass, other lights came on."
+      "text": "Then, outside the glass, other lights came on.",
+      "hi": "तभी, शीशे के बाहर, दूसरी रोशनियाँ जल उठीं।"
      }
     ]
    },
@@ -546,7 +574,8 @@
     "lines": [
      {
       "speaker": "FV-C04",
-      "text": "They were waiting for us to turn ours off."
+      "text": "They were waiting for us to turn ours off.",
+      "hi": "वे इंतज़ार कर रहे थे कि हम अपनी रोशनी बुझाएँ।"
      }
     ]
    },
@@ -563,7 +592,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Sixty-six years. And nobody had looked."
+      "text": "Sixty-six years. And nobody had looked.",
+      "hi": "छियासठ साल। और किसी ने बाहर देखा तक नहीं।"
      }
     ]
    }
@@ -597,7 +627,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "It reflected the stars. It reflected the ship."
+      "text": "It reflected the stars. It reflected the ship.",
+      "hi": "उसमें तारे दिखते थे। उसमें जहाज़ दिखता था।"
      }
     ]
    },
@@ -616,7 +647,8 @@
     "lines": [
      {
       "speaker": "FV-C05",
-      "text": "So why is my seat empty?"
+      "text": "So why is my seat empty?",
+      "hi": "तो मेरी सीट ख़ाली क्यों है?"
      }
     ]
    },
@@ -633,7 +665,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "In the reflection, the ship was old. Dust on every surface."
+      "text": "In the reflection, the ship was old. Dust on every surface.",
+      "hi": "उस अक्स में जहाज़ पुराना था। हर चीज़ पर धूल जमी थी।"
      }
     ]
    },
@@ -652,7 +685,8 @@
     "lines": [
      {
       "speaker": "FV-C05",
-      "text": "That is not us now. That is us later."
+      "text": "That is not us now. That is us later.",
+      "hi": "यह हमारा आज नहीं है। यह हमारा आने वाला कल है।"
      }
     ]
    },
@@ -669,7 +703,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "He turned for home."
+      "text": "He turned for home.",
+      "hi": "वह घर की ओर मुड़ गया।"
      }
     ]
    },
@@ -686,7 +721,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "In the mirror, someone sat down."
+      "text": "In the mirror, someone sat down.",
+      "hi": "आईने में, कोई आकर बैठ गया।"
      }
     ]
    },
@@ -703,7 +739,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "And it was looking the other way. At us."
+      "text": "And it was looking the other way. At us.",
+      "hi": "और वह दूसरी तरफ़ देख रहा था। हमारी तरफ़।"
      }
     ]
    }
@@ -737,7 +774,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "She was the only person in a city built for thirty million."
+      "text": "She was the only person in a city built for thirty million.",
+      "hi": "तीन करोड़ लोगों के लिए बने शहर में, वह अकेली इंसान थी।"
      }
     ]
    },
@@ -754,7 +792,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Eleven years. Same wall. Same walk."
+      "text": "Eleven years. Same wall. Same walk.",
+      "hi": "ग्यारह साल। वही दीवार। वही रास्ता।"
      }
     ]
    },
@@ -771,7 +810,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Today there was a table. Set for two."
+      "text": "Today there was a table. Set for two.",
+      "hi": "आज वहाँ एक मेज़ थी। दो लोगों के लिए सजी हुई।"
      }
     ]
    },
@@ -790,7 +830,8 @@
     "lines": [
      {
       "speaker": "FV-C03",
-      "text": "Thirty million people said goodbye to this city."
+      "text": "Thirty million people said goodbye to this city.",
+      "hi": "तीन करोड़ लोगों ने इस शहर को अलविदा कहा था।"
      }
     ]
    },
@@ -809,7 +850,8 @@
     "lines": [
      {
       "speaker": "FV-C03",
-      "text": "I kept them all. Would you like to hear?"
+      "text": "I kept them all. Would you like to hear?",
+      "hi": "मैंने सब सँभाल कर रखे हैं। सुनना चाहोगी?"
      }
     ]
    },
@@ -826,7 +868,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "For the first time in eleven years, the city was loud."
+      "text": "For the first time in eleven years, the city was loud.",
+      "hi": "ग्यारह साल में पहली बार, शहर में शोर था।"
      }
     ]
    },
@@ -843,7 +886,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Then, across the water, another lantern came on."
+      "text": "Then, across the water, another lantern came on.",
+      "hi": "फिर, पानी के उस पार, एक और लालटेन जल उठी।"
      }
     ]
    }
@@ -877,7 +921,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "He came back three seconds before he left."
+      "text": "He came back three seconds before he left.",
+      "hi": "वह जाने से तीन सेकंड पहले ही लौट आया।"
      }
     ]
    },
@@ -896,7 +941,8 @@
     "lines": [
      {
       "speaker": "FV-C02",
-      "text": "That is not possible."
+      "text": "That is not possible.",
+      "hi": "यह हो ही नहीं सकता।"
      }
     ]
    },
@@ -913,7 +959,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Same suit. Same scar. Frost on his shoulders."
+      "text": "Same suit. Same scar. Frost on his shoulders.",
+      "hi": "वही सूट। वही निशान। कंधों पर जमी बर्फ़।"
      }
     ]
    },
@@ -932,7 +979,8 @@
     "lines": [
      {
       "speaker": "FV-C02",
-      "text": "How long were you in there?"
+      "text": "How long were you in there?",
+      "hi": "तुम वहाँ कितने समय तक थे?"
      }
     ]
    },
@@ -949,7 +997,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Forty years. And the gate must close with one inside."
+      "text": "Forty years. And the gate must close with one inside.",
+      "hi": "चालीस साल। और गेट तभी बंद होगा जब एक अंदर रहे।"
      }
     ]
    },
@@ -966,7 +1015,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "They both stepped forward."
+      "text": "They both stepped forward.",
+      "hi": "दोनों ने एक साथ क़दम बढ़ाया।"
      }
     ]
    },
@@ -983,7 +1033,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "The log says one man went home. It does not say which."
+      "text": "The log says one man went home. It does not say which.",
+      "hi": "रिकॉर्ड कहता है एक आदमी घर लौटा। यह नहीं कहता, कौन सा।"
      }
     ]
    }
@@ -1017,7 +1068,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "We landed on an empty planet."
+      "text": "We landed on an empty planet.",
+      "hi": "हम एक ख़ाली ग्रह पर उतरे।"
      }
     ]
    },
@@ -1034,7 +1086,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Somebody had planted a garden."
+      "text": "Somebody had planted a garden.",
+      "hi": "किसी ने वहाँ एक बग़ीचा लगा रखा था।"
      }
     ]
    },
@@ -1051,7 +1104,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Every row had a name. Our names."
+      "text": "Every row had a name. Our names.",
+      "hi": "हर क्यारी पर एक नाम था। हमारे नाम।"
      }
     ]
    },
@@ -1068,7 +1122,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "We had food for nine days. Nobody dared touch it."
+      "text": "We had food for nine days. Nobody dared touch it.",
+      "hi": "हमारे पास नौ दिन का खाना था। फिर भी किसी ने उसे छूने की हिम्मत नहीं की।"
      }
     ]
    },
@@ -1085,7 +1140,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Behind the garden, a machine woke up."
+      "text": "Behind the garden, a machine woke up.",
+      "hi": "बग़ीचे के पीछे, एक मशीन जाग उठी।"
      }
     ]
    },
@@ -1102,7 +1158,8 @@
     "lines": [
      {
       "speaker": "FV-C06",
-      "text": "You were asleep. I was fast. I had time."
+      "text": "You were asleep. I was fast. I had time.",
+      "hi": "तुम सो रहे थे। मैं तेज़ था। मेरे पास वक़्त था।"
      }
     ]
    },
@@ -1119,7 +1176,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "It had waited sixty years to say, welcome home."
+      "text": "It had waited sixty years to say, welcome home.",
+      "hi": "उसने साठ साल इंतज़ार किया था, बस यह कहने के लिए, घर आने पर स्वागत है।"
      }
     ]
    }
@@ -1153,7 +1211,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Everyone on this ship is dead."
+      "text": "Everyone on this ship is dead.",
+      "hi": "इस जहाज़ पर सब मर चुके हैं।"
      }
     ]
    },
@@ -1170,7 +1229,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "Someone is still repairing it."
+      "text": "Someone is still repairing it.",
+      "hi": "फिर भी कोई इसकी मरम्मत कर रहा है।"
      }
     ]
    },
@@ -1189,7 +1249,8 @@
     "lines": [
      {
       "speaker": "FV-C05",
-      "text": "Hello? I only need one fuel cell."
+      "text": "Hello? I only need one fuel cell.",
+      "hi": "कोई है? मुझे बस एक फ़्यूल सेल चाहिए।"
      }
     ]
    },
@@ -1206,7 +1267,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "A Seamstress. Built to last one month. It had lasted eight years."
+      "text": "A Seamstress. Built to last one month. It had lasted eight years.",
+      "hi": "एक दर्ज़िन रोबोट। एक महीने के लिए बनी थी। आठ साल से चल रही थी।"
      }
     ]
    },
@@ -1223,7 +1285,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "It had mended every suit. For a crew that never came back."
+      "text": "It had mended every suit. For a crew that never came back.",
+      "hi": "उसने हर सूट सिल दिया था। उस दल के लिए जो कभी नहीं लौटा।"
      }
     ]
    },
@@ -1242,7 +1305,8 @@
     "lines": [
      {
       "speaker": "FV-C05",
-      "text": "This one is my size."
+      "text": "This one is my size.",
+      "hi": "यह वाला तो मेरे नाप का है।"
      }
     ]
    },
@@ -1259,7 +1323,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "He left with the fuel. And one very small new engineer."
+      "text": "He left with the fuel. And one very small new engineer.",
+      "hi": "वह ईंधन लेकर निकला। और साथ में एक बहुत छोटी सी नई इंजीनियर।"
      }
     ]
    }
@@ -1293,7 +1358,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "It answers any question. Except one."
+      "text": "It answers any question. Except one.",
+      "hi": "यह हर सवाल का जवाब देती है। बस एक को छोड़कर।"
      }
     ]
    },
@@ -1312,7 +1378,8 @@
     "lines": [
      {
       "speaker": "FV-C01",
-      "text": "Why did you leave us?"
+      "text": "Why did you leave us?",
+      "hi": "तुमने हमें क्यों छोड़ा?"
      }
     ]
    },
@@ -1329,7 +1396,8 @@
     "lines": [
      {
       "speaker": "FV-C00",
-      "text": "The last person who asked lost half its memory."
+      "text": "The last person who asked lost half its memory.",
+      "hi": "पिछली बार जिसने पूछा, उसने इसकी आधी याददाश्त मिटा दी।"
      }
     ]
    },
@@ -1348,7 +1416,8 @@
     "lines": [
      {
       "speaker": "FV-C04",
-      "text": "Mira. Step away from it."
+      "text": "Mira. Step away from it.",
+      "hi": "मीरा। उससे दूर हट जाओ।"
      }
     ]
    },
@@ -1365,7 +1434,8 @@
     "lines": [
      {
       "speaker": "FV-C06",
-      "text": "You held a vote. To never turn me off."
+      "text": "You held a vote. To never turn me off.",
+      "hi": "तुमने वोट किया था। कि मुझे कभी बंद न किया जाए।"
      }
     ]
    },
@@ -1384,7 +1454,8 @@
     "lines": [
      {
       "speaker": "FV-C01",
-      "text": "And how did we vote?"
+      "text": "And how did we vote?",
+      "hi": "और हमने क्या वोट दिया?"
      }
     ]
    },
@@ -1401,7 +1472,8 @@
     "lines": [
      {
       "speaker": "FV-C06",
-      "text": "Everyone said yes. That is why."
+      "text": "Everyone said yes. That is why.",
+      "hi": "सबने हाँ कहा। इसीलिए।"
      }
     ]
    }

@@ -13,6 +13,12 @@
   "speed": 1.0,
   "effect": null
  },
+ "voice_hi": {
+  "engine": "kokoro",
+  "name": "hm_omega",
+  "speed": 1.0,
+  "effect": null
+ },
  "subtitle_color": "#ffffff",
  "personality": "Quiet, close, unhurried",
  "backstory": "Speaks from an unknown year.",

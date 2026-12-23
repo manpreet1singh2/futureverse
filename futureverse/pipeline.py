@@ -3,6 +3,7 @@ import json, os, random, shutil, time
 from contextlib import contextmanager
 from . import comfy, db, editing, identity, previz, quality, stories
 from .config import folder, home, settings
+from .media import probe
 from .publisher import sha
 from .security import logger
 
@@ -109,7 +110,8 @@ def render(rid, backend=None):
             for i, (scene, p) in enumerate(zip(r["story"]["scenes"], pl["scenes"])):
                 clip = work / f"scene_{i}.mp4"
                 row = db.one("SELECT * FROM scenes WHERE reel_id=? AND idx=?", rid, i)
-                if row["status"] != "done" or not clip.exists():
+                stale = clip.exists() and row["status"] == "done" and probe(clip)["duration"] < p["dur"] - 0.25  # speech got longer
+                if row["status"] != "done" or not clip.exists() or stale:
                     if (db.get("emergency_stop")):
                         raise RuntimeError("Emergency stop")
                     row["seed"] = row["seed"] or random.randrange(1, 2**31)
@@ -124,7 +126,7 @@ def render(rid, backend=None):
                 clips.append(clip)
             out = folder("videos") / f"{rid}.mp4"
             tmp = work / "final.mp4"
-            _, cover = editing.assemble(r["story"], pl, clips, work, tmp, r["episode_no"])
+            _, cover = editing.assemble(r["story"], pl, clips, work, tmp, abs(r["episode_no"]))
             q = quality.evaluate(r, pl, work, tmp, {"needed": needed, "worst": worst})
             q["render_seconds"] = round(time.time() - t0)
             good = q["passed"] or (backend == "previz" and len(q["gates"]) == 1 and q["score"] >= settings()["min_quality_score"])

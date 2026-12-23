@@ -9,3 +9,6 @@
 - **After ten seed episodes, a local language model writes the stories.** Quality is lower than the hand-written ones. It is checked for structure and originality, not for taste.
 - **Posting ten near-identical formats a day can hurt reach or monetisation.** Both platforms act against repetitive mass-produced content. Five strong films are safer.
 - The cost figure covers this program only. It cannot see charges made elsewhere.
+- **Hindi audio uses four voices.** The free voice model has only four Hindi voices, so some characters share a voice at a different speed, and the robot and LATTICE are told apart by their effects. Hindi pronunciation was not checked by ear in the build environment: listen to a test film before publishing.
+- **Subtitles and captions are English while the audio is Hindi.** Subtitle timing follows each spoken Hindi line, not individual words.
+- **13 Reels a day is a ceiling, not a promise.** The scheduler allows one about every 111 minutes, but it only posts films that exist, passed checks and were approved.

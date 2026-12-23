@@ -16,8 +16,8 @@ def plan(story, folder):
     for i, s in enumerate(story["scenes"]):
         at, lines = LEAD, []
         for j, l in enumerate(s["lines"]):
-            p = folder / f"voice_{i}_{j}.wav"
-            d = sf.info(p).duration if p.exists() else voice.speak(l["speaker"], l["text"], p, l.get("urgent", False))
+            p = folder / f"voice_{settings()['audio_language']}_{i}_{j}.wav"
+            d = sf.info(p).duration if p.exists() else voice.speak(l["speaker"], l, p, l.get("urgent", False))
             lines.append({**l, "file": p.name, "start": t + at, "end": t + at + d}); at += d + GAP
         dur = max(minimum, at - GAP + TAIL) + (END if i == len(story["scenes"]) - 1 else 0)
         dur = round(dur * 30) / 30

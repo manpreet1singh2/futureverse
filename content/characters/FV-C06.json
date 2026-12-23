@@ -13,6 +13,12 @@
   "speed": 0.95,
   "effect": "radio"
  },
+ "voice_hi": {
+  "engine": "kokoro",
+  "name": "hf_beta",
+  "speed": 0.94,
+  "effect": "radio"
+ },
  "subtitle_color": "#8fd0ff",
  "personality": "Courteous, brief, never explains itself",
  "backstory": "Kept humanity alive for 23 years, then stopped.",

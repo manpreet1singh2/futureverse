@@ -125,3 +125,9 @@ def test_no_secrets_in_repository():
     for f in ROOT.rglob("*"):
         if f.is_file() and not {".git", "data", ".venv"} & set(f.parts) and f.suffix in (".py", ".json", ".md", ".yml", ".txt", ".js", ".html", ".example", ""):
             assert not pat.search(f.read_text(errors="ignore")), f
+
+
+def test_sound_mix_accepts_any_seed_a_test_film_can_have():
+    from futureverse import sound
+    assert sound.drone(2, abs(-3)).shape == (96000,) and sound.effect("rain", 2, 3).any()
+    assert "abs(r[\"episode_no\"])" in (ROOT / "futureverse/pipeline.py").read_text()

@@ -46,4 +46,6 @@ scripts/install_mac_service.sh    # optional: start the worker at login
 
 Going live: [Instagram](docs/INSTAGRAM.md), [YouTube](docs/YOUTUBE.md), then `python -m futureverse check-accounts`, then switch each platform on in Settings.
 
+Posting without your computer (storyboard films only): [GitHub posting](docs/CLOUD.md).
+
 More: [recovery](docs/RECOVERY.md), [licences](docs/LICENCES.md), [limits](docs/LIMITATIONS.md), [GitHub and secrets](docs/GITHUB.md).

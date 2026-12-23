@@ -1,6 +1,8 @@
 """Source of the universe bible, characters and seed episodes. Writes content/*.json."""
-import json
+import json, sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+from hindi_lines import HI
 C = Path(__file__).resolve().parent.parent / "content"
 
 universe = {
@@ -30,9 +32,13 @@ universe = {
  "style": "photorealistic live-action science-fiction film still, physically plausible, natural skin texture, practical lighting, volumetric haze, deep black and steel grey and cold blue palette with small warm amber highlights, fine film grain, anamorphic lens character",
  "negative": "cartoon, anime, illustration, 3d render, plastic skin, waxy face, extra fingers, deformed hands, distorted eyes, text, watermark, logo, oversaturated, flicker, morphing"}
 
+HV = {"FV-C00": ("hm_omega", 1.0), "FV-C01": ("hf_alpha", 1.0), "FV-C02": ("hm_psi", 0.97), "FV-C03": ("hm_omega", 0.92), "FV-C04": ("hf_beta", 0.96), "FV-C05": ("hm_psi", 1.07), "FV-C06": ("hf_beta", 0.94)}
+
+
 def ch(i, name, age, role, look, wear, voice, speed, fx, person, back, rel, human=True, color="#dfe7ee"):
     return {"id": i, "name": name, "adult": True, "human": human, "age_appearance": age, "role": role,
             "face_lock": look, "wardrobe_lock": wear, "voice": {"engine": "kokoro", "name": voice, "speed": speed, "effect": fx},
+            "voice_hi": {"engine": "kokoro", "name": HV[i][0], "speed": HV[i][1], "effect": fx},
             "subtitle_color": color, "personality": person, "backstory": back, "relationships": rel,
             "references": {k: f"characters/{i}/{k}.png" for k in ("master", "front", "profile", "full_body", "wardrobe", "expression")} if look else {},
             "consistency_rules": ["Use face_lock and wardrobe_lock word for word in every prompt.", "Start every face shot from the approved master image.",
@@ -56,7 +62,7 @@ chars = [
 N, M, I, O, S, K, L = "FV-C00", "FV-C01", "FV-C02", "FV-C03", "FV-C04", "FV-C05", "FV-C06"
 def sc(shot, visual, move, action, light, weather, face, sfx, who, *lines):
     return {"shot": shot, "visual": visual, "camera": move, "action": action, "lighting": light, "weather": weather, "expression": face,
-            "sfx": sfx, "characters": who, "lines": [{"speaker": a, "text": b} for a, b in lines]}
+            "sfx": sfx, "characters": who, "lines": [{"speaker": a, "text": b, "hi": HI[b]} for a, b in lines]}
 
 def ep(title, cat, premise, hook, conflict, stakes, twist, ending, nxt, tags, *scenes):
     return dict(title=title, category=cat, premise=premise, hook=hook, conflict=conflict, stakes=stakes, twist=twist,

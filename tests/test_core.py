@@ -1,4 +1,4 @@
-import json, sqlite3, time
+import json, re, sqlite3, time
 import pytest
 from futureverse import costguard, db, instagram, net, publisher, scheduler, security, simulate, stories, youtube
 from futureverse.config import ROOT, save_local
@@ -47,8 +47,19 @@ def test_characters_are_adults_with_full_profiles():
         assert c["adult"] and c["voice"]["name"] and c["id"]
         if c["human"]: assert c["age_appearance"] >= 18
         if c["face_lock"]: assert set(c["references"]) == {"master", "front", "profile", "full_body", "wardrobe", "expression"}
-    voices = [c["voice"]["name"] for c in cast.values()]
-    assert len(set(voices)) == len(voices)
+    for key in ("voice", "voice_hi"):
+        voices = [(c[key]["name"], c[key]["speed"], c[key]["effect"]) for c in cast.values()]
+        assert len(set(voices)) == len(voices)
+    assert all(c["voice_hi"]["name"][0] == "h" for c in cast.values())
+
+
+def test_hindi_is_spoken_and_english_is_shown():
+    from futureverse import editing, voice
+    line = SEEDS[0]["scenes"][0]["lines"][0]
+    assert re.search(r"[\u0900-\u097F]", voice.spoken(line)) and not re.search(r"[\u0900-\u097F]", line["text"])
+    assert all(re.search(r"[\u0900-\u097F]{2}", l["hi"]) for s in SEEDS for x in s["scenes"] for l in x["lines"])
+    bad = json.loads(json.dumps(SEEDS[0])); del bad["scenes"][0]["lines"][0]["hi"]
+    assert any("Hindi" in e for e in stories.validate(bad))
 
 
 def test_locked_look_is_in_the_prompt_word_for_word():
@@ -96,7 +107,7 @@ def fake_ig(mp, publish, status="FINISHED"):
         mp.setattr(instagram, k, v)
 
 
-@pytest.mark.parametrize("n,gap", [(10, 8640), (5, 17280)])
+@pytest.mark.parametrize("n,gap", [(13, 86400 / 13), (10, 8640), (5, 17280)])
 def test_next_slot_follows_last_success(n, gap):
     save_local({"posts_per_24h": n}); r = live()[0]; now = time.time()
     db.run("INSERT INTO publications(id,reel_id,platform,state,published) VALUES('a',?,'instagram','published',?)", r, now - 100)
@@ -174,3 +185,30 @@ def test_official_labels_are_sent(monkeypatch, private_home):
 
 def test_three_day_rehearsal():
     r = simulate.run(5, 2); assert r["passed"], r
+
+
+# ---- cloud posting (GitHub Actions)
+def cloud_env(mp, posts, limit=(0, 50)):
+    from futureverse import cloud
+    mp.setenv("FUTUREVERSE_CLOUD", "on"); mp.setenv("IG_USER_ID", "1"); mp.setenv("IG_ACCESS_TOKEN", "t" * 12)
+    mp.setattr(cloud, "account_posts", lambda: posts); mp.setattr(instagram, "limit", lambda: limit)
+    return cloud
+
+
+def test_cloud_posts_the_next_unposted_episode_and_never_repeats(monkeypatch):
+    now = time.time()
+    c = cloud_env(monkeypatch, [])
+    assert c.plan(now)[0]["title"] == SEEDS[0]["title"]
+    c = cloud_env(monkeypatch, [(now - 9000, stories.caption(SEEDS[0])), (now - 20000, stories.caption(SEEDS[2]))])
+    assert c.plan(now)[0]["title"] == SEEDS[1]["title"]
+    c = cloud_env(monkeypatch, [(now - 9000 - i, stories.caption(s)) for i, s in enumerate(SEEDS)])
+    assert c.plan(now) == (None, "Every written episode is already on the account")
+
+
+def test_cloud_respects_switch_spacing_and_limits(monkeypatch):
+    now = time.time()
+    c = cloud_env(monkeypatch, [(now - 600, "x")]); assert "Too soon" in c.plan(now)[1]
+    c = cloud_env(monkeypatch, [(now - 7000 - i * 60, "x") for i in range(13)]); assert "13 posts" in c.plan(now)[1]
+    c = cloud_env(monkeypatch, [], (50, 50)); assert "limit" in c.plan(now)[1]
+    monkeypatch.setenv("FUTUREVERSE_CLOUD", "off"); assert "switched off" in c.plan(now)[1]
+    monkeypatch.setenv("FUTUREVERSE_CLOUD", "on"); monkeypatch.delenv("IG_ACCESS_TOKEN"); assert "not set" in c.plan(now)[1]
