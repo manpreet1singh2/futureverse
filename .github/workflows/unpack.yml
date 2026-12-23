@@ -1,0 +1,20 @@
+# One-time job: unpacks futureverse.zip into the repository, then removes the zip.
+name: Unpack source
+on:
+  push:
+    paths: ['.github/workflows/unpack.yml']
+permissions: {contents: write}
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          test -f futureverse.zip
+          unzip -q futureverse.zip -d "$RUNNER_TEMP/x"
+          rsync -a --exclude .git --exclude .github/workflows "$RUNNER_TEMP/x/futureverse/" ./
+          git rm -q futureverse.zip
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Add FUTUREVERSE source"
+          git push
