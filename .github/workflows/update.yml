@@ -1,0 +1,24 @@
+# Upload a new futureverse.zip to the repository root and this job unpacks it, removes the zip and starts the tests.
+name: Apply uploaded update
+on:
+  push:
+    paths: ['futureverse.zip']
+permissions: {contents: write, actions: write}
+concurrency: {group: futureverse-update, cancel-in-progress: false}
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -f futureverse.zip
+          unzip -q futureverse.zip -d "$RUNNER_TEMP/x"
+          rsync -a --exclude .git --exclude .github/workflows "$RUNNER_TEMP/x/futureverse/" ./
+          git rm -q futureverse.zip
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Apply uploaded update"
+          git push
+          gh workflow run validate.yml --ref main
