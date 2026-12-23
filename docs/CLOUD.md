@@ -6,6 +6,6 @@
 - **Account:** repository variable `IG_USER_ID`. **Token:** repository secret `IG_ACCESS_TOKEN`, which only you enter.
 - **No duplicates:** each run reads the account's recent posts and skips episodes already there.
 - **Pace:** with hourly checks and 13 a day configured, a post goes out about every two hours (12 a day).
-- **It stops by itself** when every written episode is posted. There are ten. New stories need the local story model, which does not run on GitHub.
+- **It stops by itself** when every written episode is posted. There are thirty. New stories need the local story model, which does not run on GitHub.
 - **These are storyboards, not realistic video.** Realistic footage still needs ComfyUI on your computer.
 - **Cost:** an idle check uses about one free minute, a posting run about ten. That is roughly 800 of the 2,000 free minutes a month for a private repository. Keep the Actions budget at $0 so GitHub stops instead of charging.

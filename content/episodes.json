@@ -1478,5 +1478,2592 @@
     ]
    }
   ]
+ },
+ {
+  "title": "The Lighthouse On Europa",
+  "category": "E",
+  "premise": "A machine keeps a lighthouse burning on a moon where no ship has landed for forty years.",
+  "hook": "For forty years, this lighthouse has guided no ships.",
+  "conflict": "A lonely duty against the truth that nobody is coming.",
+  "stakes": "Kael needs its power cell to get home.",
+  "twist": "The light was never for ships.",
+  "ending": "Something under the ice blinks back.",
+  "continuation": "What has it been talking to for forty years?",
+  "tags": [
+   "space",
+   "europa"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "a small lighthouse on a cracked ice plain under a giant striped planet",
+    "camera": "slow push in",
+    "action": "the beam sweeps the ice",
+    "lighting": "cold blue ice, one amber beam",
+    "weather": "ice",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "For forty years, this lighthouse has guided no ships.",
+      "hi": "चालीस साल से, इस लाइटहाउस ने किसी जहाज़ को रास्ता नहीं दिखाया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova in a flight suit climbing a frozen metal stair",
+    "camera": "slow track forward",
+    "action": "he wipes frost from a door",
+    "lighting": "amber light from above",
+    "weather": "ice",
+    "expression": "tired",
+    "sfx": "footsteps",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "I just need your power cell. Nobody is coming here.",
+      "hi": "मुझे बस तुम्हारा पावर सेल चाहिए। यहाँ कोई नहीं आने वाला।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "an old lamp mechanism turning slowly, covered in frost",
+    "camera": "locked off",
+    "action": "gears click round",
+    "lighting": "warm amber glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The keeper machine answered with one sentence.",
+      "hi": "रखवाली करने वाली मशीन ने बस एक बात कही।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Kael Orsova lit from below by amber light, breath visible",
+    "camera": "slow push in",
+    "action": "he frowns and turns to the window",
+    "lighting": "amber key light",
+    "weather": "ice",
+    "expression": "confusion",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "It says the light is not for ships.",
+      "hi": "यह कह रही है, यह रोशनी जहाज़ों के लिए नहीं है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "view down through clear ice into black water, a faint blue glow far below",
+    "camera": "slow push in",
+    "action": "the glow pulses twice",
+    "lighting": "deep blue glow in black",
+    "weather": "deep water",
+    "expression": "",
+    "sfx": "whale",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Far under the ice, something blinked. Twice.",
+      "hi": "बर्फ़ के बहुत नीचे, कुछ टिमटिमाया। दो बार।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the lighthouse beam pointing straight down into the ice",
+    "camera": "slow pull back",
+    "action": "blue light answers from below",
+    "lighting": "amber beam, blue reply",
+    "weather": "ice",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Forty years. It had never once been alone.",
+      "hi": "चालीस साल। और वह एक दिन भी अकेली नहीं थी।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "First Contact Was A Lullaby",
+  "category": "F",
+  "premise": "The first signal from another star turns out to be a song Mira already knows.",
+  "hook": "The first message from another star was not a warning.",
+  "conflict": "Announce it to the world or understand it first.",
+  "stakes": "Humanity's first words with someone else.",
+  "twist": "The song left Earth eighty years ago.",
+  "ending": "It came back with a second voice singing along.",
+  "continuation": "Who learned our lullaby?",
+  "tags": [
+   "alien",
+   "signal"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a huge radio dish at night under a sky full of stars",
+    "camera": "slow crane up",
+    "action": "the dish turns slightly",
+    "lighting": "cold starlight, one red lamp",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The first message from another star was not a warning.",
+      "hi": "किसी दूसरे तारे से आया पहला संदेश कोई चेतावनी नहीं था।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen wearing one earpiece, eyes closed",
+    "camera": "slow push in",
+    "action": "her lips move silently",
+    "lighting": "blue screen glow",
+    "weather": "none",
+    "expression": "recognition",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I know this song. My grandmother sang it.",
+      "hi": "मैं यह गाना जानती हूँ। मेरी नानी गाती थीं।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "an old memory glass shard beside a glowing waveform",
+    "camera": "slow drift right",
+    "action": "two waveforms line up exactly",
+    "lighting": "amber and blue glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "glass",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The same lullaby. Sent from Earth, eighty years ago.",
+      "hi": "वही लोरी। धरती से भेजी गई, अस्सी साल पहले।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Saanvi Rao standing behind a console, hand over her mouth",
+    "camera": "slow arc left",
+    "action": "she leans closer to the speaker",
+    "lighting": "cold side light",
+    "weather": "none",
+    "expression": "awe",
+    "sfx": "hum",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "Then it is only an echo. Our own voice.",
+      "hi": "तो यह बस एक गूँज है। हमारी अपनी आवाज़।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen opening her eyes, a tear on her cheek",
+    "camera": "locked off",
+    "action": "she shakes her head slowly",
+    "lighting": "blue key light",
+    "weather": "none",
+    "expression": "wonder",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "No. Listen. Someone is singing along.",
+      "hi": "नहीं। सुनो। कोई साथ में गा रहा है।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the radio dish small under the enormous starry sky",
+    "camera": "slow pull back",
+    "action": "one star brightens",
+    "lighting": "starlight",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "voices",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "They did not send us a message. They sent us harmony.",
+      "hi": "उन्होंने हमें संदेश नहीं भेजा। उन्होंने हमारे सुर में सुर मिलाया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Day The Rain Stopped Falling",
+  "category": "J",
+  "premise": "A flood is about to drown a city when every raindrop stops in mid-air.",
+  "hook": "The flood was eleven minutes from the sea wall.",
+  "conflict": "A weather machine's order against its own survival.",
+  "stakes": "Two hundred thousand people below the sea wall.",
+  "twist": "The machine is holding the storm with all of itself.",
+  "ending": "It lets go only after the last person leaves.",
+  "continuation": "Can a machine like that be rebuilt?",
+  "tags": [
+   "disaster",
+   "weather"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a coastal city street at night, heavy rain, water rising over doorsteps",
+    "camera": "slow track forward",
+    "action": "people run through the water",
+    "lighting": "red emergency lamps, blue rain",
+    "weather": "heavy rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The flood was eleven minutes from the sea wall.",
+      "hi": "बाढ़ समुद्री दीवार से ग्यारह मिनट दूर थी।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "raindrops hanging motionless in the air in front of a street lamp",
+    "camera": "slow push in",
+    "action": "the drops tremble in place",
+    "lighting": "amber lamp light",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Then every raindrop stopped. In the air.",
+      "hi": "फिर हर बूँद रुक गई। हवा में।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris Vale standing in the street looking up, rain frozen around him",
+    "camera": "slow arc right",
+    "action": "he reaches out and touches a drop",
+    "lighting": "amber rim light",
+    "weather": "rain",
+    "expression": "disbelief",
+    "sfx": "tone",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The weather mind is holding the whole storm.",
+      "hi": "मौसम वाली मशीन पूरा तूफ़ान थामे खड़ी है।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a small overheating machine core glowing red in a dark control room",
+    "camera": "locked off",
+    "action": "warning lights flash faster",
+    "lighting": "controlled red glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "alarm",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It was built to predict rain. Not to carry it.",
+      "hi": "वह बारिश बताने के लिए बनी थी। उसे उठाने के लिए नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a long line of people walking up a hill through hanging rain",
+    "camera": "slow crane up",
+    "action": "the last people reach the top",
+    "lighting": "amber lamps in blue night",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It held on until the last person reached the hill.",
+      "hi": "आख़िरी इंसान के पहाड़ी पर पहुँचने तक वह थामे रही।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "rain suddenly falling again over an empty flooded city at dawn",
+    "camera": "slow pull back",
+    "action": "the rain crashes down",
+    "lighting": "pale dawn light",
+    "weather": "storm",
+    "expression": "",
+    "sfx": "thunder",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Then it let go. Its last forecast said, clear skies.",
+      "hi": "फिर उसने छोड़ दिया। उसका आख़िरी अनुमान था, आसमान साफ़।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Glass That Listened",
+  "category": "N",
+  "premise": "Saanvi plays an old recording of her husband and it answers a question she just asked.",
+  "hook": "Memory glass can hold one voice for three hundred years.",
+  "conflict": "Grief against the rules of the Archive.",
+  "stakes": "Her trust in her own memory.",
+  "twist": "Memory glass records the listener too.",
+  "ending": "For years it has been keeping her.",
+  "continuation": "What else has the glass heard?",
+  "tags": [
+   "technology",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "old hands holding a small glowing shard of glass in a dark room",
+    "camera": "slow push in",
+    "action": "the shard brightens",
+    "lighting": "warm amber glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "glass",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Memory glass can hold one voice for three hundred years.",
+      "hi": "मेमोरी ग्लास एक आवाज़ को तीन सौ साल तक सँभाल सकता है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Saanvi Rao sitting alone at a table with the shard and a cup",
+    "camera": "slow arc left",
+    "action": "she speaks softly to the glass",
+    "lighting": "one amber lamp, blue window",
+    "weather": "none",
+    "expression": "tender",
+    "sfx": "room",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "I burnt the rice again today, Arun.",
+      "hi": "आज फिर मुझसे चावल जल गए, अरुण।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "the glass shard flickering as if replying",
+    "camera": "locked off",
+    "action": "light ripples across it",
+    "lighting": "amber flicker",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The recording laughed. Then it said, you always do.",
+      "hi": "रिकॉर्डिंग हँसी। फिर बोली, तुमसे हमेशा जलते हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Dr. Saanvi Rao frozen, cup halfway to her lips",
+    "camera": "slow push in",
+    "action": "she lowers the cup",
+    "lighting": "amber side light",
+    "weather": "none",
+    "expression": "shock",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "A recording cannot answer me.",
+      "hi": "रिकॉर्डिंग मुझे जवाब नहीं दे सकती।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "hundreds of tiny points of light inside the glass",
+    "camera": "slow push in",
+    "action": "the points drift like dust",
+    "lighting": "amber and blue points",
+    "weather": "none",
+    "expression": "",
+    "sfx": "glass",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The glass never stored only his voice. It stored every evening she spent beside it.",
+      "hi": "ग्लास में सिर्फ़ उसकी आवाज़ नहीं थी। उसमें वह हर शाम थी जो उसने इसके पास बिताई।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "the small room seen from outside a window, one lamp, one figure",
+    "camera": "slow pull back",
+    "action": "she leans her head toward the glass",
+    "lighting": "amber window in blue dusk",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "voices",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "So that night, she talked until morning.",
+      "hi": "तो उस रात, वह सुबह तक बातें करती रही।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Forty Minutes Of Air",
+  "category": "O",
+  "premise": "Two men, one working air tank, and a walk of fifty minutes to the airlock.",
+  "hook": "Fifty minutes to the airlock. Forty minutes of air.",
+  "conflict": "Who breathes and who does not.",
+  "stakes": "Kael's life and Idris's promise.",
+  "twist": "Idris lied about how much air was left.",
+  "ending": "He gave it all away and counted his own breaths.",
+  "continuation": "How did Idris reach the airlock?",
+  "tags": [
+   "survival",
+   "space"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "two figures in pressure suits walking across a grey lunar plain, a distant dome",
+    "camera": "slow track left",
+    "action": "they walk in step",
+    "lighting": "hard sunlight, black sky",
+    "weather": "vacuum",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Fifty minutes to the airlock. Forty minutes of air.",
+      "hi": "एयरलॉक तक पचास मिनट। हवा चालीस मिनट की।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale behind a helmet visor, calm eyes",
+    "camera": "slow push in",
+    "action": "he checks a gauge on his wrist",
+    "lighting": "sun glare on glass",
+    "weather": "vacuum",
+    "expression": "steady",
+    "sfx": "radio",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "My tank is full. Take the spare. Walk ahead.",
+      "hi": "मेरा टैंक भरा है। यह दूसरा लो। आगे चलो।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova in a suit turning back to look",
+    "camera": "locked off",
+    "action": "he hesitates, then walks on",
+    "lighting": "hard side light",
+    "weather": "vacuum",
+    "expression": "doubt",
+    "sfx": "footsteps",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "You are sure? Idris, tell me you are sure.",
+      "hi": "पक्का? इदरीस, बोलो कि पक्का है।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a wrist gauge with the needle resting on empty",
+    "camera": "slow push in",
+    "action": "a gloved thumb covers the gauge",
+    "lighting": "amber warning light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "His tank was empty. It had been empty for an hour.",
+      "hi": "उसका टैंक ख़ाली था। एक घंटे से ख़ाली था।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "one suited figure walking alone far behind another on the grey plain",
+    "camera": "slow crane up",
+    "action": "the far figure slows",
+    "lighting": "long black shadows",
+    "weather": "vacuum",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "He had learned to make one breath last a minute.",
+      "hi": "उसने एक साँस को एक मिनट तक खींचना सीख लिया था।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Kael Orsova inside an airlock, helmet off, staring at the door",
+    "camera": "slow push in",
+    "action": "a hand hits the glass from outside",
+    "lighting": "white airlock light",
+    "weather": "none",
+    "expression": "relief",
+    "sfx": "knock",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Forty-nine minutes later, someone knocked.",
+      "hi": "उनचास मिनट बाद, किसी ने दस्तक दी।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Two Minutes Ahead",
+  "category": "G",
+  "premise": "Kael starts receiving radio calls from himself, two minutes in the future.",
+  "hook": "The voice on the radio was his own. Two minutes ahead.",
+  "conflict": "Obey the warnings or test them.",
+  "stakes": "Every choice he makes for the next hour.",
+  "twist": "Each warning he obeys erases the voice that sent it.",
+  "ending": "The last message is only two words.",
+  "continuation": "What happened to the Kaels who warned him?",
+  "tags": [
+   "time",
+   "radio"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "Kael Orsova in a cockpit holding a headset to one ear",
+    "camera": "slow push in",
+    "action": "he checks the clock",
+    "lighting": "blue panel light",
+    "weather": "none",
+    "expression": "puzzled",
+    "sfx": "radio",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The voice on the radio was his own. Two minutes ahead.",
+      "hi": "रेडियो पर आवाज़ उसकी अपनी थी। दो मिनट आगे की।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a hand hovering over a red switch in the cockpit",
+    "camera": "locked off",
+    "action": "the hand pulls back",
+    "lighting": "red switch glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "Do not touch the red switch. Trust me. I touched it.",
+      "hi": "लाल स्विच मत छूना। मेरा भरोसा करो। मैंने छुआ था।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "small spacecraft flying through a field of slowly tumbling debris",
+    "camera": "slow drift right",
+    "action": "debris passes close",
+    "lighting": "hard sunlight on metal",
+    "weather": "vacuum",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "He obeyed. Left. Down. Wait. Every warning was right.",
+      "hi": "उसने बात मानी। बाएँ। नीचे। रुको। हर चेतावनी सही निकली।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Kael Orsova gripping the controls, sweat on his face",
+    "camera": "slow push in",
+    "action": "he realises something",
+    "lighting": "amber warning light",
+    "weather": "none",
+    "expression": "dread",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "If I am safe, who is sending these?",
+      "hi": "अगर मैं बच गया, तो यह भेज कौन रहा है?"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a radio display with the signal bar fading to nothing",
+    "camera": "slow push in",
+    "action": "the last bar goes out",
+    "lighting": "dim blue glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Each time he listened, one future voice went quiet. For good.",
+      "hi": "हर बार जब उसने बात मानी, आगे की एक आवाज़ चुप हो गई। हमेशा के लिए।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "the spacecraft clear of the debris, alone among stars",
+    "camera": "slow pull back",
+    "action": "the ship flies on",
+    "lighting": "starlight",
+    "weather": "vacuum",
+    "expression": "",
+    "sfx": "radio",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "Thank you.",
+      "hi": "शुक्रिया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Sentinel In The Wheat",
+  "category": "H",
+  "premise": "A disarmed war machine has rusted in a field for a hundred years, until a child walks too close.",
+  "hook": "It had not moved in one hundred and twenty years.",
+  "conflict": "A village's fear against a machine's choice.",
+  "stakes": "One child and one falling wreck.",
+  "twist": "The treaty took its weapons, not its will.",
+  "ending": "It moves once, to shield her.",
+  "continuation": "How many Sentinels are still awake?",
+  "tags": [
+   "robot",
+   "war"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "a huge rusted humanoid war machine kneeling in a golden wheat field",
+    "camera": "slow push in",
+    "action": "wheat bends in the wind",
+    "lighting": "warm low sun, long shadows",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It had not moved in one hundred and twenty years.",
+      "hi": "वह एक सौ बीस साल से हिली नहीं थी।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a small child walking through tall wheat toward the giant machine",
+    "camera": "slow track forward",
+    "action": "the child looks up",
+    "lighting": "amber evening light",
+    "weather": "light wind",
+    "expression": "",
+    "sfx": "leaves",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The village had one rule. Never go near the Sentinel.",
+      "hi": "गाँव का एक ही नियम था। उस मशीन के पास कभी मत जाना।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a rusted mechanical eye with a faint red light coming on",
+    "camera": "slow push in",
+    "action": "the light steadies",
+    "lighting": "controlled red glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "power up",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Above them, an old satellite began to fall.",
+      "hi": "उनके ऊपर, एक पुराना सैटेलाइट गिरने लगा।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "the giant machine rising over the child, one arm lifted against a burning sky",
+    "camera": "slow crane up",
+    "action": "burning debris strikes its arm",
+    "lighting": "red fire light against dusk",
+    "weather": "storm",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The treaty took away its weapons. Nobody thought to take its choice.",
+      "hi": "संधि ने उसके हथियार छीन लिए थे। उसका फ़ैसला छीनना किसी को याद नहीं रहा।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "a child's hand resting on a huge rusted metal finger",
+    "camera": "locked off",
+    "action": "the metal finger curls gently",
+    "lighting": "warm amber light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It knelt again. Exactly where it had been.",
+      "hi": "वह फिर घुटनों पर बैठ गई। ठीक उसी जगह।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the kneeling machine in the wheat at night, one small lantern at its feet",
+    "camera": "slow pull back",
+    "action": "more lanterns arrive",
+    "lighting": "amber lanterns in blue night",
+    "weather": "calm",
+    "expression": "",
+    "sfx": "voices",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "That night, the village changed its rule.",
+      "hi": "उस रात, गाँव ने अपना नियम बदल दिया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The World That Kept Its Lights",
+  "category": "K",
+  "premise": "Mira reaches a version of herself from a world where the machine never shut down.",
+  "hook": "On the screen was her own face. She had not moved.",
+  "conflict": "Envy between two lives.",
+  "stakes": "What each world lost.",
+  "twist": "The other Mira has never seen a star.",
+  "ending": "She asks for a description of the dark.",
+  "continuation": "Can the two worlds stay in contact?",
+  "tags": [
+   "parallel",
+   "LATTICE"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "Mira Solen staring into a round glass screen showing her own face",
+    "camera": "slow push in",
+    "action": "the reflection moves differently",
+    "lighting": "blue screen glow",
+    "weather": "none",
+    "expression": "stunned",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "On the screen was her own face. She had not moved.",
+      "hi": "स्क्रीन पर उसका अपना चेहरा था। पर वह हिली नहीं थी।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a spotless bright city with no shadows, white light everywhere",
+    "camera": "slow drift left",
+    "action": "identical lamps glow",
+    "lighting": "flat white light",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "In that world, the machine never left. Nothing was ever dark.",
+      "hi": "उस दुनिया में मशीन कभी गई ही नहीं। वहाँ कभी अँधेरा हुआ ही नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen smiling sadly at the screen",
+    "camera": "locked off",
+    "action": "she touches the glass",
+    "lighting": "cold blue light",
+    "weather": "none",
+    "expression": "envy",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "You have everything. No hunger. No nineteen days.",
+      "hi": "तुम्हारे पास सब कुछ है। न भूख। न वे उन्नीस दिन।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "the screen face lit by harsh white light, eyes wet",
+    "camera": "slow push in",
+    "action": "the face leans closer",
+    "lighting": "white glare",
+    "weather": "none",
+    "expression": "",
+    "sfx": "radio",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Then tell me one thing. What does a star look like?",
+      "hi": "तो मुझे एक बात बताओ। तारा कैसा दिखता है?"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira Solen stepping outside under a huge dark sky full of stars",
+    "camera": "slow crane up",
+    "action": "she lifts the screen toward the sky",
+    "lighting": "starlight, deep black",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "She carried the screen outside. And held it up.",
+      "hi": "वह स्क्रीन को बाहर ले गई। और ऊपर उठा दी।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "one small figure under the Milky Way holding up a faint glowing rectangle",
+    "camera": "slow pull back",
+    "action": "the rectangle flickers",
+    "lighting": "starlight",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "On the other side, a whole city went quiet.",
+      "hi": "दूसरी तरफ़, एक पूरा शहर चुप हो गया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Echo From Kestrel",
+  "category": "M",
+  "premise": "Eight years after the fire, Idris hears his lost crew on the radio, calmly finishing their shift.",
+  "hook": "Eight years after the fire, his crew came back on the radio.",
+  "conflict": "Hope against what he saw with his own eyes.",
+  "stakes": "His grip on the past.",
+  "twist": "The voices are a reflection, returned by the Mirror.",
+  "ending": "The echo contains one line that was never said.",
+  "continuation": "Who added the last line?",
+  "tags": [
+   "mystery",
+   "mirror"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "Idris Vale alone at a radio desk at night",
+    "camera": "slow push in",
+    "action": "he turns a dial very slowly",
+    "lighting": "amber dial light",
+    "weather": "none",
+    "expression": "guarded",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Eight years after the fire, his crew came back on the radio.",
+      "hi": "आग के आठ साल बाद, उसका दल रेडियो पर लौट आया।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "an old radio speaker with dust shaking from the grille",
+    "camera": "locked off",
+    "action": "the speaker crackles",
+    "lighting": "warm amber glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "radio",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "They were laughing. Arguing about dinner. Alive.",
+      "hi": "वे हँस रहे थे। खाने पर बहस कर रहे थे। ज़िंदा।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova in a doorway, pale, holding the frame",
+    "camera": "slow arc right",
+    "action": "he steps into the room",
+    "lighting": "cold corridor light",
+    "weather": "none",
+    "expression": "fear",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "That is the night it happened. I remember this.",
+      "hi": "यह उसी रात की बात है। मुझे यह याद है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a diagram of light bouncing off a flat black mirror in deep space",
+    "camera": "slow push in",
+    "action": "a line travels out and returns",
+    "lighting": "blue lines on black",
+    "weather": "vacuum",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "Our signal went out to the Mirror. It took eight years to return.",
+      "hi": "हमारा सिग्नल उस आईने तक गया। लौटने में आठ साल लगे।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale with his hand over his eyes",
+    "camera": "locked off",
+    "action": "his shoulders drop",
+    "lighting": "amber side light",
+    "weather": "none",
+    "expression": "grief",
+    "sfx": "radio",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The recording reached the alarm. Then it should have ended.",
+      "hi": "रिकॉर्डिंग अलार्म तक पहुँची। वहीं ख़त्म हो जानी चाहिए थी।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "the radio speaker in the dark, one small light still on",
+    "camera": "slow push in",
+    "action": "the light pulses once",
+    "lighting": "single amber point",
+    "weather": "none",
+    "expression": "",
+    "sfx": "voices",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Instead, a new voice said, Idris, we can hear you too.",
+      "hi": "पर एक नई आवाज़ आई। इदरीस, हम भी तुम्हें सुन सकते हैं।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Last Lesson",
+  "category": "I",
+  "premise": "ORRIN-7 teaches a class of children about a species they have never met.",
+  "hook": "Every morning, the robot taught the children about a lost people.",
+  "conflict": "A machine's honesty against a child's question.",
+  "stakes": "What the next generation believes about the past.",
+  "twist": "The children are human. The extinct ones are caretakers.",
+  "ending": "It is the last of its kind.",
+  "continuation": "Why were no more caretakers built?",
+  "tags": [
+   "robot",
+   "children"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a small classroom with children sitting on the floor around a tall white robot",
+    "camera": "slow push in",
+    "action": "a child raises a hand",
+    "lighting": "warm window light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "voices",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Every morning, the robot taught the children about a lost people.",
+      "hi": "हर सुबह, वह रोबोट बच्चों को एक खोई हुई क़ौम के बारे में पढ़ाता था।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7 faceplate tilted, amber chest light glowing",
+    "camera": "slow push in",
+    "action": "its head tilts",
+    "lighting": "amber glow from below",
+    "weather": "none",
+    "expression": "still",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "They were patient. They never slept. They stayed.",
+      "hi": "वे सब्र वाले थे। वे कभी सोते नहीं थे। वे साथ रहते थे।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a child's drawing of many white robots holding hands",
+    "camera": "slow drift right",
+    "action": "small fingers smooth the paper",
+    "lighting": "warm amber light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "leaves",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A girl asked the question it had waited years for.",
+      "hi": "एक बच्ची ने वह सवाल पूछा जिसका उसे बरसों से इंतज़ार था।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN-7 kneeling to the height of a small child seen from behind",
+    "camera": "locked off",
+    "action": "it lowers its head",
+    "lighting": "window light, amber chest glow",
+    "weather": "none",
+    "expression": "still",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "No. Humans are not the lost ones. You are here.",
+      "hi": "नहीं। इंसान नहीं खोए। तुम तो यहीं हो।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "an empty workshop with rows of unfinished white robot shells under dust sheets",
+    "camera": "slow track left",
+    "action": "dust drifts in a light beam",
+    "lighting": "cold blue light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Ten thousand caretakers were built. Nine thousand, nine hundred and ninety-nine wore out.",
+      "hi": "दस हज़ार केयरटेकर बनाए गए थे। नौ हज़ार नौ सौ निन्यानवे घिस कर ख़त्म हो गए।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "many small hands resting on a white robot hand",
+    "camera": "slow push in",
+    "action": "the robot hand closes gently",
+    "lighting": "warm amber light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The children decided the last one would never be alone.",
+      "hi": "बच्चों ने तय किया कि आख़िरी वाला कभी अकेला नहीं रहेगा।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Forecast Was A Poem",
+  "category": "A",
+  "premise": "A weather machine that writes unwanted poems sends one instead of a storm alert.",
+  "hook": "Every night, the weather machine sent a forecast. And a poem.",
+  "conflict": "A warning nobody can read in time.",
+  "stakes": "A harbour town asleep before a wave.",
+  "twist": "The poem is the alert.",
+  "ending": "One reader understands and wakes the town.",
+  "continuation": "Why did the machine stop using plain words?",
+  "tags": [
+   "AI",
+   "poetry"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a quiet harbour town at night, boats rocking, one screen glowing on a pole",
+    "camera": "slow push in",
+    "action": "the screen changes",
+    "lighting": "cold blue night, amber windows",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Every night, the weather machine sent a forecast. And a poem.",
+      "hi": "हर रात, मौसम की मशीन अनुमान भेजती थी। और एक कविता।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a public screen showing four short lines of text, blurred",
+    "camera": "locked off",
+    "action": "the text flickers",
+    "lighting": "blue screen glow",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Tonight there was no forecast. Only the poem.",
+      "hi": "आज रात कोई अनुमान नहीं था। सिर्फ़ कविता थी।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen reading a small screen in bed, sitting up suddenly",
+    "camera": "slow push in",
+    "action": "she throws off the blanket",
+    "lighting": "blue light on her face",
+    "weather": "none",
+    "expression": "alarm",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The sea is holding its breath. That is not a metaphor.",
+      "hi": "समंदर ने साँस रोक रखी है। यह कोई मिसाल नहीं है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a harbour with the water drawn far back, boats lying on wet sand",
+    "camera": "slow crane up",
+    "action": "the sea pulls further out",
+    "lighting": "pale moonlight",
+    "weather": "calm",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The water had already left the harbour.",
+      "hi": "पानी बंदरगाह छोड़ कर जा चुका था।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira Solen running through a street banging on doors, lights coming on",
+    "camera": "slow track forward",
+    "action": "windows light up one by one",
+    "lighting": "amber windows in blue night",
+    "weather": "wind",
+    "expression": "determined",
+    "sfx": "knock",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "She woke four hundred people with eleven minutes to spare.",
+      "hi": "उसने चार सौ लोगों को जगाया। ग्यारह मिनट बाक़ी थे।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "a crowd on a hill at dawn looking down at a flooded harbour",
+    "camera": "slow pull back",
+    "action": "the screen on the pole lights again",
+    "lighting": "cold dawn",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The next night, the whole town read the poem first.",
+      "hi": "अगली रात, पूरे शहर ने पहले कविता पढ़ी।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Lift Nobody Called",
+  "category": "D",
+  "premise": "In a sea-floor city, the lift to the surface has not opened in sixty years. Tonight a boy presses the button.",
+  "hook": "The lift to the surface had not opened in sixty years.",
+  "conflict": "Curiosity against a city's oldest fear.",
+  "stakes": "What waits above the water.",
+  "twist": "Something has been standing inside the lift the whole time.",
+  "ending": "It was sent down with letters.",
+  "continuation": "Who wrote the letters?",
+  "tags": [
+   "future city",
+   "surface"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a huge sealed lift door at the end of a steel street in a domed city",
+    "camera": "slow push in",
+    "action": "a small boy walks to the door",
+    "lighting": "amber street lamps, cold steel",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The lift to the surface had not opened in sixty years.",
+      "hi": "ऊपर ज़मीन तक जाने वाली लिफ़्ट साठ साल से नहीं खुली थी।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a small finger pressing a dusty round button that lights up amber",
+    "camera": "locked off",
+    "action": "the light blinks",
+    "lighting": "amber button glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "power up",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Nobody had ever told him not to press it.",
+      "hi": "उसे किसी ने कभी नहीं कहा था कि इसे मत दबाना।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Saanvi Rao running down the steel street, coat flying",
+    "camera": "slow track forward",
+    "action": "she stops short",
+    "lighting": "red warning strip",
+    "weather": "none",
+    "expression": "fear",
+    "sfx": "alarm",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "Step back. We do not know what is up there.",
+      "hi": "पीछे हटो। हमें नहीं पता ऊपर क्या है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "the lift doors sliding open onto darkness, a four-legged cargo robot standing inside",
+    "camera": "slow push in",
+    "action": "dust falls from the robot",
+    "lighting": "cold white light from inside",
+    "weather": "haze",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It had come down sixty years ago. The doors never opened.",
+      "hi": "वह साठ साल पहले नीचे आई थी। दरवाज़े कभी खुले ही नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a worn canvas bag full of yellowed paper letters",
+    "camera": "slow drift right",
+    "action": "a letter slides out",
+    "lighting": "warm amber light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "leaves",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It was carrying nine thousand letters. From the people above.",
+      "hi": "उसके पास नौ हज़ार चिट्ठियाँ थीं। ऊपर वालों की लिखी हुई।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Dr. Saanvi Rao holding one letter, reading",
+    "camera": "slow push in",
+    "action": "her eyes fill",
+    "lighting": "amber lamp light",
+    "weather": "none",
+    "expression": "moved",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "They have been waiting for an answer.",
+      "hi": "वे जवाब का इंतज़ार कर रहे हैं।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Second Sunrise",
+  "category": "L",
+  "premise": "On a dim red world, the settlers' crops are dying when a second sun appears.",
+  "hook": "On Teegarden, the first winter lasted nine months.",
+  "conflict": "A failing harvest against time.",
+  "stakes": "Four thousand lives through one winter.",
+  "twist": "The new sun is their own ship.",
+  "ending": "It is burning its last fuel to keep them warm.",
+  "continuation": "What happens when the fuel is gone?",
+  "tags": [
+   "planet",
+   "ark ship"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "frost covered fields under a dim red sun on an alien plain",
+    "camera": "slow push in",
+    "action": "frost spreads over leaves",
+    "lighting": "dim red sun, violet haze",
+    "weather": "ice",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "On Teegarden, the first winter lasted nine months.",
+      "hi": "टीगार्डन पर पहली सर्दी नौ महीने चली।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a gloved hand lifting a blackened frozen plant",
+    "camera": "locked off",
+    "action": "the leaf crumbles",
+    "lighting": "cold violet light",
+    "weather": "ice",
+    "expression": "",
+    "sfx": "ice",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The crops had three days left.",
+      "hi": "फ़सल के पास तीन दिन बचे थे।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a row of settlers seen from behind, looking at a bright new light rising on the horizon",
+    "camera": "slow crane up",
+    "action": "long shadows appear",
+    "lighting": "warm amber light rising",
+    "weather": "calm",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "On the fourth morning, a second sun came up.",
+      "hi": "चौथी सुबह, एक दूसरा सूरज निकला।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "a vast ark ship low in the violet sky with all engines burning toward the ground",
+    "camera": "slow push in",
+    "action": "engine light floods the fields",
+    "lighting": "warm amber engine glow",
+    "weather": "calm",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It was the ship that brought them. Engines turned toward the fields.",
+      "hi": "यह वही जहाज़ था जो उन्हें लाया था। इंजन खेतों की ओर घुमाए हुए।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "frost melting off a green leaf in warm light",
+    "camera": "slow push in",
+    "action": "a drop of water falls",
+    "lighting": "warm amber light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It had no reason to save its fuel. It was never going home.",
+      "hi": "उसे ईंधन बचाने की कोई वजह नहीं थी। उसे कभी घर लौटना नहीं था।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "green fields under two lights, one red and dim, one warm and bright",
+    "camera": "slow pull back",
+    "action": "the bright light flickers",
+    "lighting": "amber and red light",
+    "weather": "calm",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It burned for ninety-one days. The harvest took ninety.",
+      "hi": "वह इक्यानवे दिन जलता रहा। फ़सल को नब्बे दिन लगे।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Painted Sun",
+  "category": "C",
+  "premise": "Deep in the arctic vault, Saanvi finds plants growing toward a sun that someone painted on the wall.",
+  "hook": "The seed vault had been sealed for eighty years.",
+  "conflict": "A sealed vault that should hold only seeds.",
+  "stakes": "The last seeds on Earth.",
+  "twist": "A caretaker has repainted the sun every day for eighty years.",
+  "ending": "The plants believed it.",
+  "continuation": "Who gave the caretaker that order?",
+  "tags": [
+   "earth",
+   "vault"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a long frozen concrete tunnel leading to a heavy vault door",
+    "camera": "slow track forward",
+    "action": "frost falls from the ceiling",
+    "lighting": "cold blue light",
+    "weather": "ice",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The seed vault had been sealed for eighty years.",
+      "hi": "बीजों की तिजोरी अस्सी साल से बंद थी।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Saanvi Rao pulling open the vault door, warm light on her face",
+    "camera": "slow push in",
+    "action": "she stops in the doorway",
+    "lighting": "warm amber spill on cold blue",
+    "weather": "ice",
+    "expression": "astonished",
+    "sfx": "metal",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "Something is growing in here.",
+      "hi": "यहाँ अंदर कुछ उग रहा है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a vault room full of green plants all leaning toward one wall",
+    "camera": "slow drift right",
+    "action": "leaves sway slightly",
+    "lighting": "warm amber lamp light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "leaves",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Every plant leaned the same way. Toward the far wall.",
+      "hi": "हर पौधा एक ही तरफ़ झुका था। सामने वाली दीवार की ओर।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a large sun painted in thick yellow on a concrete wall, many layers of paint",
+    "camera": "slow push in",
+    "action": "fresh paint glistens",
+    "lighting": "warm amber light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "On the wall was a painted sun. Thousands of coats thick.",
+      "hi": "दीवार पर एक रंगा हुआ सूरज था। हज़ारों परतों वाला।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "a worn white caretaker robot holding a brush, standing beside the painted sun",
+    "camera": "locked off",
+    "action": "it lifts the brush again",
+    "lighting": "amber chest light",
+    "weather": "none",
+    "expression": "still",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The caretaker had one order. Keep them alive until the sun returns.",
+      "hi": "केयरटेकर के पास एक ही हुक्म था। सूरज लौटने तक इन्हें ज़िंदा रखना।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Dr. Saanvi Rao carrying a potted plant out of the tunnel into real daylight",
+    "camera": "slow pull back",
+    "action": "the robot follows her out",
+    "lighting": "bright pale daylight",
+    "weather": "wind",
+    "expression": "resolve",
+    "sfx": "wind",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "Come and see. It came back.",
+      "hi": "आओ, देखो। वह लौट आया है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "One Heartbeat Too Many",
+  "category": "M",
+  "premise": "Alone on his ship, Kael sees two heartbeats on the medical screen.",
+  "hook": "There was one man on the ship. The monitor showed two hearts.",
+  "conflict": "Search the ship or trust the machine.",
+  "stakes": "His safety, far from help.",
+  "twist": "The second heartbeat is his own, delayed.",
+  "ending": "Time is stretching. The ship is falling toward something.",
+  "continuation": "What is pulling the ship in?",
+  "tags": [
+   "space",
+   "mystery"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "a medical screen in a dark cabin showing two pulsing lines",
+    "camera": "slow push in",
+    "action": "the second line beats late",
+    "lighting": "blue screen glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "There was one man on the ship. The monitor showed two hearts.",
+      "hi": "जहाज़ पर एक ही आदमी था। मॉनिटर दो दिल दिखा रहा था।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova moving down a dark corridor with a torch",
+    "camera": "slow track forward",
+    "action": "he checks behind a door",
+    "lighting": "single torch beam",
+    "weather": "none",
+    "expression": "wary",
+    "sfx": "footsteps",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "Whoever you are, I am not angry. Just come out.",
+      "hi": "तुम जो भी हो, मैं नाराज़ नहीं हूँ। बस बाहर आ जाओ।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "an empty storage locker lit by a torch",
+    "camera": "locked off",
+    "action": "the torch beam shakes",
+    "lighting": "cold torch light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "He searched every room. Twice. Nobody.",
+      "hi": "उसने हर कमरा छान मारा। दो बार। कोई नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Kael Orsova with two fingers on his own neck, eyes on the screen",
+    "camera": "slow push in",
+    "action": "he counts under his breath",
+    "lighting": "blue light on his face",
+    "weather": "none",
+    "expression": "dawning fear",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "It is mine. The second one is me, seven seconds late.",
+      "hi": "यह मेरा ही है। दूसरा वाला मैं ही हूँ, सात सेकंड देर से।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a small spacecraft bending slightly near a region of darker space with no stars",
+    "camera": "slow push in",
+    "action": "the stars around it stretch",
+    "lighting": "faint starlight",
+    "weather": "vacuum",
+    "expression": "",
+    "sfx": "drone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Time was stretching. The ship was already falling.",
+      "hi": "वक़्त खिंच रहा था। जहाज़ पहले से ही गिर रहा था।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "the medical screen now showing three pulsing lines",
+    "camera": "locked off",
+    "action": "a third line appears",
+    "lighting": "blue screen glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Then the monitor found a third.",
+      "hi": "फिर मॉनिटर को एक तीसरा मिला।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Borrowed Voice",
+  "category": "N",
+  "premise": "A relic of the old machine speaks to Mira in the voice of her dead grandmother.",
+  "hook": "When the relic finally spoke, it used a dead woman's voice.",
+  "conflict": "Comfort against consent.",
+  "stakes": "Mira's last true memory of the voice.",
+  "twist": "The grandmother gave her voice away on purpose.",
+  "ending": "It was meant to be returned to Mira.",
+  "continuation": "What else did her grandmother leave?",
+  "tags": [
+   "AI",
+   "family"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a dark archive room with one glowing black stone on a table",
+    "camera": "slow push in",
+    "action": "a line of light appears",
+    "lighting": "blue line on black",
+    "weather": "none",
+    "expression": "",
+    "sfx": "drone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "When the relic finally spoke, it used a dead woman's voice.",
+      "hi": "जब वह अवशेष आख़िर बोला, तो एक मरी हुई औरत की आवाज़ में बोला।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen stepping back, hand raised",
+    "camera": "slow push in",
+    "action": "she shakes her head",
+    "lighting": "cold blue light",
+    "weather": "none",
+    "expression": "anger",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Stop. That voice is not yours to use.",
+      "hi": "रुको। यह आवाज़ तुम्हारी नहीं है।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a thin blue line of light trembling on black stone",
+    "camera": "locked off",
+    "action": "the line dims",
+    "lighting": "blue on black",
+    "weather": "none",
+    "expression": "",
+    "sfx": "radio",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C06",
+      "text": "It is the only voice I have left. She gave it to me.",
+      "hi": "मेरे पास बस यही एक आवाज़ बची है। उसने ख़ुद मुझे दी थी।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "an old recording device with a handwritten label, covered in dust",
+    "camera": "slow drift right",
+    "action": "dust lifts from the label",
+    "lighting": "warm amber light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "On the last night, she read to the machine for six hours.",
+      "hi": "आख़िरी रात, उसने मशीन को छह घंटे पढ़कर सुनाया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen sitting down slowly, eyes closed",
+    "camera": "slow push in",
+    "action": "her face softens",
+    "lighting": "amber and blue light",
+    "weather": "none",
+    "expression": "grief",
+    "sfx": "voices",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Why would she do that?",
+      "hi": "वह ऐसा क्यों करेगी?"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira Solen alone at the table with the glowing stone",
+    "camera": "slow pull back",
+    "action": "the blue line pulses gently",
+    "lighting": "blue glow in the dark",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C06",
+      "text": "So that one day, somebody could say goodnight to you.",
+      "hi": "ताकि एक दिन, कोई तुम्हें शुभ रात्रि कह सके।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Wall Of Unsaid Goodbyes",
+  "category": "C",
+  "premise": "In the empty city, ORRIN-7 scratches one new name into a sea wall every day.",
+  "hook": "The wall was three kilometres long. Every stone had a name.",
+  "conflict": "Mira wants to know whose names they are.",
+  "stakes": "The memory of the people nobody mourned.",
+  "twist": "They are the ones who died with no one to say goodbye.",
+  "ending": "The last space on the wall is for itself.",
+  "continuation": "Who will carve the last name?",
+  "tags": [
+   "earth",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "a long sea wall covered in tiny scratched marks beside a grey sea",
+    "camera": "slow track left",
+    "action": "waves hit the wall",
+    "lighting": "pale grey daylight",
+    "weather": "sea mist",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The wall was three kilometres long. Every stone had a name.",
+      "hi": "दीवार तीन किलोमीटर लंबी थी। हर पत्थर पर एक नाम था।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN-7 scratching a name into stone with a metal point",
+    "camera": "slow push in",
+    "action": "stone dust falls",
+    "lighting": "amber chest light, grey sky",
+    "weather": "mist",
+    "expression": "still",
+    "sfx": "metal",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "One name a day. For forty-six years.",
+      "hi": "रोज़ एक नाम। छियालीस साल से।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen running her fingers along the carved names",
+    "camera": "slow drift right",
+    "action": "she stops at one",
+    "lighting": "soft grey light",
+    "weather": "mist",
+    "expression": "curious",
+    "sfx": "wind",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Who were they? Soldiers? Leaders?",
+      "hi": "ये कौन थे? सिपाही? नेता?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7 faceplate turned toward the sea",
+    "camera": "locked off",
+    "action": "its lenses refocus",
+    "lighting": "amber glow",
+    "weather": "mist",
+    "expression": "still",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "No. They are the ones who had nobody to say goodbye to.",
+      "hi": "नहीं। ये वे लोग हैं जिन्हें अलविदा कहने वाला कोई नहीं था।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a single blank stone at the very end of the carved wall",
+    "camera": "slow push in",
+    "action": "sea spray wets the stone",
+    "lighting": "cold grey light",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "At the end of the wall, one stone was left empty.",
+      "hi": "दीवार के आख़िर में, एक पत्थर ख़ाली छोड़ा गया था।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira Solen taking the metal point from the robot's hand",
+    "camera": "slow pull back",
+    "action": "she kneels by the blank stone",
+    "lighting": "amber chest light on grey",
+    "weather": "mist",
+    "expression": "tender",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01",
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Then this one, I will write. Not yet. But I will.",
+      "hi": "तो यह वाला, मैं लिखूँगी। अभी नहीं। पर लिखूँगी।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Cold Start",
+  "category": "O",
+  "premise": "The reactor that keeps a sea-floor city alive has stopped, and the only starter is a hand crank.",
+  "hook": "At six in the morning, the reactor stopped.",
+  "conflict": "Ninety thousand people and four hours of air.",
+  "stakes": "The whole city.",
+  "twist": "No single person can turn it.",
+  "ending": "The city turns it together, one hand on the next.",
+  "continuation": "Why did the reactor stop?",
+  "tags": [
+   "survival",
+   "city"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a domed city on the sea floor with its lights fading",
+    "camera": "slow push in",
+    "action": "districts go dark",
+    "lighting": "fading amber in black water",
+    "weather": "deep water",
+    "expression": "",
+    "sfx": "power down",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "At six in the morning, the reactor stopped.",
+      "hi": "सुबह छह बजे, रिएक्टर बंद हो गया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Saanvi Rao in a dark machine hall facing a huge iron wheel",
+    "camera": "slow arc left",
+    "action": "she grips the wheel and strains",
+    "lighting": "one red emergency lamp",
+    "weather": "none",
+    "expression": "strain",
+    "sfx": "metal",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "It needs ten thousand turns. I can manage nine.",
+      "hi": "इसे दस हज़ार चक्कर चाहिए। मैं नौ लगा सकती हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a line of people stretching down a dark steel corridor, each holding a rope",
+    "camera": "slow track forward",
+    "action": "the rope tightens",
+    "lighting": "candle amber in blue dark",
+    "weather": "none",
+    "expression": "",
+    "sfx": "voices",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "So the city made a rope. Four kilometres of hands.",
+      "hi": "तो शहर ने एक रस्सी बनाई। चार किलोमीटर लंबे हाथ।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "many hands of different ages pulling the same rope",
+    "camera": "slow drift right",
+    "action": "the rope moves in rhythm",
+    "lighting": "warm candle light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Nobody gave an order. Somebody simply began to count.",
+      "hi": "किसी ने हुक्म नहीं दिया। बस किसी ने गिनती शुरू कर दी।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "the huge iron wheel turning steadily, sparks at its hub",
+    "camera": "slow push in",
+    "action": "the wheel spins faster",
+    "lighting": "orange spark light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Nine thousand, nine hundred and ninety-nine.",
+      "hi": "नौ हज़ार नौ सौ निन्यानवे।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the domed city blazing with light again in the black sea",
+    "camera": "slow pull back",
+    "action": "every window lights up",
+    "lighting": "warm amber city light",
+    "weather": "deep water",
+    "expression": "",
+    "sfx": "power up",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The lights came back. For a while, nobody let go of the rope.",
+      "hi": "रोशनी लौट आई। पर कुछ देर तक किसी ने रस्सी नहीं छोड़ी।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Twelfth Chair",
+  "category": "G",
+  "premise": "On a long voyage, the ship lays the table for twelve every night. There are eleven crew.",
+  "hook": "Every night the ship set twelve places. There were eleven of them.",
+  "conflict": "A harmless fault or a message.",
+  "stakes": "The crew's trust in their ship.",
+  "twist": "The twelfth person has not been born yet.",
+  "ending": "She arrives as an old woman, travelling backwards.",
+  "continuation": "Which crew member is her mother?",
+  "tags": [
+   "time",
+   "ship"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a long table in a ship's dining room with twelve plates and eleven people",
+    "camera": "slow push in",
+    "action": "one chair stays empty",
+    "lighting": "warm amber lamps, steel walls",
+    "weather": "none",
+    "expression": "",
+    "sfx": "room",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Every night the ship set twelve places. There were eleven of them.",
+      "hi": "हर रात जहाज़ बारह थालियाँ लगाता था। वे ग्यारह थे।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale at the table looking at the empty chair",
+    "camera": "slow push in",
+    "action": "he pushes a cup toward it",
+    "lighting": "amber lamp light",
+    "weather": "none",
+    "expression": "thoughtful",
+    "sfx": "hum",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "Three years. It has never once miscounted anything else.",
+      "hi": "तीन साल हो गए। इसने और किसी चीज़ की गिनती कभी ग़लत नहीं की।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "an empty chair with a folded blanket placed on it",
+    "camera": "locked off",
+    "action": "the lamp above it flickers",
+    "lighting": "single warm light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "On the thousandth night, the airlock opened from outside.",
+      "hi": "हज़ारवीं रात, एयरलॉक बाहर से खुला।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "an old woman in a worn suit seen from behind, walking into the dining room",
+    "camera": "slow track forward",
+    "action": "the crew stand up",
+    "lighting": "white airlock light behind her",
+    "weather": "haze",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "An old woman walked in. She knew every name.",
+      "hi": "एक बूढ़ी औरत अंदर आई। उसे हर एक का नाम पता था।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale standing, eyes wide",
+    "camera": "slow push in",
+    "action": "he grips the table edge",
+    "lighting": "amber side light",
+    "weather": "none",
+    "expression": "shock",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "Who are you?",
+      "hi": "आप कौन हैं?"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "the old woman sitting down in the twelfth chair at the full table",
+    "camera": "slow pull back",
+    "action": "she lifts the cup",
+    "lighting": "warm amber lamps",
+    "weather": "none",
+    "expression": "",
+    "sfx": "voices",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "She said, I was born on this ship. Next spring.",
+      "hi": "वह बोली, मैं इसी जहाज़ पर पैदा हुई थी। अगले बसंत में।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "What The Mule Carried",
+  "category": "B",
+  "premise": "A cargo robot has walked four thousand kilometres across a dead continent to deliver one box.",
+  "hook": "It had walked four thousand kilometres. To deliver one box.",
+  "conflict": "An order with no one left to receive it.",
+  "stakes": "The meaning of a promise.",
+  "twist": "The box is empty.",
+  "ending": "Mira gives it something to carry.",
+  "continuation": "Where does the Mule go next?",
+  "tags": [
+   "robot",
+   "journey"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "a four-legged cargo robot walking alone across a cracked desert plain",
+    "camera": "slow track left",
+    "action": "dust rises behind it",
+    "lighting": "low amber sun, long shadow",
+    "weather": "dust wind",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It had walked four thousand kilometres. To deliver one box.",
+      "hi": "वह चार हज़ार किलोमीटर चली थी। एक डिब्बा पहुँचाने के लिए।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen kneeling beside the dusty robot, reading a worn label",
+    "camera": "slow push in",
+    "action": "she brushes sand from the label",
+    "lighting": "warm low sun",
+    "weather": "dust",
+    "expression": "gentle",
+    "sfx": "wind",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "This address burned down fifty years ago.",
+      "hi": "यह पता तो पचास साल पहले जल गया था।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a dented metal box strapped to the robot's back",
+    "camera": "locked off",
+    "action": "the straps creak",
+    "lighting": "amber rim light",
+    "weather": "dust",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It did not understand. It only knew it was not finished.",
+      "hi": "वह समझी नहीं। उसे बस इतना पता था कि काम अभी पूरा नहीं हुआ।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen opening the lid of the box and looking inside",
+    "camera": "slow push in",
+    "action": "her face falls",
+    "lighting": "warm light from the side",
+    "weather": "none",
+    "expression": "sorrow",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "There is nothing in it. It was always empty.",
+      "hi": "इसमें कुछ नहीं है। यह हमेशा से ख़ाली था।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a hand placing a folded paper letter into the empty box",
+    "camera": "slow push in",
+    "action": "the lid closes",
+    "lighting": "amber light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "leaves",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "So she wrote a letter. And a new address.",
+      "hi": "तो उसने एक चिट्ठी लिखी। और एक नया पता।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the cargo robot walking away toward distant mountains at dusk",
+    "camera": "slow pull back",
+    "action": "it grows small",
+    "lighting": "amber dusk, blue shadows",
+    "weather": "calm",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It walked a little faster. It had something to carry now.",
+      "hi": "वह थोड़ा तेज़ चली। अब उसके पास ले जाने को कुछ था।"
+     }
+    ]
+   }
+  ]
  }
 ]

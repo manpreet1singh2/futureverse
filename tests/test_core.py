@@ -10,7 +10,7 @@ SEEDS = json.loads((ROOT / "content/episodes.json").read_text())
 # ---- stories and characters
 def test_every_seed_is_valid_and_original():
     fps = [stories.fingerprint(s) for s in SEEDS]
-    assert len(SEEDS) == 10 and all(not stories.validate(s) for s in SEEDS)
+    assert len(SEEDS) == 30 and all(not stories.validate(s) for s in SEEDS)
     assert max(stories.similarity(a, b) for i, a in enumerate(fps) for b in fps[:i]) < .55
 
 
@@ -22,7 +22,7 @@ def test_renaming_a_character_is_not_original():
 
 def test_stories_never_repeat_and_missing_model_is_reported(monkeypatch):
     ids = [stories.create() for _ in SEEDS]
-    assert len({r["title"] for r in db.rows("SELECT title FROM reels")}) == len(ids) == 10
+    assert len({r["title"] for r in db.rows("SELECT title FROM reels")}) == len(ids) == 30
     monkeypatch.setattr(stories, "ask_local_model", lambda p: (_ for _ in ()).throw(ConnectionError("offline")))
     with pytest.raises(RuntimeError, match="local story model"):
         stories.create()
@@ -201,7 +201,7 @@ def test_cloud_posts_the_next_unposted_episode_and_never_repeats(monkeypatch):
     assert c.plan(now)[0]["title"] == SEEDS[0]["title"]
     c = cloud_env(monkeypatch, [(now - 9000, stories.caption(SEEDS[0])), (now - 20000, stories.caption(SEEDS[2]))])
     assert c.plan(now)[0]["title"] == SEEDS[1]["title"]
-    c = cloud_env(monkeypatch, [(now - 9000 - i, stories.caption(s)) for i, s in enumerate(SEEDS)])
+    c = cloud_env(monkeypatch, [(now - 9000 - i * 7200, stories.caption(s)) for i, s in enumerate(SEEDS)])
     assert c.plan(now) == (None, "Every written episode is already on the account")
 
 

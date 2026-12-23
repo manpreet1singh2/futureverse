@@ -161,6 +161,9 @@ eps = [
   sc("wide", "the hall falling dark, one amber lamp left", "slow pull back", "the blue line goes out", "last amber lamp", "vapour", "", "power down", [], (L, "Everyone said yes. That is why."))),
 ]
 
+from episodes_more import MORE
+eps = eps + MORE
+
 if __name__ == "__main__":
     (C / "characters").mkdir(parents=True, exist_ok=True)
     (C / "universe.json").write_text(json.dumps(universe, indent=1, ensure_ascii=False))
