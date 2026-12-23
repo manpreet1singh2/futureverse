@@ -1,0 +1,26 @@
+{
+ "id": "FV-C00",
+ "name": "Narrator",
+ "adult": true,
+ "human": false,
+ "age_appearance": 0,
+ "role": "Narrator",
+ "face_lock": "",
+ "wardrobe_lock": "",
+ "voice": {
+  "engine": "kokoro",
+  "name": "am_onyx",
+  "speed": 1.0,
+  "effect": null
+ },
+ "subtitle_color": "#ffffff",
+ "personality": "Quiet, close, unhurried",
+ "backstory": "Speaks from an unknown year.",
+ "relationships": {},
+ "references": {},
+ "consistency_rules": [
+  "Use face_lock word for word.",
+  "One amber chest light only; never glowing eyes.",
+  "Robots have no human face, so a person must check the match."
+ ]
+}

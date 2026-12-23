@@ -1,0 +1,176 @@
+import json, sqlite3, time
+import pytest
+from futureverse import costguard, db, instagram, net, publisher, scheduler, security, simulate, stories, youtube
+from futureverse.config import ROOT, save_local
+from futureverse.net import ApiError
+
+SEEDS = json.loads((ROOT / "content/episodes.json").read_text())
+
+
+# ---- stories and characters
+def test_every_seed_is_valid_and_original():
+    fps = [stories.fingerprint(s) for s in SEEDS]
+    assert len(SEEDS) == 10 and all(not stories.validate(s) for s in SEEDS)
+    assert max(stories.similarity(a, b) for i, a in enumerate(fps) for b in fps[:i]) < .55
+
+
+def test_renaming_a_character_is_not_original():
+    s = json.loads(json.dumps(SEEDS[2])); db.add_reel(s, stories.fingerprint(s), "x")
+    copy = json.loads(json.dumps(s).replace("Idris Vale", "Kael Orsova").replace("FV-C02", "FV-C05")); copy["title"] = "New Title"
+    assert stories.novelty(copy) < .1
+
+
+def test_stories_never_repeat_and_missing_model_is_reported(monkeypatch):
+    ids = [stories.create() for _ in SEEDS]
+    assert len({r["title"] for r in db.rows("SELECT title FROM reels")}) == len(ids) == 10
+    monkeypatch.setattr(stories, "ask_local_model", lambda p: (_ for _ in ()).throw(ConnectionError("offline")))
+    with pytest.raises(RuntimeError, match="local story model"):
+        stories.create()
+
+
+def test_test_films_do_not_use_up_stories():
+    a, b = stories.create(is_test=True), stories.create()
+    r = {x["id"]: x for x in db.rows("SELECT id,title,episode_no FROM reels")}
+    assert r[a]["title"] == r[b]["title"] and r[a]["episode_no"] == -1 and r[b]["episode_no"] == 1
+
+
+def test_bad_model_output_is_rejected_then_corrected(monkeypatch):
+    monkeypatch.setattr(stories, "seed_candidates", lambda t=False: [])
+    answers, prompts = [{"title": "x"}, dict(SEEDS[1])], []
+    monkeypatch.setattr(stories, "ask_local_model", lambda p: prompts.append(p) or answers.pop(0))
+    assert stories.create("A") and "rejected" in prompts[1]
+
+
+def test_characters_are_adults_with_full_profiles():
+    cast = stories.characters()
+    for c in cast.values():
+        assert c["adult"] and c["voice"]["name"] and c["id"]
+        if c["human"]: assert c["age_appearance"] >= 18
+        if c["face_lock"]: assert set(c["references"]) == {"master", "front", "profile", "full_body", "wardrobe", "expression"}
+    voices = [c["voice"]["name"] for c in cast.values()]
+    assert len(set(voices)) == len(voices)
+
+
+def test_locked_look_is_in_the_prompt_word_for_word():
+    s = next(x for x in SEEDS[2]["scenes"] if x["characters"]); c = stories.characters()["FV-C02"]
+    assert c["face_lock"] in stories.shot_prompt(s) and c["wardrobe_lock"] in stories.motion_prompt(s)
+
+
+# ---- cost guard and secrets
+@pytest.mark.parametrize("url", ["https://api.openai.com/v1/videos", "http://graph.facebook.com/x", "https://graph.facebook.com.evil.io/", "https://www.googleapis.com/compute/v1/x", "https://graph.facebook.com:8443/x", "https://127.0.0.1.evil.io/"])
+def test_unlisted_destinations_are_blocked(url):
+    with pytest.raises(costguard.CostBlocked):
+        costguard.check(url)
+    assert costguard.report()["calls_24h"][0]["blocked"] == 1
+
+
+def test_any_spend_stops_outside_calls():
+    assert costguard.spent() == 0
+    costguard.check("https://graph.facebook.com/x")
+    db.run("INSERT INTO spend(ts,provider,amount_inr,note) VALUES(1,'x',1,'')")
+    with pytest.raises(costguard.CostBlocked):
+        costguard.check("https://graph.facebook.com/x")
+
+
+def test_tokens_are_masked(monkeypatch):
+    monkeypatch.setenv("IG_ACCESS_TOKEN", "supersecretvalue")
+    t = security.mask("a supersecretvalue ghp_" + "A" * 36 + " access_token=abc123 Authorization: Bearer zzz")
+    assert "supersecret" not in t and "ghp_" not in t and "abc123" not in t and "zzz" not in t
+    db.event("error", "x", "supersecretvalue"); assert "supersecret" not in db.rows("SELECT message FROM events")[0]["message"]
+
+
+# ---- scheduler and publishing
+def live(platform="instagram", n=1):
+    save_local({"platforms": {platform: {"enabled": True}}}); db.put("simulation_passed", True)
+    out = []
+    for i in range(n):
+        from futureverse.config import home
+        f = home() / f"{platform}{i}.mp4"; f.write_bytes(f"{platform}{i}".encode())
+        rid = db.add_reel({"title": f"{platform}{i}", "category": "A", "scenes": []}, [{}, []], "c")
+        db.set_reel(rid, status="approved", backend="comfyui", video_path=str(f), video_sha=publisher.sha(f)); out.append(rid)
+    return out
+
+
+def fake_ig(mp, publish, status="FINISHED"):
+    for k, v in dict(limit=lambda: (0, 50), upload=lambda *a: "c1", wait_ready=lambda *a: None, publish=publish, status=lambda c: status, permalink=lambda m: None).items():
+        mp.setattr(instagram, k, v)
+
+
+@pytest.mark.parametrize("n,gap", [(10, 8640), (5, 17280)])
+def test_next_slot_follows_last_success(n, gap):
+    save_local({"posts_per_24h": n}); r = live()[0]; now = time.time()
+    db.run("INSERT INTO publications(id,reel_id,platform,state,published) VALUES('a',?,'instagram','published',?)", r, now - 100)
+    assert scheduler.next_time("instagram", now) == pytest.approx(now - 100 + gap)
+
+
+def test_missed_slots_do_not_cause_a_burst(monkeypatch):
+    r = live(n=4); sent = []; fake_ig(monkeypatch, lambda c: sent.append(c) or "m")
+    db.run("INSERT INTO publications(id,reel_id,platform,state,published) VALUES('a',?,'instagram','published',?)", r[0], time.time() - 5 * 86400)
+    [publisher.tick("instagram") for _ in range(5)]
+    assert len(sent) == 1
+
+
+def test_switched_off_paused_and_stopped_publish_nothing(monkeypatch):
+    live(); sent = []; fake_ig(monkeypatch, lambda c: sent.append(c) or "m")
+    for k in ("paused", "emergency_stop"):
+        db.put(k, True); publisher.tick("instagram"); db.put(k, False)
+    db.put("simulation_passed", False); publisher.tick("instagram"); db.put("simulation_passed", True)
+    save_local({"platforms": {"instagram": {"enabled": False}}}); publisher.tick("instagram")
+    assert not sent
+
+
+def test_unknown_result_is_never_resent(monkeypatch):
+    live(n=2); calls = []
+    def lost(c): calls.append(c); raise ApiError("timeout")
+    fake_ig(monkeypatch, lost, status="IN_PROGRESS")
+    [publisher.tick("instagram") for _ in range(4)]
+    assert len(calls) == 1 and db.one("SELECT state FROM publications")["state"] == "uncertain"
+    fake_ig(monkeypatch, lost, status="PUBLISHED"); publisher.tick("instagram")
+    assert len(calls) == 1 and db.one("SELECT state FROM publications")["state"] == "published"
+
+
+def test_restart_during_publish_is_checked_first(monkeypatch):
+    r = live()[0]; sent = []; fake_ig(monkeypatch, lambda c: sent.append(c) or "m", status="PUBLISHED")
+    db.run("INSERT INTO publications(id,reel_id,platform,state,remote_id,attempts,updated) VALUES('a',?,'instagram','publishing','c1',1,?)", r, time.time() - 9000)
+    publisher.tick("instagram")
+    assert not sent and db.one("SELECT state FROM publications")["state"] == "published"
+
+
+def test_database_refuses_a_second_record():
+    r = live()[0]; q = "INSERT INTO publications(id,reel_id,platform,state) VALUES(?,?,'instagram','queued')"
+    db.run(q, "a", r)
+    with pytest.raises(sqlite3.IntegrityError):
+        db.run(q, "b", r)
+
+
+def test_video_changed_after_approval_is_not_published(monkeypatch, private_home):
+    live(); sent = []; fake_ig(monkeypatch, lambda c: sent.append(c) or "m")
+    (private_home / "instagram0.mp4").write_bytes(b"changed"); publisher.tick("instagram")
+    assert not sent and db.one("SELECT status FROM reels")["status"] == "review"
+
+
+def test_expired_token_and_quota_put_platform_on_hold(monkeypatch):
+    live("youtube"); monkeypatch.setattr(youtube, "start_session", lambda *a: (_ for _ in ()).throw(ApiError("q", 403, {"error": {"errors": [{"reason": "quotaExceeded"}]}}, True)))
+    publisher.tick("youtube"); assert "quota" in scheduler.gate("youtube")
+    live("instagram"); fake_ig(monkeypatch, None)
+    monkeypatch.setattr(instagram, "upload", lambda *a: (_ for _ in ()).throw(ApiError("t", 400, {"error": {"code": 190}}, True)))
+    publisher.tick("instagram"); assert "Authorise again" in scheduler.gate("instagram")
+
+
+def test_test_films_and_previz_can_never_be_claimed():
+    r = live(n=2); db.set_reel(r[0], is_test=1); db.set_reel(r[1], backend="previz")
+    assert publisher.claim("instagram") is None
+
+
+def test_official_labels_are_sent(monkeypatch, private_home):
+    monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_ACCESS_TOKEN", "t" * 12); seen = []
+    def req(m, u, **k): seen.append((u, k)); return {"id": "9"}, 200, {"Location": "https://www.googleapis.com/upload/youtube/v3/videos?upload_id=1"}
+    monkeypatch.setattr(instagram, "request", req); monkeypatch.setattr(youtube, "request", req); monkeypatch.setattr(youtube, "access_token", lambda: "x")
+    f = private_home / "v.mp4"; f.write_bytes(b"123"); instagram.upload(f, "c"); youtube.start_session(f, "t", "d", [])
+    assert seen[0][1]["form"]["is_ai_generated"] == "true" and seen[1][1]["headers"]["file_size"] == "3"
+    assert seen[2][1]["body"]["status"]["containsSyntheticMedia"] is True
+    assert not any("t" * 12 in u for u, _ in seen)
+
+
+def test_three_day_rehearsal():
+    r = simulate.run(5, 2); assert r["passed"], r

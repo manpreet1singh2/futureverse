@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+data/
+models/
+*.onnx
+*.bin
+*.safetensors
+*.mp4
+*.wav
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/

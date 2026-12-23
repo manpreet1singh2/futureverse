@@ -1,0 +1,36 @@
+{
+ "id": "FV-C04",
+ "name": "Dr. Saanvi Rao",
+ "adult": true,
+ "human": true,
+ "age_appearance": 58,
+ "role": "Keeper of the Archive",
+ "face_lock": "a 58-year-old South Asian woman with warm brown skin, a long face, high cheekbones, deep-set dark eyes with fine lines, silver-streaked black hair tied in a low knot, thin lips",
+ "wardrobe_lock": "a long slate-grey wool coat over a black roll-neck",
+ "voice": {
+  "engine": "kokoro",
+  "name": "bf_isabella",
+  "speed": 0.96,
+  "effect": null
+ },
+ "subtitle_color": "#d9c3f3",
+ "personality": "Exact, warm underneath, keeps secrets",
+ "backstory": "Maintains the last relic that still answers.",
+ "relationships": {
+  "FV-C01": "taught"
+ },
+ "references": {
+  "master": "characters/FV-C04/master.png",
+  "front": "characters/FV-C04/front.png",
+  "profile": "characters/FV-C04/profile.png",
+  "full_body": "characters/FV-C04/full_body.png",
+  "wardrobe": "characters/FV-C04/wardrobe.png",
+  "expression": "characters/FV-C04/expression.png"
+ },
+ "consistency_rules": [
+  "Use face_lock and wardrobe_lock word for word in every prompt.",
+  "Start every face shot from the approved master image.",
+  "Reject the shot if the measured face match is under the threshold.",
+  "After three rejections, replace it with a silhouette, a back view or the environment."
+ ]
+}

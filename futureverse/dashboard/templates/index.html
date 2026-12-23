@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf" content="{{ csrf }}"><title>FUTUREVERSE control room</title><link rel="icon" href="/static/mark.svg"><link rel="stylesheet" href="/static/app.css"></head>
+{% if not ok %}<body class="gate"><form id="login"><img src="/static/mark.svg" alt="" width="56"><h1>Futureverse</h1><label for="pw">Admin password</label>
+<input id="pw" type="password" autocomplete="current-password" required autofocus><button class="primary">Sign in</button><p id="err" role="alert"></p></form>
+{% else %}<body><header><a class="brand" href="#overview"><img src="/static/mark.svg" alt="" width="30"><span>Futureverse</span></a><div id="live" role="status"></div>
+<div class="controls"><button id="pause"></button><button id="stop" class="danger">Emergency stop</button></div></header>
+<nav id="nav" aria-label="Sections"></nav><main id="main" tabindex="-1"></main><dialog id="dlg"></dialog><div id="toast" role="status"></div>{% endif %}
+<script src="/static/app.js"></script></body></html>

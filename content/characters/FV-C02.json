@@ -1,0 +1,36 @@
+{
+ "id": "FV-C02",
+ "name": "Idris Vale",
+ "adult": true,
+ "human": true,
+ "age_appearance": 47,
+ "role": "Former orbital engineer",
+ "face_lock": "a 47-year-old man with deep brown skin, a broad face, strong square jaw, close-cropped greying hair, short grey beard, tired dark brown eyes, a wide flat nose",
+ "wardrobe_lock": "a patched navy pressure suit with scuffed steel collar ring",
+ "voice": {
+  "engine": "kokoro",
+  "name": "bm_george",
+  "speed": 0.98,
+  "effect": null
+ },
+ "subtitle_color": "#c3d8f3",
+ "personality": "Calm, guarded, precise",
+ "backstory": "Lost his crew in the Kestrel Fire and still keeps their schedules.",
+ "relationships": {
+  "FV-C05": "saved the life of"
+ },
+ "references": {
+  "master": "characters/FV-C02/master.png",
+  "front": "characters/FV-C02/front.png",
+  "profile": "characters/FV-C02/profile.png",
+  "full_body": "characters/FV-C02/full_body.png",
+  "wardrobe": "characters/FV-C02/wardrobe.png",
+  "expression": "characters/FV-C02/expression.png"
+ },
+ "consistency_rules": [
+  "Use face_lock and wardrobe_lock word for word in every prompt.",
+  "Start every face shot from the approved master image.",
+  "Reject the shot if the measured face match is under the threshold.",
+  "After three rejections, replace it with a silhouette, a back view or the environment."
+ ]
+}

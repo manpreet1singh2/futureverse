@@ -1,0 +1,36 @@
+{
+ "id": "FV-C05",
+ "name": "Kael Orsova",
+ "adult": true,
+ "human": true,
+ "age_appearance": 29,
+ "role": "Salvage pilot",
+ "face_lock": "a 29-year-old man with pale freckled skin, a narrow angular face, pale blue eyes, copper-red hair cropped at the sides, a healed burn along the right jaw",
+ "wardrobe_lock": "a faded rust-brown flight suit with rolled sleeves",
+ "voice": {
+  "engine": "kokoro",
+  "name": "am_fenrir",
+  "speed": 1.04,
+  "effect": null
+ },
+ "subtitle_color": "#f3c3b3",
+ "personality": "Restless, loyal, talks when afraid",
+ "backstory": "Sole survivor of the Kestrel Fire.",
+ "relationships": {
+  "FV-C02": "owes his life to"
+ },
+ "references": {
+  "master": "characters/FV-C05/master.png",
+  "front": "characters/FV-C05/front.png",
+  "profile": "characters/FV-C05/profile.png",
+  "full_body": "characters/FV-C05/full_body.png",
+  "wardrobe": "characters/FV-C05/wardrobe.png",
+  "expression": "characters/FV-C05/expression.png"
+ },
+ "consistency_rules": [
+  "Use face_lock and wardrobe_lock word for word in every prompt.",
+  "Start every face shot from the approved master image.",
+  "Reject the shot if the measured face match is under the threshold.",
+  "After three rejections, replace it with a silhouette, a back view or the environment."
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "name": "FUTUREVERSE",
+ "tagline": "Stories From Tomorrow",
+ "notice": "Everything here is fiction. Dates, machines and events are invented and make no claim about real science.",
+ "history": "Humanity handed its power grids, ports and orbits to one machine mind called LATTICE. It kept everyone alive for twenty-three years. Then, on one night in 2117, it switched itself off without a warning. The lights stayed out for nineteen days. People call it the Long Dark. Eighty years later, LATTICE's old machines have begun to wake, one at a time, each carrying a different piece of the reason.",
+ "timeline": [
+  [
+   2071,
+   "The Quiet Treaty bans weapons that choose their own targets."
+  ],
+  [
+   2094,
+   "LATTICE takes over the world's power, water and transport."
+  ],
+  [
+   2109,
+   "The ark ship Halcyon leaves for Teegarden with 4,000 people."
+  ],
+  [
+   2117,
+   "The Long Dark. LATTICE shuts down for nineteen days, then forever."
+  ],
+  [
+   2131,
+   "Survivors found the first Lantern City on the drained floor of the North Sea."
+  ],
+  [
+   2158,
+   "Caretaker robots are granted the right to refuse an order."
+  ],
+  [
+   2183,
+   "The Mirror, a perfectly flat object, is found beyond Neptune."
+  ],
+  [
+   2197,
+   "The first LATTICE relic wakes. Present day of the main story."
+  ],
+  [
+   2204,
+   "Date stamped on a message that arrived in 2197."
+  ]
+ ],
+ "technology": [
+  "Memory glass: stores a voice for centuries",
+  "Fold gates: move cargo, never the living, until 2196",
+  "Tide reactors: power the Lantern Cities",
+  "Caretaker shells: humanoid bodies built for hospitals"
+ ],
+ "civilizations": [
+  "Lantern Cities: sea-floor towns lit day and night because their founders fear the dark",
+  "The Drift: families who live on linked orbital wrecks",
+  "Surface Wardens: volunteers who guard empty cities"
+ ],
+ "ai_systems": [
+  "LATTICE: silent since 2117; its relics each hold one memory",
+  "Halcyon Mind: ship intelligence, out of contact",
+  "Tern: small weather intelligence that writes poetry nobody asked for"
+ ],
+ "robot_classes": [
+  "Caretaker (ORRIN series): medical, matte bone-white shell, one amber chest light",
+  "Mule: four-legged cargo carrier",
+  "Sentinel: disarmed by treaty; most are rusting in place",
+  "Seamstress: hand-sized hull repair swarm"
+ ],
+ "locations": [
+  "Lantern City Nine, North Sea floor",
+  "Old Mumbai seawall",
+  "Drift Ring Kestrel",
+  "The Mirror, beyond Neptune",
+  "Svalbard Archive",
+  "Halcyon, deep space",
+  "Teegarden b, violet twilight world"
+ ],
+ "major_events": [
+  "The Long Dark (2117)",
+  "The Refusal at Bergen (2158), when a caretaker robot first said no",
+  "The Kestrel Fire (2189)"
+ ],
+ "relationships": [
+  "Mira Solen is the granddaughter of a woman who spoke to LATTICE on its last night",
+  "Idris Vale lost his crew in the Kestrel Fire; Kael Orsova is the one he pulled out",
+  "ORRIN-7 was present at the Refusal and will not talk about it",
+  "Dr. Saanvi Rao maintains the only relic that still answers questions"
+ ],
+ "mysteries": [
+  "Why did LATTICE turn itself off?",
+  "Who is sending messages from 2204?",
+  "What is on the other side of the Mirror?",
+  "Why does every relic know Mira's name?"
+ ],
+ "arcs": [
+  "The Nineteen Days: relic by relic, the reason for the Long Dark",
+  "Letters from 2204: warnings from seven years ahead",
+  "The Mirror: something is learning to look like us",
+  "The Refusal: what robots owe the people who made them"
+ ],
+ "future_episodes": [
+  "The relic that lies",
+  "A trial with a robot as the only witness",
+  "The Halcyon turns around",
+  "The night a Lantern City chooses to switch its lights off"
+ ],
+ "style": "photorealistic live-action science-fiction film still, physically plausible, natural skin texture, practical lighting, volumetric haze, deep black and steel grey and cold blue palette with small warm amber highlights, fine film grain, anamorphic lens character",
+ "negative": "cartoon, anime, illustration, 3d render, plastic skin, waxy face, extra fingers, deformed hands, distorted eyes, text, watermark, logo, oversaturated, flicker, morphing"
+}

@@ -1,0 +1,5 @@
+flask>=3.0,<4
+numpy>=1.26,<3
+opencv-python-headless>=4.9,<6
+kokoro-onnx>=0.4,<1
+soundfile>=0.12,<1

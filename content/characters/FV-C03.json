@@ -1,0 +1,35 @@
+{
+ "id": "FV-C03",
+ "name": "ORRIN-7",
+ "adult": true,
+ "human": false,
+ "age_appearance": 0,
+ "role": "Caretaker robot",
+ "face_lock": "a slender humanoid caretaker robot, matte bone-white scuffed shell, smooth oval faceplate with two small dark camera lenses, exposed graphite joints, a single small amber light at the centre of the chest",
+ "wardrobe_lock": "bare shell with a faded orange stripe worn almost away on the left shoulder",
+ "voice": {
+  "engine": "kokoro",
+  "name": "am_michael",
+  "speed": 0.94,
+  "effect": "robot"
+ },
+ "subtitle_color": "#ffc46b",
+ "personality": "Gentle, literal, evasive about the past",
+ "backstory": "Built for a children's ward in 2151. Was present at the Refusal.",
+ "relationships": {
+  "FV-C01": "protects"
+ },
+ "references": {
+  "master": "characters/FV-C03/master.png",
+  "front": "characters/FV-C03/front.png",
+  "profile": "characters/FV-C03/profile.png",
+  "full_body": "characters/FV-C03/full_body.png",
+  "wardrobe": "characters/FV-C03/wardrobe.png",
+  "expression": "characters/FV-C03/expression.png"
+ },
+ "consistency_rules": [
+  "Use face_lock word for word.",
+  "One amber chest light only; never glowing eyes.",
+  "Robots have no human face, so a person must check the match."
+ ]
+}

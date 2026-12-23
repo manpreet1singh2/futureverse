@@ -1,0 +1,21 @@
+{
+  "timezone": "Asia/Kolkata",
+  "posts_per_24h": 10,
+  "allowed_posts_per_24h": [5, 10],
+  "min_quality_score": 85,
+  "require_human_approval": true,
+  "reserve_target": 20,
+  "min_free_disk_gb": 15,
+  "backend": "comfyui",
+  "comfyui_url": "http://127.0.0.1:8188",
+  "ollama_url": "http://127.0.0.1:11434",
+  "ollama_model": "qwen3:8b",
+  "keyframe_mode": "edit",
+  "identity_threshold": 0.45,
+  "max_scene_attempts": 3,
+  "platforms": {
+    "instagram": {"enabled": false, "api_version": "v26.0"},
+    "youtube": {"enabled": false, "visibility": "private", "daily_upload_cap": 10}
+  },
+  "video": {"width": 1080, "height": 1920, "fps": 30, "min_seconds": 30, "max_seconds": 60}
+}

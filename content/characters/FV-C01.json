@@ -1,0 +1,37 @@
+{
+ "id": "FV-C01",
+ "name": "Mira Solen",
+ "adult": true,
+ "human": true,
+ "age_appearance": 34,
+ "role": "Signal archaeologist",
+ "face_lock": "a 34-year-old woman with light olive skin, an oval face, a slightly crooked narrow nose, grey-green eyes, thin straight eyebrows, a small scar through the left eyebrow, dark brown hair in a short blunt bob",
+ "wardrobe_lock": "a worn charcoal field jacket with a high collar and one orange shoulder strap",
+ "voice": {
+  "engine": "kokoro",
+  "name": "bf_emma",
+  "speed": 1.0,
+  "effect": null
+ },
+ "subtitle_color": "#f3e3c3",
+ "personality": "Patient, stubborn, dry humour",
+ "backstory": "Recovers messages from dead machines. Her grandmother was the last person LATTICE spoke to.",
+ "relationships": {
+  "FV-C03": "travels with",
+  "FV-C04": "former student of"
+ },
+ "references": {
+  "master": "characters/FV-C01/master.png",
+  "front": "characters/FV-C01/front.png",
+  "profile": "characters/FV-C01/profile.png",
+  "full_body": "characters/FV-C01/full_body.png",
+  "wardrobe": "characters/FV-C01/wardrobe.png",
+  "expression": "characters/FV-C01/expression.png"
+ },
+ "consistency_rules": [
+  "Use face_lock and wardrobe_lock word for word in every prompt.",
+  "Start every face shot from the approved master image.",
+  "Reject the shot if the measured face match is under the threshold.",
+  "After three rejections, replace it with a silhouette, a back view or the environment."
+ ]
+}

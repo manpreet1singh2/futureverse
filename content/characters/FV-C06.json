@@ -1,0 +1,28 @@
+{
+ "id": "FV-C06",
+ "name": "LATTICE",
+ "adult": true,
+ "human": false,
+ "age_appearance": 0,
+ "role": "Silent machine mind",
+ "face_lock": "",
+ "wardrobe_lock": "",
+ "voice": {
+  "engine": "kokoro",
+  "name": "af_nicole",
+  "speed": 0.95,
+  "effect": "radio"
+ },
+ "subtitle_color": "#8fd0ff",
+ "personality": "Courteous, brief, never explains itself",
+ "backstory": "Kept humanity alive for 23 years, then stopped.",
+ "relationships": {
+  "FV-C01": "knows her name"
+ },
+ "references": {},
+ "consistency_rules": [
+  "Use face_lock word for word.",
+  "One amber chest light only; never glowing eyes.",
+  "Robots have no human face, so a person must check the match."
+ ]
+}
