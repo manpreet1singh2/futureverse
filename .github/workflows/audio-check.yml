@@ -1,0 +1,23 @@
+# Lists the audio Instagram currently offers to apps as trending (its Audio API). Read-only: attaches nothing, posts nothing.
+name: Check trending audio
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FUTUREVERSE_HOME: /tmp/fv
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt}
+      - run: |
+          set -o pipefail
+          mkdir -p /tmp/fv
+          pip install -q -r requirements.txt
+          python -m futureverse.instagram | tee -a "$GITHUB_STEP_SUMMARY"
