@@ -15,10 +15,14 @@ URL = "https://models.github.ai/inference/chat/completions"
 
 
 def ask_github_model(prompt, model):
-    r, _, _ = request("POST", URL, timeout=180, action="story", headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"]}, body={
+    head = {"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "futureverse-writer"}
+    r, status, _ = request("POST", URL, timeout=180, action="story", headers=head, body={
         "model": model, "temperature": 1.0, "max_tokens": 3800, "response_format": {"type": "json_object"},
         "messages": [{"role": "system", "content": "You write original, emotionally precise science-fiction for 40-second films. Reply with one JSON object only."},
                      {"role": "user", "content": prompt}]})
+    if not r.get("choices"):
+        raise RuntimeError(f"HTTP {status}, unexpected reply: {json.dumps(r)[:300]}")
     return json.loads(r["choices"][0]["message"]["content"])
 
 
@@ -68,7 +72,7 @@ def write(count):
             try:
                 story = ask_github_model(stories.llm_prompt(category, errs, [e["title"] for e in existing]), model)
             except Exception as err:
-                errs = [mask(f"{model} did not answer: {err}")[:200]]; continue
+                errs = [mask(f"{model} did not answer: {err}")[:420]]; continue
             if isinstance(story, dict):
                 story["category"] = category
             errs = problems_with(story, existing)
@@ -78,11 +82,13 @@ def write(count):
                 print("Wrote:", story["title"])
                 break
         else:
-            print("Skipped one story:", "; ".join(errs)[:300])
+            print("Skipped one story:", "; ".join(errs)[:450])
+            if not added and "did not answer" in errs[0]:
+                break
     if added:
         AUTO.write_text(json.dumps(auto, ensure_ascii=False, indent=1) + "\n")
     print(f"{added} new episodes; {len(existing)} in total.")
-    return 0 if added or stock else 1
+    return 0 if added else 1
 
 
 if __name__ == "__main__":
