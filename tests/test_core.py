@@ -236,3 +236,50 @@ def test_cloud_planning_needs_no_installed_packages():
     out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, cwd=ROOT)
     assert out.returncode == 0 and SEEDS[0]["title"] in out.stdout, out.stderr[-400:]
 
+
+# ---- cloud story writer (free AI services, only with a key in the repository secrets)
+def writer_env(mp, tmp_path, answers, stock=0):
+    from futureverse import writer
+    mp.setattr(stories, "all_episodes", lambda: list(SEEDS[:10]))
+    mp.setattr(writer, "AUTO", tmp_path / "auto.json")
+    mp.setattr(writer, "unposted", lambda existing: stock)
+    mp.setattr(writer, "models", lambda p: {"gemini": ["gemini-9-flash"], "groq": ["gpt-oss-120b"]}[p])
+    it, calls = iter(answers), []
+
+    def ask(provider, model, prompt):
+        calls.append(provider); a = next(it)
+        if isinstance(a, Exception):
+            raise a
+        return a
+    mp.setattr(writer, "ask", ask)
+    return writer, calls
+
+
+def test_writer_does_nothing_without_a_key_or_when_enough_wait(monkeypatch, tmp_path):
+    for k in ("GEMINI_API_KEY", "GROQ_API_KEY", "OPENROUTER_API_KEY"):
+        monkeypatch.delenv(k, raising=False)
+    w, calls = writer_env(monkeypatch, tmp_path, [])
+    assert w.write(3) == 0 and not calls
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    w, calls = writer_env(monkeypatch, tmp_path, [], stock=99)
+    assert w.write(3) == 0 and not calls and not (tmp_path / "auto.json").exists()
+
+
+def test_writer_keeps_only_new_valid_stories_and_falls_back(monkeypatch, tmp_path):
+    monkeypatch.setenv("GEMINI_API_KEY", "k"); monkeypatch.setenv("GROQ_API_KEY", "k")
+    good = json.loads(json.dumps(SEEDS[15]))
+    w, calls = writer_env(monkeypatch, tmp_path, [RuntimeError("HTTP 429 quota"), dict(SEEDS[3], title="A Renamed Copy"), good])
+    assert w.write(1) == 1 and calls == ["gemini", "groq"] and not (tmp_path / "auto.json").exists()   # gemini down, groq's copy rejected
+    w, calls = writer_env(monkeypatch, tmp_path, [{"title": "broken"}, good])
+    assert w.write(1) == 0 and calls == ["gemini", "groq"]
+    assert [e["title"] for e in json.loads((tmp_path / "auto.json").read_text())] == [good["title"]]
+    assert w.problems_with(dict(good), SEEDS[:10] + [good]) == ["title already used"]
+
+
+def test_writer_picks_text_models_newest_first(monkeypatch):
+    from futureverse import writer
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    listing = {"data": [{"id": "models/" + n} for n in ("gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.8-flash-lite", "gemini-3.8-flash-image", "gemini-4-pro", "text-embedding-9")]}
+    monkeypatch.setattr(writer, "request", lambda *a, **k: (listing, 200, {}))
+    assert writer.models("gemini") == ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.8-flash-lite"]
+

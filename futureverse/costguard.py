@@ -10,6 +10,9 @@ FREE_HOSTS = {
     "www.googleapis.com": ("youtube", "Free quota; excess is refused, never billed", 400),
     "youtubeanalytics.googleapis.com": ("youtube", "Free quota", 400),
     "oauth2.googleapis.com": ("google-oauth", "Free", 1000),
+    "generativelanguage.googleapis.com": ("gemini", "Free tier only while billing is off on the key's Google project", 120),
+    "api.groq.com": ("groq", "Free plan; excess is refused unless a payment method is added", 120),
+    "openrouter.ai": ("openrouter", "Free models only; excess is refused unless credits are bought", 45),
 }
 LOCAL = {"127.0.0.1", "localhost", "::1"}
 
