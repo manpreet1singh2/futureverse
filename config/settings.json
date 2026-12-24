@@ -9,6 +9,7 @@
   "story_models": {},
   "hindi_model": "llama-3\\.3-70b",
   "audio_language": "hi",
+  "natural_voice": {"on": false, "reference": "kokoro", "exaggeration": 0.7, "cfg": 0.3, "temperature": 0.75, "timeout_s": 1800},
   "subtitle_language": "en",
   "min_quality_score": 85,
   "require_human_approval": true,

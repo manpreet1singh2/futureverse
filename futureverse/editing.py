@@ -11,6 +11,10 @@ LEAD, GAP, TAIL, END = .35, .28, .55, 2.6
 
 def plan(story, folder):
     """Speak every line, then give each scene the time its speech needs."""
+    try:
+        voice.prepare(story, folder)
+    except Exception as err:      # the natural voice is an extra: the standard voice speaks whatever is missing
+        print(f"::warning::The natural voice failed, the standard voice is used: {err}"[:300], flush=True)
     scenes, t = [], 0.0
     minimum = max(4.3, (settings()["video"]["min_seconds"] + 1.5 - END) / len(story["scenes"]))
     for i, s in enumerate(story["scenes"]):

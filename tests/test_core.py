@@ -412,3 +412,41 @@ def test_kaggle_job_is_complete_and_the_kernel_holds_no_secrets(monkeypatch):
     monkeypatch.setenv("KAGGLE_USERNAME", "someone"); monkeypatch.setenv("KAGGLE_KEY", "KGAT_abc")
     assert kaggle._env()[1]["KAGGLE_API_TOKEN"] == "KGAT_abc"
 
+
+
+# ---- natural voice
+FAKE_VOICE = '''
+import json, sys, numpy as np, soundfile as sf
+job = json.load(open(sys.argv[1], encoding="utf-8"))
+for n, line in enumerate(job["lines"]):
+    if "SKIP" in line["text"] or (line["text"].startswith("Once") and job["attempt"] == 0):
+        continue
+    sec = max(.5, .08 * len(line["text"]))
+    sf.write(line["out"], .3 * np.sin(np.arange(int(sec * 24000)) * .05), 24000)
+json.dump({"lines": {}}, open(job["report"], "w"))
+'''
+
+
+def test_natural_voice_is_all_or_nothing_and_off_by_default(tmp_path, monkeypatch):
+    import sys, soundfile as sf
+    from pathlib import Path
+    from futureverse import voice
+    story = {"title": "T", "scenes": [{"lines": [{"speaker": "FV-C00", "text": "Once there was a quiet lighthouse.", "hi": "एक शांत प्रकाशस्तंभ था।"}, {"speaker": "FV-C03", "text": "I kept it burning.", "hi": "मैंने उसे जलाए रखा।", "urgent": True}]},
+                                      {"lines": [{"speaker": "FV-C00", "text": "Nobody came."}]}]}
+    script = tmp_path / "fake.py"; script.write_text(FAKE_VOICE)
+    monkeypatch.setattr(voice, "SCRIPT", script)
+    a = tmp_path / "a"; a.mkdir()
+    assert voice.prepare(story, a) == 0 and not list(a.glob("*.wav"))                      # switched off in the settings
+    on = {"on": True, "reference": "builtin"}
+    monkeypatch.setattr(voice, "_python", lambda: Path("/nonexistent/python"))
+    assert voice.prepare(story, a, on) == 0                                                 # not installed: the standard voice is used
+    monkeypatch.setattr(voice, "_python", lambda: Path(sys.executable))
+    assert voice.prepare(story, a, on) == 3
+    files = sorted(f.name for f in a.glob("voice_hi_*.wav"))
+    assert files == ["voice_hi_0_0.wav", "voice_hi_0_1.wav", "voice_hi_1_0.wav"] and sf.info(a / files[0]).samplerate == 48000 and not list(a.glob("*.nat.wav"))
+    job = json.loads((a / "voice_job.json").read_text(encoding="utf-8"))
+    assert job["lines"] and all(x["language"] in ("hi", "en") and "।" not in x["text"] for x in job["lines"])
+    b = tmp_path / "b"; b.mkdir()
+    story["scenes"][1]["lines"][0]["text"] = "SKIP this one."
+    assert voice.prepare(story, b, on) == 0 and not list(b.glob("*.wav"))                   # one line failed twice: nothing is kept
+    assert voice._sound("एक शांत प्रकाशस्तंभ था", 2.0) and not voice._sound("एक शांत प्रकाशस्तंभ था", 30) and not voice._sound("...", 1)
