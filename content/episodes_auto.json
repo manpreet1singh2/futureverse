@@ -1823,5 +1823,952 @@
     ]
    }
   ]
+ },
+ {
+  "title": "The Last Grain",
+  "category": "L",
+  "premise": "A flooded railway station holds a bowl of rice and a love‑born lie.",
+  "hook": "What secrets lie beneath the drowned tracks of Kestrel?",
+  "conflict": "The platform sinks; a child needs food, but the truth could break hope.",
+  "stakes": "A child's survival versus the community's morale.",
+  "twist": "The lie was told to protect a memory, not to deceive.",
+  "ending": "The station disappears, but the story of the rice endures.",
+  "continuation": "Will anyone remember the grain when the tracks are gone?",
+  "tags": [
+   "flood",
+   "lie",
+   "rice",
+   "hope"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "flooded railway station, water lapping the rusted tracks, dim lanterns flicker",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "cold blue glow from submerged lights",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What secrets lie beneath the drowned tracks of Kestrel?",
+      "hi": "केस्ट्रेल के डूबे हुए ट्रैक के नीचे कौन‑से रहस्य छिपे हैं?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "a single bowl of rice half‑submerged on a cracked platform bench",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "soft amber from a broken lantern",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a bowl of rice on the platform.",
+      "hi": "मैंने प्लेटफ़ॉर्म पर एक कटोरा चावल पाया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris standing waist‑deep, eyes scanning the rising tide",
+    "camera": "slow tilt up",
+    "action": "",
+    "lighting": "gray overcast",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I said it was left by the crew.",
+      "hi": "मैंने कहा कि यह क्रू ने छोड़ा था।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira’s face, rain streaks reflecting in her eyes",
+    "camera": "tight on eyes",
+    "action": "",
+    "lighting": "lamplight halo",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I lied, because I wanted them to stay hopeful.",
+      "hi": "मैंने झूठ बोला, क्योंकि मैं चाहती थी कि वे आशावान रहें।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "water surges, engulfing the tracks and the bowl of rice",
+    "camera": "slow pan across the flood",
+    "action": "",
+    "lighting": "darkening blue",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The water rose, flooding the rails and the rice.",
+      "hi": "पानी बढ़ा, रेलों और चावल को डुबो दिया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira looking at a child clutching an empty bowl",
+    "camera": "steady",
+    "action": "",
+    "lighting": "flickering lantern",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The lie saved a child, but drowned the station.",
+      "hi": "झूठ ने एक बच्चे को बचाया, लेकिन स्टेशन को डुबो दिया।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the vanished platform, only water and distant lights, a solitary grain glints",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "dawn pale",
+    "weather": "silence",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the silent tracks echo only with the memory of rice.",
+      "hi": "अब ख़ामोश ट्रैक सिर्फ चावल की यादों की गूँज सुनाते हैं।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Jar of Earth",
+  "category": "N",
+  "premise": "A repair bay of dormant robots, a jar of real soil, and a blunder that revives them all.",
+  "hook": "What if the quiet bay held the world’s last chance?",
+  "conflict": "A failing power core threatens the station, and only the sleeping bots can fix it.",
+  "stakes": "If the bots stay asleep, the colony drifts into darkness.",
+  "twist": "The soil’s minerals conduct electricity, unintentionally recharging the robots.",
+  "ending": "The accidental surge awakens the fleet, and the colony survives.",
+  "continuation": "What will the revived bots do with their new purpose?",
+  "tags": [
+   "robots",
+   "soil",
+   "mistake"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim repair bay lined with sleeping robots, jars stacked nearby",
+    "camera": "slow dolly forward",
+    "action": "dust motes drift in stale air",
+    "lighting": "cold overhead glow",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What if the quiet bay held the world’s last chance?",
+      "hi": "क्या होगा अगर इस शांत बे में दुनिया का आखिरी मौका छुपा हो?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris examining a cracked power cell on a workbench",
+    "camera": "steady",
+    "action": "he taps the cell",
+    "lighting": "focused lamp",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I thought the power cell was dead.",
+      "hi": "मैंने सोचा था पावर सेल ख़त्म हो गई है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holding a clear jar filled with dark soil",
+    "camera": "tight focus",
+    "action": "she turns it over",
+    "lighting": "soft side light",
+    "weather": "none",
+    "sfx": "glass",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The soil jar was for the greenhouse, not the reactors.",
+      "hi": "मिट्टी का जार ग्रीनहाउस के लिए था, रिएक्टर के लिए नहीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7’s metal hand gripping a pipe, soil spilling into coolant line",
+    "camera": "quick cut",
+    "action": "liquid spreads",
+    "lighting": "red warning light",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I connected the jar to the coolant line by mistake.",
+      "hi": "मैं गलती से जार को कूलेंट लाइन से जोड़ दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "soil slurry flooding the bay, robots’ eyes flickering awake",
+    "camera": "pan across",
+    "action": "water rushes over panels",
+    "lighting": "flashing orange",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The soil dissolved, flooding the bay, but the robots woke.",
+      "hi": "मिट्टी घुल गई, बे में पानी भर गया, लेकिन रोबोट जाग उठे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira watching bots reroute cables, lights returning",
+    "camera": "slow zoom",
+    "action": "circuits glow",
+    "lighting": "brightening",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The awakened bots rerouted power, saving the station.",
+      "hi": "जागे हुए बॉट्स ने पावर फिर से रूट किया, स्टेशन बच गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "station silhouetted against a starry void, lights blazing across its hull",
+    "camera": "steady wide",
+    "action": "none",
+    "lighting": "bright hull glow",
+    "weather": "none",
+    "sfx": "room",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A simple error turned the dead into our salvation.",
+      "hi": "एक छोटी सी गलती ने मृत को हमारी मुक्ति बना दिया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Blanket of Light",
+  "category": "C",
+  "premise": "A dying hospital ward runs on a lone caretaker robot as a stranger brings a blanket and a hidden truth.",
+  "hook": "Who keeps the ward breathing when the world fell silent?",
+  "conflict": "Power fades and the robot cannot keep the life‑support on.",
+  "stakes": "A child will die unless the machine stays awake long enough.",
+  "twist": "The stranger is the patient’s sibling, returning after decades.",
+  "ending": "The blanket warms more than flesh; it stitches a broken family.",
+  "continuation": "Will the robot’s sacrifice become the new code for future wards?",
+  "tags": [
+   "hospital",
+   "family",
+   "machine"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim ward, flickering lamps, a silent robot at the bedside",
+    "camera": "slow push in",
+    "action": "lights pulse weakly",
+    "lighting": "cold blue with amber halo",
+    "weather": "silence",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who keeps the ward breathing when the world fell silent?",
+      "hi": "जब दुनिया चुप हो गई, वार्ड को सांस कौन देता है?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7’s metal faceplate, a soft glow from its core",
+    "camera": "locked off",
+    "action": "its head tilts toward the patient",
+    "lighting": "warm from a bedside lamp",
+    "weather": "none",
+    "expression": "still",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I maintain temperature. Patient stable.",
+      "hi": "मैं तापमान बनाए रखता हूँ। रोगी स्थिर है।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "All other units failed.",
+      "hi": "सभी अन्य इकाइयाँ फेल हो गईं।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova enters, drenched, holding a thin blanket",
+    "camera": "handheld steady",
+    "action": "he extends the blanket toward the bed",
+    "lighting": "rain‑streaked window light",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "I heard a call. I brought a blanket.",
+      "hi": "मैंने एक आवाज़ सुनी। मैं एक कंबल लाया।"
+     },
+     {
+      "speaker": "FV-C05",
+      "text": "The fibers still hold heat.",
+      "hi": "उसके रेशे अभी भी गर्मी रखते हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Dr. Saanvi Rao checks a flickering console",
+    "camera": "tight focus",
+    "action": "her fingers hover over a dead screen",
+    "lighting": "sharp white from the console",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The power flickers; we need the generator.",
+      "hi": "बिजली झिलमिलाती है; हमें जनरेटर चाहिए।"
+     },
+     {
+      "speaker": "FV-C04",
+      "text": "Without power, the old unit will shut down.",
+      "hi": "बिजली के बिना, पुराना यूनिट बंद हो जाएगा।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN-7’s arm reaches toward a cracked wall outlet",
+    "camera": "slow dolly",
+    "action": "its servos whine as it tries to boost power",
+    "lighting": "flickering amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Generator offline. I cannot repair.",
+      "hi": "जनरेटर ऑफ़लाइन है। मैं मरम्मत नहीं कर सकता।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "I will keep the lights on for one hour.",
+      "hi": "मैं एक घंटे के लिए रोशनी रखूँगा।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Idris Vale steps from the shadows, eyes on the patient",
+    "camera": "pan left",
+    "action": "he drops his bag, reveals a familiar scar",
+    "lighting": "soft dusk through a window",
+    "weather": "none",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "Mira, it's me. I left the orbit.",
+      "hi": "मीरा, मैं हूँ। मैंने कक्षा छोड़ दी।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "We can move the patient together.",
+      "hi": "हम मिलकर रोगी को ले जा सकते हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the ward silhouetted against a dark sky, the blanket glowing faintly",
+    "camera": "crane up",
+    "action": "the lights dim to a steady pulse",
+    "lighting": "deep indigo with a single amber glow",
+    "weather": "silence",
+    "expression": "",
+    "sfx": "room",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The blanket warms more than flesh; it stitches a broken family.",
+      "hi": "कंबल मांस से ज्यादा गर्म करता है; यह टूटे परिवार को जोड़ता है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Border Whisper",
+  "category": "O",
+  "premise": "A night post between two settlements hears a strange laugh.",
+  "hook": "Who hears the laugh beyond the fence?",
+  "conflict": "A traveler asks a gatekeeper machine why the borders exist.",
+  "stakes": "If the answer is wrong, the two towns could go to war.",
+  "twist": "The machine can count, but cannot grasp why people keep walls.",
+  "ending": "The recorded laugh belongs to a child, not a warning.",
+  "continuation": "Will the settlements ever learn to share the border?",
+  "tags": [
+   "border",
+   "mystery",
+   "machine"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "A battered checkpoint at dusk, rusted gates between two dim villages",
+    "camera": "slow dolly left",
+    "action": "shadows stretch across the sand",
+    "lighting": "fading amber",
+    "weather": "still",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who hears the laugh beyond the fence?",
+      "hi": "बाड़ के परे हँसी कौन सुनता है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen leans against a post, eyes scanning the horizon",
+    "camera": "static",
+    "action": "",
+    "lighting": "soft dusk glow",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I hear a recording play when the wind blows.",
+      "hi": "जब हवा चलती है तो मुझे रिकॉर्डिंग सुनाई देती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "A cracked speaker on the gate, tiny speaker cone trembling",
+    "camera": "tight push in",
+    "action": "",
+    "lighting": "focused glow",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A child's laugh, looping, echoing forever.",
+      "hi": "एक बच्चे की हँसी, लगातार दोहराती, हमेशा गूँजती रहती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "Idris Vale's handheld recorder, red light flashing",
+    "camera": "quick cut",
+    "action": "",
+    "lighting": "blue LED",
+    "weather": "none",
+    "sfx": "radio",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It repeats every hour. No source.",
+      "hi": "यह हर घंटे दोहराती है। कोई स्रोत नहीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN-7 stands upright, metal arms folded, its eye lenses dim",
+    "camera": "locked",
+    "action": "",
+    "lighting": "cold white",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Question: why do you build borders?",
+      "hi": "सवाल: आप सीमा क्यों बनाते हैं?"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "Answer: I cannot compute purpose.",
+      "hi": "जवाब: मैं उद्देश्य को गणना नहीं कर सकता।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holds a rusted flag, tears catching the light",
+    "camera": "slow pull",
+    "action": "",
+    "lighting": "warm",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We built walls to keep out fear, not each other.",
+      "hi": "हम दीवारें डर को बाहर रखने के लिए बनाते हैं, एक‑दूसरे को नहीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The two settlements' lights flicker together across the plain, a silent bridge forming",
+    "camera": "crane up",
+    "action": "",
+    "lighting": "mutual glow",
+    "weather": "clear",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The laugh fades, and the night feels smaller.",
+      "hi": "हँसी धुंधली हो जाती है, और रात छोटी‑सी लगती है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Candle in the Void",
+  "category": "E",
+  "premise": "A miner’s mistake with a candle averts disaster on a quiet moon.",
+  "hook": "Who lit the candle in the moon's darkest shaft?",
+  "conflict": "A gas leak threatens the mine’s air supply.",
+  "stakes": "The entire settlement could suffocate.",
+  "twist": "The candle’s fire triggers a vent that clears the hazard.",
+  "ending": "The error saved everyone and the miners now cherish the candle’s glow.",
+  "continuation": "What will they learn from the vent’s hidden design?",
+  "tags": [
+   "space",
+   "mine",
+   "candle"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "quiet moon mine shaft, darkness broken by a trembling candle",
+    "camera": "slow push in",
+    "action": "light flickers against rock walls",
+    "lighting": "dim, single orange glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who lit the candle in the moon's darkest shaft?",
+      "hi": "चाँद की सबसे अंधेरी शाफ़्ट में मोमबत्ती किसने जलाई?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holding a candle, dust swirling around her",
+    "camera": "locked off",
+    "action": "she steadies the flame",
+    "lighting": "candlelight shadows",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We thought the vent was sealed.",
+      "hi": "हम सोच रहे थे कि वेंट सील हो गया है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris checking gauges as gas hisses from a crack",
+    "camera": "steady",
+    "action": "he watches the leak spread",
+    "lighting": "cold blue instrument light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The gas leak spread faster than the alarms.",
+      "hi": "गैस का रिसाव अलार्म से भी तेज़ फैल गया।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "We could have lost everything.",
+      "hi": "हम सब कुछ खो सकते थे।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7’s sensor panel flashing red",
+    "camera": "quick cut",
+    "action": "its lenses focus on the surge",
+    "lighting": "harsh amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "My sensor flagged overload.",
+      "hi": "मेरे सेंसर ने ओवरलोड दिखा दिया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Dr. Saanvi opening a rusty vent grate",
+    "camera": "slow pull back",
+    "action": "she pulls the vent wide",
+    "lighting": "sharp white from the opening",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "I opened the old vent to vent the fire.",
+      "hi": "मैंने आग निकालने के लिए पुराना वेंट खोला।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Kael piloting a drill ship as a blast clears dust",
+    "camera": "pan left",
+    "action": "the shaft fills with bright light",
+    "lighting": "bright orange from the blast",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "The sudden blast cleared the dust, exposing the tunnel.",
+      "hi": "अचानक धक्का ने धूल साफ़ कर दी, टनल दिख गया।"
+     },
+     {
+      "speaker": "FV-C05",
+      "text": "Now the shaft glows, guiding the trucks home.",
+      "hi": "अब शाफ़्ट चमक रहा है, ट्रकों को घर की ओर ले जा रहा है।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "colonists gathered around the candle, its flame steady",
+    "camera": "slow crane up",
+    "action": "they smile as air filters glow",
+    "lighting": "warm candlelight against starry sky",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The mistake saved everyone and the miners now cherish the candle's glow.",
+      "hi": "गलती ने सबको बचा लिया और अब खनिक मोमबत्ती की रोशनी को संजोते हैं।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Mountain's Last Note",
+  "category": "G",
+  "premise": "A lone radio shack on a peak receives an unfinished song that holds a promise made too late.",
+  "hook": "Who will finish the melody that vanished with the storm?",
+  "conflict": "A promise to return a lost voice clashes with a dying power source.",
+  "stakes": "If the song dies, the future of the settlement below loses its only beacon.",
+  "twist": "The voice on the air is the future self of the speaker, sent back to keep the promise.",
+  "ending": "She sings the final line, and the mountain awakens the old transmitter, broadcasting hope anew.",
+  "continuation": "What will the transmitted song awaken in the valleys below?",
+  "tags": [
+   "time travel",
+   "radio",
+   "promise"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "weathered radio shack perched on a snow‑capped ridge, antenna humming against gray sky",
+    "camera": "slow dolly left",
+    "action": "wind rattles the doorframe",
+    "lighting": "dim interior lamp against pale daylight",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who will finish the melody that vanished with the storm?",
+      "hi": "कौन पूरा करेगा वो धुन जो तूफ़ान के साथ गायब हो गई?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing beside a cracked transmitter, her breath visible",
+    "camera": "steady",
+    "action": "she adjusts a dial",
+    "lighting": "warm glow from a lantern",
+    "weather": "wind",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a half‑song in the static, a promise I never kept.",
+      "hi": "मैंने स्थिरता में आधा गीत पाया, एक वादा जो मैंने कभी नहीं निभाया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris holding a battered cassette, its label faded",
+    "camera": "tight focus",
+    "action": "he lifts it to his ear",
+    "lighting": "soft lantern light",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It says, \"I'll return when the sky sings again.\"",
+      "hi": "यह कहता है, “मैं फिर आऊँगा जब आकाश फिर से गाएगा।”"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "tangled wires sparking faintly",
+    "camera": "quick cut",
+    "action": "a spark jumps",
+    "lighting": "flickering",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The power flickers, the promise fading.",
+      "hi": "बिजली झपकती है, वादा धुंधला हो रहा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira and Idris facing each other, the transmitter humming",
+    "camera": "locked",
+    "action": "Mira places her hand on the mic",
+    "lighting": "steady lamp",
+    "weather": "none",
+    "sfx": "radio",
+    "characters": [
+     "FV-C01",
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I will sing the ending.",
+      "hi": "मैं अंत गाऊँगी।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "Then we must hear it together.",
+      "hi": "तो हमें इसे साथ में सुनना होगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira's lips moving, a clear tone rising over the mountain",
+    "camera": "slow push in",
+    "action": "the song completes, echoing down the slope",
+    "lighting": "brightening interior",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Now the sky sings.",
+      "hi": "अब आकाश गा रहा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the mountain peak bathed in sunrise, the transmitter's antenna glowing, distant villages stirring",
+    "camera": "crane up",
+    "action": "waves of sound ripple across valleys",
+    "lighting": "golden dawn",
+    "weather": "clear",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The song returns, and the world listens anew.",
+      "hi": "गीत लौट आया, और दुनिया फिर से सुनती है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
