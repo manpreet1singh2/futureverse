@@ -77,6 +77,8 @@ def test():
     """One clip only, kept in samples/kaggle so it can be looked at. Posts nothing."""
     import cv2
     from .cloud import all_episodes
+    from .config import git_identity
+    git_identity()
     e = all_episodes()[8]
     work = job(e, only=1)
     out, keep = Path("/tmp/fv/kaggle"), ROOT / "samples/kaggle"

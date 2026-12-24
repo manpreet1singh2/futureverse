@@ -138,7 +138,7 @@ def assemble(story, pl, clips, folder, out, seed):
                  f"eq=brightness='-0.42*clip((t-{fade:.3f})/0.7,0,1)':eval=frame,ass='{subs}':fontsdir='{fonts}',format=yuv420p[v]")
     chain.append(f"[{n}:a]{_loudnorm(folder / 'mix.wav')},afade=t=out:st={pl['total'] - .5:.3f}:d=0.5[a]")
     ff(*args, "-i", folder / "mix.wav", "-filter_complex", ";".join(chain), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium",
-       "-crf", "19", "-maxrate", "14M", "-bufsize", "28M", "-profile:v", "high", "-g", "60", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+       "-crf", "19", "-maxrate", "14M", "-bufsize", "28M", "-profile:v", "high", "-g", "60", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
        "-t", f"{pl['total']:.3f}", "-movflags", "+faststart", "-map_metadata", "-1", out)
     cover = out.with_suffix(".jpg")
     best = max(range(n), key=lambda i: (story["scenes"][i]["shot"] == "close", -i))

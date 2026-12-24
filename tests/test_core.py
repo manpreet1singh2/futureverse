@@ -462,3 +462,68 @@ def test_natural_voice_is_all_or_nothing_and_off_by_default(tmp_path, monkeypatc
     assert voice.prepare(story, d, on) == 3                                                 # a line whose words were heard wrongly is spoken again
     assert max(r["tries"] for r in json.loads((d / "voice_report.json").read_text(encoding="utf-8"))) == 2
     assert voice._sound("एक शांत प्रकाशस्तंभ था", 2.0) and not voice._sound("एक शांत प्रकाशस्तंभ था", 30) and not voice._sound("...", 1)
+
+
+def test_jobs_on_github_get_a_name_for_their_commits(monkeypatch):
+    import subprocess
+    from futureverse import config
+    calls = []
+    monkeypatch.setattr(subprocess, "run", lambda a, **k: calls.append(a))
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    config.git_identity()
+    assert calls == []                                   # never touches a developer's own git settings
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    config.git_identity()
+    assert [c[3:5] for c in calls] == [["config", "user.name"], ["config", "user.email"]]
+
+
+def test_trending_audio_is_only_read(monkeypatch):
+    from futureverse import instagram
+    monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_ACCESS_TOKEN", "t")
+    seen = []
+    monkeypatch.setattr(instagram, "_call", lambda method, path, action, **kw: seen.append((method, path, kw)) or {"data": [{"title": "x"}]})
+    assert instagram.trending("music") == [{"title": "x"}]
+    assert seen == [("GET", "ig_audio", {"params": {"audio_type": "music", "user_id": "1"}})]
+
+
+def upload_env(monkeypatch, private_home, uploads, statuses):
+    """uploads: what the upload server does on each try (None = accepts, or an ApiError). statuses: what each container reports when asked."""
+    monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_ACCESS_TOKEN", "t" * 12)
+    made, slept = [], []
+    def call(method, path, action, **kw):
+        if action == "create container":
+            made.append(f"box{len(made) + 1}"); return {"id": made[-1]}
+        return {"status_code": statuses[path].pop(0) if len(statuses[path]) > 1 else statuses[path][0]}
+    def req(method, url, **kw):
+        err = uploads.pop(0)
+        if err:
+            raise err
+        return {"success": True}, 200, {}
+    monkeypatch.setattr(instagram, "_call", call); monkeypatch.setattr(instagram, "request", req)
+    monkeypatch.setattr(instagram.time, "sleep", slept.append)
+    f = private_home / "v.mp4"; f.write_bytes(b"123")
+    return f, made, slept
+
+
+FALSE_ALARM = lambda: ApiError("HTTP 400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}", 400, {}, definite=True)
+
+
+def test_upload_false_alarm_is_checked_instead_of_giving_up(monkeypatch, private_home):
+    f, made, slept = upload_env(monkeypatch, private_home, [FALSE_ALARM()], {"box1": ["IN_PROGRESS", "FINISHED"]})
+    assert instagram.deliver(f, "c") == "box1" and made == ["box1"]          # the same container: Instagram had the film all along
+
+
+def test_upload_is_sent_again_only_into_a_new_container(monkeypatch, private_home):
+    f, made, slept = upload_env(monkeypatch, private_home, [FALSE_ALARM(), None], {"box1": ["IN_PROGRESS"], "box2": ["FINISHED"]})
+    assert instagram.deliver(f, "c") == "box2" and made == ["box1", "box2"] and 90 in slept
+    f, made, slept = upload_env(monkeypatch, private_home, [FALSE_ALARM()] * 3, {f"box{i}": ["IN_PROGRESS"] for i in (1, 2, 3)})
+    with pytest.raises(ApiError):
+        instagram.deliver(f, "c")
+    assert made == ["box1", "box2", "box3"]                                   # three tries, then the run fails and backs off as before
+
+
+def test_a_real_refusal_is_not_tried_again(monkeypatch, private_home):
+    f, made, slept = upload_env(monkeypatch, private_home, [ApiError("HTTP 401: {'error': {'code': 190}}", 401, {}, definite=True)], {})
+    with pytest.raises(ApiError):
+        instagram.deliver(f, "c")
+    assert made == ["box1"] and slept == []

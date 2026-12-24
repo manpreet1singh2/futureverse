@@ -190,6 +190,8 @@ def unposted(existing):
 
 
 def write(count):
+    from .config import git_identity
+    git_identity()
     s = settings()
     routes = []
     for p in available():

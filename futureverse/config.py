@@ -20,6 +20,14 @@ def load_env(path=None):
                 os.environ.setdefault(k.strip(), v.strip().strip('"'))
 
 
+def git_identity():
+    """On GitHub the jobs commit their results and then rebase on main. The rebase needs a name, or it stops with 'empty ident name' and the results are lost."""
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        import subprocess
+        for k, v in (("user.name", "github-actions[bot]"), ("user.email", "41898282+github-actions[bot]@users.noreply.github.com")):
+            subprocess.run(["git", "-C", str(ROOT), "config", k, v], check=False)
+
+
 def home():
     return Path(os.environ.get("FUTUREVERSE_HOME") or ROOT / "data").expanduser()
 

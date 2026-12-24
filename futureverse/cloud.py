@@ -97,7 +97,9 @@ def sample(index):
     import shutil
     import cv2
     from . import db, pipeline, stories
+    from .config import git_identity
     from .media import ff
+    git_identity()
     e = all_episodes()[index]
     rid = db.add_reel(e, stories.fingerprint(e), stories.caption(e), is_test=True)
     t = time.time()
@@ -129,8 +131,7 @@ def post():
     hold = (max(times) + pace()[0] - time.time()) if times else 0
     if 0 < hold <= 3000:                      # the film was ready early: keep the posts one full gap apart
         print(f"Ready early. Waiting {hold:.0f} s so posts stay evenly spaced.", flush=True); time.sleep(hold)
-    box = instagram.upload(r["video_path"], r["caption"])
-    instagram.wait_ready(box)
+    box = instagram.deliver(r["video_path"], r["caption"])
     media = instagram.publish(box)
     print(f"Published: {e['title']} (technical score {q['score']}, media {media})")
     return 0

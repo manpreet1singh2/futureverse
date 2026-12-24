@@ -168,6 +168,8 @@ def heard(audio, lang):
 def test(index=8):
     """Speak one episode three ways and keep the recordings in samples/voice, to be listened to and compared. Posts nothing."""
     from .cloud import all_episodes
+    from .config import git_identity
+    git_identity()
     e, lang, keep = all_episodes()[index], settings()["audio_language"], ROOT / "samples/voice"
     keep.mkdir(parents=True, exist_ok=True)
     for old in keep.glob("*"):
