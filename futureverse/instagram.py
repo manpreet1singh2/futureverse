@@ -118,7 +118,7 @@ def insights(media_id):
 def trending(kind="music", search=None):
     """The audio Instagram currently offers to apps (its Audio API, Facebook Login only): trending, or matching a search. Read-only: nothing is attached or posted."""
     d = _call("GET", "ig_audio", "trending audio", params={"audio_type": kind, "user_id": creds()[0], **({"search_query": search} if search else {})})
-    return d.get("data", []) if isinstance(d, dict) else d
+    return (d.get("audio") or d.get("data") or []) if isinstance(d, dict) else d      # Instagram answers {"audio": [...], "paging": {...}}
 
 
 if __name__ == "__main__":
@@ -129,12 +129,12 @@ if __name__ == "__main__":
         what = f"{kind} for the search '{search}'" if search else f"trending {kind}"
         try:
             raw = _call("GET", "ig_audio", "trending audio", params={"audio_type": kind, "user_id": creds()[0], **({"search_query": search} if search else {})})
-            got = raw.get("data", []) if isinstance(raw, dict) else raw
+            got = (raw.get("audio") or raw.get("data") or []) if isinstance(raw, dict) else raw
             shape = ", ".join(f"{k}: {type(v).__name__}" for k, v in sorted(raw.items())) if isinstance(raw, dict) else type(raw).__name__
             print(f"## {what}: {len(got)} offered to this app (the answer holds: {shape or 'nothing'})")
             for a in got[:8]:
                 who = a.get("display_artist") or a.get("ig_username") or "?"
-                print(f"- {a.get('title') or '?'} | {who} | {round((a.get('duration_in_ms') or 0) / 1000)} s")
+                print(f"- {a.get('title') or '?'} | {who} | {round((a.get('duration_in_ms') or 0) / 1000)} s | fields: {', '.join(sorted(k for k, v in a.items() if v not in (None, '')))}")
         except ApiError as err:
             bad += 1
             print(mask(f"## {what}: NOT available to this app. Instagram answered: {err}")[:600])

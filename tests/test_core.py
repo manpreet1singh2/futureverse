@@ -481,7 +481,7 @@ def test_trending_audio_is_only_read(monkeypatch):
     from futureverse import instagram
     monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_ACCESS_TOKEN", "t")
     seen = []
-    monkeypatch.setattr(instagram, "_call", lambda method, path, action, **kw: seen.append((method, path, kw)) or {"data": [{"title": "x"}]})
+    monkeypatch.setattr(instagram, "_call", lambda method, path, action, **kw: seen.append((method, path, kw)) or {"audio": [{"title": "x"}], "paging": {}})
     assert instagram.trending("music") == [{"title": "x"}]
     assert seen == [("GET", "ig_audio", {"params": {"audio_type": "music", "user_id": "1"}})]
 
