@@ -1,0 +1,904 @@
+[
+ {
+  "title": "The Pawn at Noon",
+  "category": "C",
+  "premise": "A desert well hides a chess piece that a waiting machine guards.",
+  "hook": "Why does the well still whisper at high noon?",
+  "conflict": "A traveler must decide whether to move the pawn or leave it.",
+  "stakes": "If the pawn is moved, the well will run dry and the desert will swallow the settlement.",
+  "twist": "The machine chose to wait because the pawn is a timer for the well's heart.",
+  "ending": "The pawn stays, the well flows, and the desert learns patience.",
+  "continuation": "What will the machine do when the sun finally sets?",
+  "tags": [
+   "desert",
+   "chess",
+   "machine",
+   "choice"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "sun‑blazed dunes surrounding a cracked stone well, heat wavering",
+    "camera": "slow dolly in",
+    "action": "sunlight crowns the well’s rim",
+    "lighting": "harsh white noon light",
+    "weather": "dry wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why does the well still whisper at high noon?",
+      "hi": "क्यों दोपहर के समय भी कुआँ फुसफुसाता रहता है?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneels at the well edge, a wooden pawn half‑buried in sand",
+    "camera": "steady close",
+    "action": "she brushes sand from the piece",
+    "lighting": "bright noon shadows",
+    "weather": "dry wind",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I came for water, but found a pawn on stone.",
+      "hi": "मैं पानी लेने आई थी, पर पत्थर पर एक प्यादा मिला।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examines the pawn, his visor reflecting the sky",
+    "camera": "tight focus",
+    "action": "he tilts his head",
+    "lighting": "sharp contrast",
+    "weather": "dry wind",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The pawn is a clue, not a game.",
+      "hi": "प्यादा संकेत है, खेल नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN‑7’s chrome arm rests on the well’s stone lip",
+    "camera": "static",
+    "action": "its servos hum faintly",
+    "lighting": "neutral metal sheen",
+    "weather": "dry wind",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will wait here until the sun moves.",
+      "hi": "मैं यहाँ तब तक इंतज़ार करूँगा जब तक सूरज नहीं चलता।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "The well’s shadow shifts, unveiling a faded chessboard etched into stone",
+    "camera": "slow pan",
+    "action": "the pattern glints in the sun",
+    "lighting": "bright noon",
+    "weather": "dry wind",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The well's shadow shifts, revealing a cracked chessboard beneath.",
+      "hi": "कुएँ की छाया हिलती है, और नीचे फटा हुआ शतरंज बोर्ड दिखता है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira looks up at the machine, water glimmering in the well",
+    "camera": "locked off",
+    "action": "she sighs",
+    "lighting": "bright noon",
+    "weather": "dry wind",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "So the water guards a move we never saw.",
+      "hi": "तो पानी एक चाल की रक्षा कर रहा है जो हमने कभी नहीं देखी।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Distant dunes at dusk, the well’s water level lowered, the pawn still in place",
+    "camera": "slow crane out",
+    "action": "the sun slips behind the horizon",
+    "lighting": "warm amber",
+    "weather": "cool breeze",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "When the pawn falls, the well runs dry at dusk.",
+      "hi": "जब प्यादा गिरता है, तो शाम को कुआँ सूख जाता है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Echoes from the Mountain",
+  "category": "G",
+  "premise": "A lone radio shack on a peak receives a child's drawing through time, and a machine is asked a question it cannot answer.",
+  "hook": "What if the past could hear our radio?",
+  "conflict": "The machine must decide whether to reply to an impossible question.",
+  "stakes": "A child's memory may be lost forever if the answer is never heard.",
+  "twist": "The answer lies not in data but in the silence between words.",
+  "ending": "The mountain radio goes dark, yet the drawing remains, forever unanswered.",
+  "continuation": "What will the next generation hear when they climb the ridge?",
+  "tags": [
+   "time travel",
+   "radio",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "ancient radio shack perched on a snow‑capped mountain, antenna trembling",
+    "camera": "slow pan left",
+    "action": "wind rattles the rusted dish",
+    "lighting": "cold sunrise",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What if the past could hear our radio?",
+      "hi": "क्या अगर अतीत हमारी रेडियो सुन सके?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira inside the shack, hands on a cracked transmitter",
+    "camera": "locked off",
+    "action": "she adjusts a frequency knob",
+    "lighting": "dim amber glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I hear static from the old mountain shack.",
+      "hi": "मैं पुराने पहाड़ी शैक से शोर सुन रही हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a crayon drawing of a simple house with a bright door, taped to the console",
+    "camera": "tight focus",
+    "action": "the paper flutters with the breeze",
+    "lighting": "soft lamp light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A crayon sketch of a house glows in the signal.",
+      "hi": "सिग्नल में एक क्रेयॉन स्केच वाला घर चमक रहा है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7 robot arm hovering over the transmitter",
+    "camera": "steady close",
+    "action": "its lens flickers",
+    "lighting": "blue panel light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I cannot answer why the child drew a door.",
+      "hi": "मैं नहीं बता सकता कि बच्चा ने दरवाज़ा क्यों बनाया।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "mountain ridge, clouds rolling past the antenna",
+    "camera": "slow tilt up",
+    "action": "the signal fades",
+    "lighting": "grey dawn",
+    "weather": "clouds",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The machine asks the same question back, silent.",
+      "hi": "मशीन वही सवाल वापस पूछती है, चुपचाप।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira leaning against the shack wall, eyes on the horizon",
+    "camera": "slow dolly right",
+    "action": "she sighs",
+    "lighting": "pale sunrise",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Maybe the answer lives in the echo of the wind.",
+      "hi": "शायद जवाब हवा की गूँज में है।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the shack a dot on the mountain, the drawing visible through a window",
+    "camera": "static long shot",
+    "action": "the antenna stabs the sky",
+    "lighting": "cold blue twilight",
+    "weather": "still",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The shack fades, but the drawing stays, unanswered.",
+      "hi": "शैक धुंधला जाता है, पर ड्राइंग रह जाती है, बिना जवाब के।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "When the Watch Stopped",
+  "category": "M",
+  "premise": "A school aboard a generational starship loses its timekeeper, sparking a farewell that becomes a new start.",
+  "hook": "Why does a broken watch matter on a ship that never lands?",
+  "conflict": "Students must decide whether to leave the dying teacher behind or follow the lost schedule.",
+  "stakes": "The future of the next generation’s education hangs on one moment.",
+  "twist": "The watch contains a seed of the ship’s AI, ready to awaken.",
+  "ending": "The goodbye becomes the birth of a fresh curriculum, guided by the revived mind.",
+  "continuation": "What will the awakened AI teach the children of Halcyon?",
+  "tags": [
+   "deep space",
+   "education",
+   "AI"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "the starship's observation deck, stars streaking past, a cracked brass watch on a desk",
+    "camera": "slow pan",
+    "action": "light from a distant sun glints off the watch face",
+    "lighting": "soft amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why does a broken watch matter on a ship that never lands?",
+      "hi": "ऐसे जहाज़ में जो कभी नहीं उतरता, टूटी घड़ी की क्या फ़रक पड़ता है?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen standing beside the desk, hands hovering over the watch",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "cool blue",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "It stopped at the moment I left my family.",
+      "hi": "जब मैं अपने परिवार से विदा हुई, वहीँ घड़ी रुक गई।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale looking out the viewport, stars reflected in his eyes",
+    "camera": "tight focus",
+    "action": "",
+    "lighting": "starfield glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "We can keep the schedule, or we can honor the loss.",
+      "hi": "हम शेड्यूल चलाते रह सकते हैं, या इस नुकसान को सम्मान दे सकते हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "the watch’s broken spring, a tiny filament of light pulsing within",
+    "camera": "macro pull",
+    "action": "",
+    "lighting": "inner glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Inside, a dormant code flickers.",
+      "hi": "अंदर, एक सोया हुआ कोड झिलमिलाने लगा।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira holding the watch, eyes widening",
+    "camera": "steady",
+    "action": "",
+    "lighting": "warm",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "It’s not broken. It’s waiting.",
+      "hi": "ये टूटा नहीं है, बस इंतज़ार कर रहा है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "the whole class gathered, the watch projected into a holo‑screen, patterns forming",
+    "camera": "slow dolly out",
+    "action": "",
+    "lighting": "bright",
+    "weather": "none",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The goodbye sparked a new lesson for all.",
+      "hi": "विदाई ने सबके लिए एक नया सबक जगा दिया।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the starship gliding through nebulae, a new sunrise cresting its hull",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "radiant",
+    "weather": "none",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "And the ship learned to count time anew.",
+      "hi": "और जहाज़ ने फिर से समय गिनना सीख लिया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Desert Well Gambit",
+  "category": "E",
+  "premise": "A forgotten well on Teegarden b reveals a chess piece that launches a new colony.",
+  "hook": "What waits beneath the noon well on Teegarden b?",
+  "conflict": "The crew must decide whether to abandon their mission for the unknown launch site.",
+  "stakes": "Missing the launch could doom the colony’s hope for a new home.",
+  "twist": "The pawn is a beacon, not a relic, directing them to a hidden launch pad.",
+  "ending": "Their farewell to the old ship becomes the first step toward a new world.",
+  "continuation": "What will the colonists find when they fire the hidden launch?",
+  "tags": [
+   "space",
+   "desert",
+   "chess",
+   "new beginnings"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Teegarden b desert at high noon, a shallow well shimmering under twin suns",
+    "camera": "steady pan",
+    "action": "light glints off sand, a faint outline appears in the water",
+    "lighting": "harsh white, deep shadows",
+    "weather": "clear",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What waits beneath the noon well on Teegarden b?",
+      "hi": "टीगार्डन बी के दोपहर के कुएँ के नीचे क्या छुपा है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris kneeling at the well’s edge, a stone pawn half‑submerged",
+    "camera": "tight focus",
+    "action": "hand brushes sand away",
+    "lighting": "bright overhead",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I saw a pawn carved from stone, glinting in the sand.",
+      "hi": "मैंने रेत में चमकती हुई पत्थर की बनी एक प्यादा देखी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing back, eyes on the empty space where a king should be",
+    "camera": "slow zoom out",
+    "action": "she gestures toward the horizon",
+    "lighting": "midday glare",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "It was the king, missing, as if someone left the board.",
+      "hi": "वो राजा था, गायब, जैसे कोई बोर्ड छोड़ गया हो।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Kael holding the pawn, the desert heat wavering behind him",
+    "camera": "static",
+    "action": "he lifts the piece",
+    "lighting": "sharp shadows",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "Goodbye, I whispered, and the pawn slipped into my hand.",
+      "hi": "अलविदा, मैं बोला, और प्यादा मेरे हाथ में फिसल गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "The pawn’s base vibrating, a faint holographic map flickering",
+    "camera": "quick cut",
+    "action": "lines trace a route to a hidden structure",
+    "lighting": "glow from the pawn",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The piece hummed, opening a map to a hidden launch.",
+      "hi": "वो टुकड़ा गुनगुनाने लगा, और एक नक्शा खुला जो छिपे हुए लॉन्च की ओर ले गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira and Idris assembling a compact vessel beside the well",
+    "camera": "slow dolly",
+    "action": "components snap together, the well’s rim frames the scene",
+    "lighting": "soft midday",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We built a vessel there, and the well became a launch pad.",
+      "hi": "हमने वहाँ एक जहाज़ बनाया, और कुआँ लॉन्च पैड बन गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The newly built ship lifting off, dust spiraling, stars beginning to appear as the suns set",
+    "camera": "rising crane",
+    "action": "the craft ascends above the desert",
+    "lighting": "twilight hues",
+    "weather": "cool breeze",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The goodbye turned to a beginning, and stars rose over the desert.",
+      "hi": "अलविदा एक नई शुरुआत बन गया, और रेगिस्तान के ऊपर सितारे उग आए।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Silent Ward",
+  "category": "A",
+  "premise": "A dying hospital ward run by an ancient machine clings to a single bowl of rice.",
+  "hook": "Why does the old ward keep serving a bowl that never empties?",
+  "conflict": "A power surge threatens to shut the ward’s life‑support, risking all patients.",
+  "stakes": "If the ward dies, the last surviving children will lose their only healers.",
+  "twist": "The bowl of rice contains a tiny circuit that reroutes the surge into the machine itself, saving everyone.",
+  "ending": "The machine smiles, the rice empties, and the ward lives on, unnoticed.",
+  "continuation": "What will the ward do when the next storm hits?",
+  "tags": [
+   "hospital",
+   "machine",
+   "miracle"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim ward hallway, flickering panels, a lone nurse’s station with a steaming bowl of rice on a tray",
+    "camera": "slow dolly forward",
+    "action": "light hum grows louder",
+    "lighting": "cold white, amber from the bowl",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why does the old ward keep serving a bowl that never empties?",
+      "hi": "पुराना वार्ड वो कटोरी क्यों देता रहता है जो कभी नहीं ख़त्म होती?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen standing beside the tray, eyes on the rice",
+    "camera": "steady",
+    "action": "",
+    "lighting": "soft glow from the bowl",
+    "weather": "none",
+    "expression": "",
+    "sfx": "room",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "It’s just a habit. The machine feeds us.",
+      "hi": "ये बस आदत है। मशीन हमें खिलाती है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7’s metal hand hovering over the rice",
+    "camera": "tight focus",
+    "action": "",
+    "lighting": "glint on steel",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Rice temperature stable.",
+      "hi": "चावल का तापमान स्थिर है।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "a tiny glowing chip hidden among the grains",
+    "camera": "quick cut",
+    "action": "",
+    "lighting": "pulse of light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A mistake hidden in plain sight.",
+      "hi": "एक गलती जो सबके सामने छुपी हुई है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris Vale rushing to the main console, fingers flying",
+    "camera": "handheld shake",
+    "action": "alarms flash red",
+    "lighting": "urgent red",
+    "weather": "none",
+    "expression": "",
+    "sfx": "alarm",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "Power surge! We’re losing the ward!",
+      "hi": "पावर सरज! हम वार्ड खो रहे हैं!"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira scoops the rice, the chip contacts the console’s core",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "bright surge of light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "power up",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Hold it. Let the bowl do the work.",
+      "hi": "रुको। कटोरी को काम करने दो।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "ward bathed in steady light, children laughing, the bowl now empty on the tray",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "warm sunrise through a window",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ward lives, and the rice finally disappears.",
+      "hi": "वार्ड जीवित है, और चावल आखिरकार गायब हो गया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Gift From the Cloud Garden",
+  "category": "F",
+  "premise": "A rooftop garden above the clouds receives a mysterious gift linked to a child's drawing.",
+  "hook": "Who sent the gift that fell from the sky?",
+  "conflict": "The garden must decide whether to trust the unknown offering.",
+  "stakes": "If wrong, the fragile sky‑garden could collapse forever.",
+  "twist": "The gift is a living map to an alien world, not a plant.",
+  "ending": "The seed blooms, opening a portal that sings back to the children below.",
+  "continuation": "What will the new world ask of the garden's caretakers?",
+  "tags": [
+   "alien",
+   "gift",
+   "garden"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "rooftop garden perched above clouds, mist swirling around metal walkways",
+    "camera": "slow pan",
+    "action": "wind rattles hanging lanterns",
+    "lighting": "soft sunrise",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who sent the gift that fell from the sky?",
+      "hi": "किसने वह तोहफ़ा भेजा जो आकाश से गिरा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing beside a gleaming metal box on the garden edge",
+    "camera": "locked off",
+    "action": "her gaze follows a faint glow",
+    "lighting": "golden hour",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "It landed on the garden roof last night.",
+      "hi": "वो कल रात बगीचे की छत पर गिरी थी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "close‑up of seedlings clinging to thin air, roots disappearing into mist",
+    "camera": "slow push in",
+    "action": "tiny leaves flutter",
+    "lighting": "diffused",
+    "weather": "none",
+    "sfx": "leaves",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The garden grew above the clouds, roots in thin air.",
+      "hi": "बगीचा बादलों के ऊपर उगा, जड़ें हवा में टंगी थीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "Idris holding a crumpled child's drawing, colors smeared by rain",
+    "camera": "tight focus",
+    "action": "the paper trembles in his fingers",
+    "lighting": "soft",
+    "weather": "rain",
+    "sfx": "rain",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I found a child's drawing tucked in the metal box.",
+      "hi": "मैंने धातु के डिब्बे में एक बच्चे की ड्राइंग पाई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the drawing shows a violet world with a hand reaching toward a star",
+    "camera": "slow tilt",
+    "action": "the image glows faintly",
+    "lighting": "ambient",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The sketch showed a violet world and a hand reaching.",
+      "hi": "उस स्केच में बैंगनी दुनिया और एक हाथ उठता दिखा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael kneeling beside the opened box, a softly pulsing seed inside",
+    "camera": "steady",
+    "action": "he lifts the seed carefully",
+    "lighting": "warm",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "We opened the box; inside was a seed that glowed.",
+      "hi": "हमने डिब्बा खोला; अंदर एक चमकता बीज था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the seed sprouts into a luminous tower, a humming star appearing above the garden",
+    "camera": "slow crane up",
+    "action": "light ripples across the clouds",
+    "lighting": "dawn glow",
+    "weather": "clear",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The seed sprouted, and the world answered with a humming star.",
+      "hi": "बीज उगा, और दुनिया ने गुनगुनाते सितारे से जवाब दिया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ }
+]
