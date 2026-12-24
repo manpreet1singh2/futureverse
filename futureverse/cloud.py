@@ -19,6 +19,30 @@ def account_posts():
     return [(datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").timestamp(), m.get("caption") or "") for m in data]
 
 
+def pace():
+    """Seconds between cloud posts, and the most allowed in 24 hours."""
+    n = settings()["cloud_posts_per_24h"]
+    return DAY / n, n
+
+
+def wait_seconds(now=None):
+    """How long the GitHub job should sleep before it starts itself again. 0 means stop: nothing is left to post or posting is off."""
+    now = now or time.time()
+    if os.environ.get("FUTUREVERSE_CLOUD") != "on":
+        return 0
+    from .stories import all_episodes
+    gap, per_day = pace()
+    posts = account_posts()
+    if all(any(e["hook"] in c for _, c in posts) for e in all_episodes()):
+        return 0
+    times = sorted(t for t, _ in posts)
+    due = (times[-1] + gap - 300) if times else now  # start five minutes early: rendering takes about that long
+    recent = [t for t in times if t > now - DAY]
+    if len(recent) >= per_day:
+        due = max(due, recent[0] + DAY)
+    return int(min(max(due - now, 60), 2 * 3600))
+
+
 def plan(now=None):
     """Return (episode, None) when a post is due, else (None, plain reason)."""
     now = now or time.time()
@@ -26,10 +50,10 @@ def plan(now=None):
         return None, "Cloud posting is switched off"
     if not (os.environ.get("IG_USER_ID") and os.environ.get("IG_ACCESS_TOKEN")):
         return None, "The Instagram token or account ID is not set in the repository"
-    per_day = settings()["posts_per_24h"]
+    gap, per_day = pace()
     posts = account_posts()
     times = [t for t, _ in posts]
-    if times and now - max(times) < DAY / per_day - 900:
+    if times and now - max(times) < gap - 900:
         return None, "Too soon after the last post"
     if sum(1 for t in times if t > now - DAY) >= per_day:
         return None, f"Already {per_day} posts in the last 24 hours"
@@ -64,7 +88,9 @@ def post():
 
 if __name__ == "__main__":
     try:
-        if sys.argv[1:] == ["plan"]:
+        if sys.argv[1:] == ["wait"]:
+            print(wait_seconds())
+        elif sys.argv[1:] == ["plan"]:
             e, why = plan()
             print(f"post={'true' if e else 'false'}")
             print(mask(e["title"] if e else why), file=sys.stderr)
@@ -74,4 +100,6 @@ if __name__ == "__main__":
         print(mask(f"Instagram refused: {err}"), file=sys.stderr)
         if sys.argv[1:] == ["plan"]:
             print("post=false")
+        if sys.argv[1:] == ["wait"]:
+            print(900); sys.exit(0)
         sys.exit(1)

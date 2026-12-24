@@ -2,6 +2,7 @@
   "timezone": "Asia/Kolkata",
   "posts_per_24h": 13,
   "allowed_posts_per_24h": [5, 10, 13],
+  "cloud_posts_per_24h": 24,
   "audio_language": "hi",
   "subtitle_language": "en",
   "min_quality_score": 85,

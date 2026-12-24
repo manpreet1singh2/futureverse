@@ -1,12 +1,14 @@
 # Posting from GitHub (storyboard films)
 
-`post.yml` checks four times an hour on GitHub's own free runner. If a post is due it renders the next episode as a storyboard film (Hindi audio, English subtitles), checks it and publishes it to Instagram. Your computer can be off.
+`post.yml` runs on GitHub's own free runner and keeps itself going: after each run it sleeps until the next post is due and then starts itself again, so it does not depend on GitHub's timer. An hourly timer restarts it if it ever stops. When a post is due it renders the next episode as a storyboard film (Hindi audio, English subtitles), checks it and publishes it to Instagram. Your computer can be off.
 
-- **Switch:** repository variable `FUTUREVERSE_CLOUD`. `on` posts, anything else stops it. This is the emergency stop.
+- **Switch:** repository variable `FUTUREVERSE_CLOUD`. `on` posts, anything else stops it. This is the emergency stop. To stop at once, also cancel the running *Post next Reel* run.
 - **Account:** repository variable `IG_USER_ID`. **Token:** repository secret `IG_ACCESS_TOKEN`, which only you enter.
 - **No duplicates:** each run reads the account's recent posts and skips episodes already there.
-- **Pace:** 13 a day is the ceiling. A post goes out about every 105 minutes when GitHub runs every check; GitHub skips some scheduled checks, so the real number can be lower.
+- **Pace:** one post an hour (`cloud_posts_per_24h` in `config/settings.json`, 24 a day). Instagram allows 100 API posts a day; a new account posting this often can still be limited by Instagram as spam.
+- **Only one at a time:** a run that finds an older run still going stops at once. So *Run workflow* does nothing while the chain is alive; that is intended.
 - **New stories:** episodes are hand-written in `scripts/` and built into `content/episodes.json`. There are fifty. GitHub retired its free model service (GitHub Models) in 2026, so stories cannot be written on GitHub for free; the local story model (Ollama) on your own computer is the free way to make more.
-- **It stops by itself** when no unposted episode is left.
+- **It stops by itself** when no unposted episode is left. Fifty episodes last about two days at this pace.
+- **Risk:** a runner that mostly sleeps is in use almost all day. That is free on a public repository, but GitHub may treat it as misuse and switch Actions off for the repository. Setting `cron` only and removing the last step of `post.yml` returns to timer-only posting.
 - **These are storyboards, not realistic video.** Realistic footage still needs ComfyUI on your computer.
 - **Cost:** the repository is public, so GitHub Actions minutes are free and unlimited. GitHub pauses scheduled workflows after 60 days without any change to the repository.

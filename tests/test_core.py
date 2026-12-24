@@ -208,8 +208,20 @@ def test_cloud_posts_the_next_unposted_episode_and_never_repeats(monkeypatch):
 def test_cloud_respects_switch_spacing_and_limits(monkeypatch):
     now = time.time()
     c = cloud_env(monkeypatch, [(now - 600, "x")]); assert "Too soon" in c.plan(now)[1]
-    c = cloud_env(monkeypatch, [(now - 7000 - i * 60, "x") for i in range(13)]); assert "13 posts" in c.plan(now)[1]
+    c = cloud_env(monkeypatch, [(now - 7000 - i * 60, "x") for i in range(24)]); assert "24 posts" in c.plan(now)[1]
+    assert 79000 < c.wait_seconds(now) or c.wait_seconds(now) == 7200
     c = cloud_env(monkeypatch, [], (50, 50)); assert "limit" in c.plan(now)[1]
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "off"); assert "switched off" in c.plan(now)[1]
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "on"); monkeypatch.delenv("IG_ACCESS_TOKEN"); assert "not set" in c.plan(now)[1]
+
+
+def test_cloud_hourly_pace_and_when_the_chain_stops(monkeypatch):
+    now = time.time()
+    c = cloud_env(monkeypatch, [(now - 1200, stories.caption(SEEDS[0]))])
+    assert 2000 < c.wait_seconds(now) < 2200 and "Too soon" in c.plan(now)[1]      # an hour apart, started five minutes early
+    c = cloud_env(monkeypatch, [(now - 3350, stories.caption(SEEDS[0]))])
+    assert c.wait_seconds(now) == 60 and c.plan(now)[0]["title"] == SEEDS[1]["title"]
+    c = cloud_env(monkeypatch, [(now - 99999 - i, stories.caption(s)) for i, s in enumerate(SEEDS)])
+    assert c.wait_seconds(now) == 0                                                # nothing left: the chain ends
+    monkeypatch.setenv("FUTUREVERSE_CLOUD", "off"); assert c.wait_seconds(now) == 0
 
