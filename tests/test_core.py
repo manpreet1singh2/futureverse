@@ -243,6 +243,7 @@ def writer_env(mp, tmp_path, answers, stock=0):
     mp.setattr(stories, "all_episodes", lambda: list(SEEDS[:10]))
     mp.setattr(writer, "AUTO", tmp_path / "auto.json")
     mp.setattr(writer, "unposted", lambda existing: stock)
+    mp.setattr(writer, "PAUSE", lambda seconds: None)
     mp.setattr(writer, "models", lambda p: {"gemini": ["gemini-9-flash"], "groq": ["gpt-oss-120b"]}[p])
     it, calls = iter(answers), []
 
@@ -268,10 +269,10 @@ def test_writer_does_nothing_without_a_key_or_when_enough_wait(monkeypatch, tmp_
 def test_writer_keeps_only_new_valid_stories_and_falls_back(monkeypatch, tmp_path):
     monkeypatch.setenv("GEMINI_API_KEY", "k"); monkeypatch.setenv("GROQ_API_KEY", "k")
     good = json.loads(json.dumps(SEEDS[15]))
-    w, calls = writer_env(monkeypatch, tmp_path, [RuntimeError("HTTP 429 quota"), dict(SEEDS[3], title="A Renamed Copy"), good])
-    assert w.write(1) == 1 and calls == ["gemini", "groq"] and not (tmp_path / "auto.json").exists()   # gemini down, groq's copy rejected
+    w, calls = writer_env(monkeypatch, tmp_path, [RuntimeError("HTTP 429 quota"), dict(SEEDS[3], title="A Renamed Copy"), dict(SEEDS[4], title="Another Copy")])
+    assert w.write(1) == 1 and calls == ["gemini", "groq", "groq"] and not (tmp_path / "auto.json").exists()   # gemini down, groq's copy rejected, groq asked again
     w, calls = writer_env(monkeypatch, tmp_path, [{"title": "broken"}, good])
-    assert w.write(1) == 0 and calls == ["gemini", "groq"]
+    assert w.write(1) == 0 and calls == ["gemini", "gemini"]                                          # a rejected story is retried on the same model
     assert [e["title"] for e in json.loads((tmp_path / "auto.json").read_text())] == [good["title"]]
     assert w.problems_with(dict(good), SEEDS[:10] + [good]) == ["title already used"]
 
@@ -282,4 +283,22 @@ def test_writer_picks_text_models_newest_first(monkeypatch):
     listing = {"data": [{"id": "models/" + n} for n in ("gemini-3.6-flash", "gemini-3.8-flash", "gemini-3.8-flash-lite", "gemini-3.8-flash-image", "gemini-4-pro", "text-embedding-9")]}
     monkeypatch.setattr(writer, "request", lambda *a, **k: (listing, 200, {}))
     assert writer.models("gemini") == ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.8-flash-lite"]
+
+
+def test_writer_waits_when_a_free_plan_says_slow_down(monkeypatch):
+    from futureverse import writer
+    monkeypatch.setenv("GROQ_API_KEY", "k")
+    waits, sent = [], []
+    monkeypatch.setattr(writer, "PAUSE", waits.append)
+
+    def fake(method, url, **k):
+        sent.append(dict(k["body"]))
+        if len(sent) == 1:
+            raise ApiError("HTTP 429: Rate limit reached. Please try again in 6.465s.", 429)
+        if len(sent) == 2:
+            raise ApiError("HTTP 400: unknown field reasoning_effort", 400)
+        return {"choices": [{"message": {"content": '{"title": "x"}'}}]}, 200, {}
+    monkeypatch.setattr(writer, "request", fake)
+    assert writer.ask("groq", "openai/gpt-oss-120b", "p") == {"title": "x"}
+    assert waits == [8.465] and "reasoning_effort" in sent[0] and "reasoning_effort" not in sent[2] and sent[0]["max_tokens"] == 3000
 

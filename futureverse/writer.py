@@ -4,7 +4,7 @@ Tried in this order: Google Gemini (GEMINI_API_KEY), Groq (GROQ_API_KEY), OpenRo
 Every story must pass the same checks as a hand-written one and must not resemble any earlier episode, or it is thrown away.
 Nobody reads a story before it is posted. These services are free only while billing is off on the account that owns the key.
 """
-import json, os, re, sys
+import json, os, re, sys, time
 from collections import Counter
 from . import stories
 from .config import ROOT, settings
@@ -14,10 +14,12 @@ from .security import mask
 AUTO = ROOT / "content/episodes_auto.json"
 PROVIDERS = {  # name: (secret, base URL of its OpenAI-style API, model names to prefer, most-wanted first)
     "gemini": ("GEMINI_API_KEY", "https://generativelanguage.googleapis.com/v1beta/openai", [r"gemini-[\d.]+-flash$", r"flash(?!-lite)", r"flash"]),
-    "groq": ("GROQ_API_KEY", "https://api.groq.com/openai/v1", [r"gpt-oss-120b", r"llama-3\.3-70b", r"qwen", r"70b"]),
+    "groq": ("GROQ_API_KEY", "https://api.groq.com/openai/v1", [r"gpt-oss-120b", r"llama-3\.3-70b", r"70b"]),
     "openrouter": ("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1", [r"^openrouter/free$", r":free$"]),
 }
 AGENT = "futureverse-writer/1.0 (+https://github.com/manpreet1singh2/futureverse)"  # the default Python agent is refused (error 1010)
+PAUSE = time.sleep
+GAP = {"groq": 62, "gemini": 8, "openrouter": 5}   # seconds between requests, to stay inside the free per-minute allowances
 SKIP = re.compile(r"image|tts|audio|live|embed|vision|guard|whisper|native|computer|robot", re.I)
 
 
@@ -44,11 +46,26 @@ def models(provider):
 
 
 def ask(provider, model, prompt):
+    """One request. A free plan that says "slow down" is obeyed: wait as long as it asks (at most 90 seconds) and try once more."""
     secret, base, _ = PROVIDERS[provider]
-    r, status, _ = request("POST", base + "/chat/completions", timeout=240, action="story", headers={"Authorization": "Bearer " + os.environ[secret], "User-Agent": AGENT, "Accept": "application/json"}, body={
-        "model": model, "temperature": 1.0, "response_format": {"type": "json_object"},
-        "messages": [{"role": "system", "content": "You write original, emotionally precise science-fiction for 40-second films. Reply with one JSON object only."},
-                     {"role": "user", "content": prompt}]})
+    body = {"model": model, "temperature": 1.0, "max_tokens": 3000, "response_format": {"type": "json_object"},
+            "messages": [{"role": "system", "content": "You write original, emotionally precise science-fiction for 40-second films. Reply with one JSON object only."},
+                         {"role": "user", "content": prompt}]}
+    if "gpt-oss" in model:
+        body["reasoning_effort"] = "low"   # otherwise its thinking uses up the answer's token allowance
+    head = {"Authorization": "Bearer " + os.environ[secret], "User-Agent": AGENT, "Accept": "application/json"}
+    for attempt in range(3):
+        try:
+            r, status, _ = request("POST", base + "/chat/completions", timeout=240, action="story", headers=head, body=body)
+            break
+        except Exception as err:
+            text = str(err)
+            wait = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", text)
+            if "429" in text and wait and attempt < 2 and (pause := int(wait.group(1) or 0) * 60 + float(wait.group(2))) <= 90:
+                PAUSE(pause + 2); continue
+            if "400" in text and body.pop("reasoning_effort", None):
+                continue
+            raise
     try:
         text = r["choices"][0]["message"]["content"]
         return json.loads(text[text.index("{"):text.rindex("}") + 1])
@@ -105,16 +122,19 @@ def write(count):
     for _ in range(count):
         seen = Counter(e["category"] for e in existing[-15:])
         category = min(stories.CATEGORIES, key=lambda c: (seen[c], sum(e["category"] == c for e in existing)))
-        errs, tries = [], 0
-        for provider, model in [r for r in routes if r not in dead]:
-            if tries == 3:
+        errs = []
+        for attempt in range(3):
+            live = [r for r in routes if r not in dead]
+            if not live:
                 break
-            tries += 1
+            provider, model = live[0] if attempt < 2 or len(live) == 1 else live[1]   # two tries on the best model, then the next one
             try:
                 story = ask(provider, model, stories.llm_prompt(category, [e for e in errs if "did not answer" not in e], [e["title"] for e in existing]))
             except Exception as err:
                 dead.add((provider, model))
                 errs = [mask(f"{provider} {model} did not answer: {err}")[:420]]; print(errs[0]); continue
+            finally:
+                PAUSE(GAP[provider])
             if isinstance(story, dict):
                 story["category"] = category
             errs = problems_with(story, existing)
@@ -133,4 +153,4 @@ def write(count):
 
 
 if __name__ == "__main__":
-    sys.exit(write(int(sys.argv[1]) if len(sys.argv) > 1 else 6))
+    sys.exit(write(int(sys.argv[1]) if len(sys.argv) > 1 else 4))
