@@ -225,3 +225,14 @@ def test_cloud_hourly_pace_and_when_the_chain_stops(monkeypatch):
     assert c.wait_seconds(now) == 0                                                # nothing left: the chain ends
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "off"); assert c.wait_seconds(now) == 0
 
+
+def test_cloud_planning_needs_no_installed_packages():
+    import subprocess, sys
+    code = ("import sys; sys.modules['numpy'] = None; sys.modules['cv2'] = None; sys.modules['soundfile'] = None\n"
+            "import os; os.environ['FUTUREVERSE_CLOUD'] = 'on'; os.environ['IG_USER_ID'] = '1'; os.environ['IG_ACCESS_TOKEN'] = 'x'\n"
+            "from futureverse import cloud, instagram\n"
+            "cloud.account_posts = lambda: []; instagram.limit = lambda: (0, 50)\n"
+            "print(cloud.plan()[0]['title'], cloud.wait_seconds())")
+    out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, cwd=ROOT)
+    assert out.returncode == 0 and SEEDS[0]["title"] in out.stdout, out.stderr[-400:]
+

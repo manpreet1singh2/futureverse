@@ -6,7 +6,7 @@ recent posts, so an episode already posted is never posted again and spacing is 
 import json, os, sys, time
 from datetime import datetime
 from . import instagram
-from .config import settings
+from .config import ROOT, settings
 from .net import ApiError
 from .security import mask
 
@@ -17,6 +17,12 @@ def account_posts():
     uid, _ = instagram.creds()
     data = instagram._call("GET", f"{uid}/media", "list posts", params={"fields": "caption,timestamp", "limit": "100"}).get("data", [])
     return [(datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").timestamp(), m.get("caption") or "") for m in data]
+
+
+def all_episodes():
+    """Read here, not through the story engine: the planning step runs before numpy and the other packages are installed."""
+    auto = ROOT / "content/episodes_auto.json"
+    return json.loads((ROOT / "content/episodes.json").read_text()) + (json.loads(auto.read_text()) if auto.exists() else [])
 
 
 def pace():
@@ -30,7 +36,6 @@ def wait_seconds(now=None):
     now = now or time.time()
     if os.environ.get("FUTUREVERSE_CLOUD") != "on":
         return 0
-    from .stories import all_episodes
     gap, per_day = pace()
     posts = account_posts()
     if all(any(e["hook"] in c for _, c in posts) for e in all_episodes()):
@@ -60,7 +65,6 @@ def plan(now=None):
     used, total = instagram.limit()
     if used >= total:
         return None, "Instagram's own publishing limit is reached"
-    from .stories import all_episodes
     for e in all_episodes():
         if not any(e["hook"] in c for _, c in posts):
             return e, None
