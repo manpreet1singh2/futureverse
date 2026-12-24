@@ -343,6 +343,7 @@ def test_writer_adds_hindi_in_a_second_step_and_rejects_bad_hindi(monkeypatch):
 # ---- real photos from ComfyUI on a processor
 def test_photo_graph_is_filled_and_prompt_leads_with_the_subject():
     from futureverse import comfy, photo
+    from futureverse.kaggle import prompt as kaggle_prompt
     g = comfy.graph("keyframe_cpu.json", prompt="p", negative="n", seed=5)
     assert not [v for n in g.values() for v in n["inputs"].values() if isinstance(v, str) and "{{" in v]
     assert g["1"]["inputs"]["ckpt_name"].startswith("Realistic_Vision") and g["8"]["inputs"]["seed"] == 5 and g["7"]["inputs"]["height"] % 8 == 0
@@ -350,7 +351,8 @@ def test_photo_graph_is_filled_and_prompt_leads_with_the_subject():
     p = photo.prompt(scene)
     assert p.startswith("RAW photo of a ") and scene["visual"].strip(". ") in p and "fully dressed in" in p and photo.GATE in __import__("futureverse.cloud").cloud.GATES.values()
     kael = {**scene, "characters": ["FV-C05"]}; mira = {**scene, "characters": ["FV-C01"]}; empty = {**scene, "characters": []}
-    assert photo.negative(kael).startswith("woman, girl") and photo.negative(mira).startswith("man, beard") and photo.negative({**empty, "visual": "a fresh weld on a hull plate"}).startswith("face, portrait") and photo.negative({**empty, "visual": "a child's hand on glass"}).startswith("nsfw")
+    assert photo.negative(kael).startswith("(woman:1.4), girl") and "(man:1.4)" in photo.prompt(kael) and "masculine face" in photo.prompt(kael) and "(woman:1.4)" in photo.prompt(mira) and "skin" not in photo.prompt(empty)
+    assert "(man:" not in kaggle_prompt(kael) and photo.negative(mira).startswith("man, beard") and photo.negative({**empty, "visual": "a fresh weld on a hull plate"}).startswith("face, portrait") and photo.negative({**empty, "visual": "a child's hand on glass"}).startswith("nsfw")
     assert all("nsfw" in photo.negative(x) for x in (kael, mira, empty)) and photo.prompt(empty).startswith("RAW photo, science")
 
 

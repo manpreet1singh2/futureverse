@@ -18,12 +18,21 @@ def _people(scene):
     return [cast[c] for c in scene["characters"] if cast[c].get("face_lock")]
 
 
+def _person(c):
+    """This model draws a red-haired or freckled man as a woman unless the word is weighted. (word:1.4) is ComfyUI's way to stress a word."""
+    lock = c["face_lock"]
+    sex = "man" if re.search(r"\bman\b", lock) else "woman" if re.search(r"\bwoman\b", lock) else ""
+    if sex:
+        lock = re.sub(rf"\b{sex}\b", f"({sex}:1.4)", lock, count=1) + (", (masculine face, short male haircut:1.2)" if sex == "man" else "")
+    return f"{lock}, fully dressed in {c['wardrobe_lock']}"
+
+
 def prompt(scene):
     """Person first, then the place: this small model reads the start of a prompt best and otherwise draws whoever it likes."""
-    who = ", ".join(f"{c['face_lock']}, fully dressed in {c['wardrobe_lock']}" for c in _people(scene))
+    who = ", ".join(_person(c) for c in _people(scene))
     bits = [f"RAW photo of {who}" if who else "RAW photo", "science-fiction film still", f"{scene['shot']} shot", scene["visual"],
             scene["expression"] and who and f"{scene['expression']} expression", scene["lighting"], scene["weather"] not in ("", "none") and scene["weather"],
-            "photorealistic, natural skin texture, cold blue and steel grey with small amber lights, 35mm film grain, highly detailed, sharp focus"]
+            "photorealistic, " + ("natural skin texture, " if who else "") + "cold blue and steel grey with small amber lights, 35mm film grain, highly detailed, sharp focus"]
     return ", ".join(b.strip(". ") for b in bits if b)
 
 
@@ -31,7 +40,7 @@ def negative(scene):
     """The model leans towards young women whatever is asked. Say plainly who must not appear."""
     locks = " ".join(c["face_lock"] for c in _people(scene))
     men, women = bool(re.search(r"\bman\b", locks)), bool(re.search(r"\bwoman\b", locks))
-    wrong = "woman, girl, female, feminine, breasts" if men and not women else "man, beard, masculine" if women and not men else "" if locks or PEOPLE.search(scene["visual"]) else "face, portrait, person, astronaut"
+    wrong = "(woman:1.4), girl, (female:1.3), feminine, breasts, lipstick, makeup, long hair" if men and not women else "man, beard, masculine" if women and not men else "" if locks or PEOPLE.search(scene["visual"]) else "face, portrait, person, astronaut"
     return ", ".join(x for x in (wrong, SAFE, stories.universe()["negative"], BAD) if x)
 
 
