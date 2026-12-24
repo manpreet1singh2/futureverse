@@ -189,6 +189,7 @@ def test_three_day_rehearsal():
 
 # ---- cloud posting (GitHub Actions)
 def cloud_env(mp, posts, limit=(0, 50)):
+    save_local({"cloud_backend": "previz"})          # these older tests describe the storyboard timing
     from futureverse import cloud
     mp.setenv("FUTUREVERSE_CLOUD", "on"); mp.setenv("IG_USER_ID", "1"); mp.setenv("IG_ACCESS_TOKEN", "t" * 12)
     mp.setattr(cloud, "account_posts", lambda: posts); mp.setattr(instagram, "limit", lambda: limit)
@@ -349,7 +350,7 @@ def test_photo_graph_is_filled_and_prompt_leads_with_the_subject():
     p = photo.prompt(scene)
     assert p.startswith("RAW photo of a ") and scene["visual"].strip(". ") in p and "fully dressed in" in p and photo.GATE in __import__("futureverse.cloud").cloud.GATES.values()
     kael = {**scene, "characters": ["FV-C05"]}; mira = {**scene, "characters": ["FV-C01"]}; empty = {**scene, "characters": []}
-    assert photo.negative(kael).startswith("woman, girl") and photo.negative(mira).startswith("man, beard") and photo.negative(empty).startswith("nsfw")
+    assert photo.negative(kael).startswith("woman, girl") and photo.negative(mira).startswith("man, beard") and photo.negative({**empty, "visual": "a fresh weld on a hull plate"}).startswith("face, portrait") and photo.negative({**empty, "visual": "a child's hand on glass"}).startswith("nsfw")
     assert all("nsfw" in photo.negative(x) for x in (kael, mira, empty)) and photo.prompt(empty).startswith("RAW photo, science")
 
 
@@ -376,6 +377,21 @@ def test_cloud_falls_back_to_the_storyboard_when_photos_fail(monkeypatch, capsys
             raise RuntimeError("ComfyUI is not running")
         return {"score": 90}
     monkeypatch.setattr(pipeline, "render", render)
-    assert cloud.render("x") == ({"score": 90}, "previz") and asked == ["previz"]            # switched off by default
+    save_local({"cloud_backend": "previz"})
+    assert cloud.render("x") == ({"score": 90}, "previz") and asked == ["previz"]
     save_local({"cloud_backend": "photo"}); asked.clear()
     assert cloud.render("x") == ({"score": 90}, "previz") and asked == ["photo", "previz"] and "storyboard film instead" in capsys.readouterr().out
+
+
+def test_photo_films_start_early_enough_to_post_on_the_hour(monkeypatch):
+    from futureverse import cloud
+    monkeypatch.setenv("FUTUREVERSE_CLOUD", "on"); monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_ACCESS_TOKEN", "t")
+    now = 1_800_000_000
+    save_local({"cloud_backend": "previz"})
+    monkeypatch.setattr(cloud, "account_posts", lambda: [(now - 1300, "x")]); monkeypatch.setattr(instagram, "limit", lambda: (0, 100))
+    assert cloud.wait_seconds(now) == 3600 - 300 - 1300 and cloud.plan(now)[1] == "Too soon after the last post"     # storyboard: start 5 minutes before the hour
+    save_local({"cloud_backend": "photo"})
+    assert cloud.wait_seconds(now) == 60 and cloud.plan(now)[0]                                                      # photos: start 40 minutes before
+    monkeypatch.setattr(cloud, "account_posts", lambda: [(now - 300, "x")])
+    assert cloud.wait_seconds(now) == 3600 - 2400 - 300 and cloud.plan(now)[1] == "Too soon after the last post"
+

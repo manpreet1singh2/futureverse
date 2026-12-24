@@ -31,6 +31,11 @@ def pace():
     return DAY / n, n
 
 
+def lead():
+    """Seconds to allow for making a film before its posting time. Photos on a processor take 18 to 35 minutes; the storyboard takes about five."""
+    return 2400 if settings().get("cloud_backend") == "photo" else 300
+
+
 def wait_seconds(now=None):
     """How long the GitHub job should sleep before it starts itself again. 0 means stop: nothing is left to post or posting is off."""
     now = now or time.time()
@@ -41,7 +46,7 @@ def wait_seconds(now=None):
     if all(any(e["hook"] in c for _, c in posts) for e in all_episodes()):
         return 0
     times = sorted(t for t, _ in posts)
-    due = (times[-1] + gap - 300) if times else now  # start five minutes early: rendering takes about that long
+    due = (times[-1] + gap - lead()) if times else now  # start early by the time a film takes to make
     recent = [t for t in times if t > now - DAY]
     if len(recent) >= per_day:
         due = max(due, recent[0] + DAY)
@@ -58,7 +63,7 @@ def plan(now=None):
     gap, per_day = pace()
     posts = account_posts()
     times = [t for t, _ in posts]
-    if times and now - max(times) < gap - 900:
+    if times and now - max(times) < gap - 600 - lead():
         return None, "Too soon after the last post"
     if sum(1 for t in times if t > now - DAY) >= per_day:
         return None, f"Already {per_day} posts in the last 24 hours"
@@ -119,6 +124,10 @@ def post():
         print("Not posted. Checks failed:", q["score"], q["gates"]); return 1
     if plan()[0] is None or plan()[0]["title"] != e["title"]:
         print("Not posted. The account changed while rendering."); return 0
+    times = [t for t, _ in account_posts()]
+    hold = (max(times) + pace()[0] - time.time()) if times else 0
+    if 0 < hold <= 3000:                      # the film was ready early: keep the posts one full gap apart
+        print(f"Ready early. Waiting {hold:.0f} s so posts stay evenly spaced.", flush=True); time.sleep(hold)
     box = instagram.upload(r["video_path"], r["caption"])
     instagram.wait_ready(box)
     media = instagram.publish(box)

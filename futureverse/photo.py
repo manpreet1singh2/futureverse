@@ -9,6 +9,7 @@ GATE = "Photo footage without a face check: cloud posting only"
 BAD = "blurry, out of focus, low quality, jpeg artifacts, deformed, bad anatomy, extra limbs, painting, drawing, cgi, doll, frame, border"
 
 
+PEOPLE = re.compile(r"\b(person|people|man|woman|child|girl|boy|figure|silhouette|crowd|hand|hands|crew|family|baby|face|eyes?)\b", re.I)
 SAFE = "nsfw, nude, cleavage, bare midriff, crop top, lingerie"
 
 
@@ -30,7 +31,7 @@ def negative(scene):
     """The model leans towards young women whatever is asked. Say plainly who must not appear."""
     locks = " ".join(c["face_lock"] for c in _people(scene))
     men, women = bool(re.search(r"\bman\b", locks)), bool(re.search(r"\bwoman\b", locks))
-    wrong = "woman, girl, female, feminine, breasts" if men and not women else "man, beard, masculine" if women and not men else ""
+    wrong = "woman, girl, female, feminine, breasts" if men and not women else "man, beard, masculine" if women and not men else "" if locks or PEOPLE.search(scene["visual"]) else "face, portrait, person, astronaut"
     return ", ".join(x for x in (wrong, SAFE, stories.universe()["negative"], BAD) if x)
 
 
