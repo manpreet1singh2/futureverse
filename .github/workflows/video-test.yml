@@ -1,0 +1,27 @@
+# Makes ONE real moving clip on Kaggle's free graphics card and saves it in samples/kaggle so it can be looked at. Posts nothing.
+name: Test real video (Kaggle)
+on:
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: futureverse-kaggle, cancel-in-progress: false}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      FUTUREVERSE_HOME: /tmp/fv
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt}
+      - run: |
+          pip install -q -r requirements.txt kaggle
+          ok=1; python -m futureverse.kaggle || ok=0
+          if [ -d samples/kaggle ]; then
+            git add -f samples/kaggle
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Kaggle video test" || true
+            git pull -q --rebase && git push
+          fi
+          [ "$ok" = "1" ]
