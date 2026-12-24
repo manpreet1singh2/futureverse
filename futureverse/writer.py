@@ -3,11 +3,10 @@
 Runs only inside GitHub Actions (it uses the run's own token). Every story must pass the same checks as a
 hand-written one and must not resemble any earlier episode, or it is thrown away.
 """
-import json, os, sys
+import json, os, pathlib, sys
 from collections import Counter
-from . import stories
+from . import costguard, stories
 from .config import ROOT, settings
-from .net import request
 from .security import mask
 
 AUTO = ROOT / "content/episodes_auto.json"
@@ -15,15 +14,25 @@ URL = "https://models.github.ai/inference/chat/completions"
 
 
 def ask_github_model(prompt, model):
-    head = {"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "Accept": "application/vnd.github+json",
-            "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "futureverse-writer"}
-    r, status, _ = request("POST", URL, timeout=180, action="story", headers=head, body={
-        "model": model, "temperature": 1.0, "max_tokens": 3800, "response_format": {"type": "json_object"},
-        "messages": [{"role": "system", "content": "You write original, emotionally precise science-fiction for 40-second films. Reply with one JSON object only."},
-                     {"role": "user", "content": prompt}]})
-    if not r.get("choices"):
-        raise RuntimeError(f"HTTP {status}, unexpected reply: {json.dumps(r)[:300]}")
-    return json.loads(r["choices"][0]["message"]["content"])
+    """Sent with curl exactly as GitHub documents it. The token goes in a private temporary file, never on the command line."""
+    import subprocess, tempfile
+    costguard.check(URL, "story")
+    body = {"model": model, "temperature": 1.0, "max_tokens": 3800, "response_format": {"type": "json_object"},
+            "messages": [{"role": "system", "content": "You write original, emotionally precise science-fiction for 40-second films. Reply with one JSON object only."},
+                         {"role": "user", "content": prompt}]}
+    with tempfile.TemporaryDirectory() as d:
+        (h := pathlib.Path(d, "h")).write_text("Authorization: Bearer " + os.environ["GITHUB_TOKEN"] + "\n")
+        (b := pathlib.Path(d, "b")).write_text(json.dumps(body))
+        h.chmod(0o600)
+        out = subprocess.run(["curl", "-sS", "-m", "180", "-X", "POST", URL, "-H", "Content-Type: application/json", "-H", "Accept: application/vnd.github+json",
+                              "-H", "X-GitHub-Api-Version: 2022-11-28", "-H", f"@{h}", "--data-binary", f"@{b}", "-w", "\n%{http_code}"],
+                             capture_output=True, text=True, timeout=200)
+    text, _, status = out.stdout.rpartition("\n")
+    try:
+        r = json.loads(text)
+        return json.loads(r["choices"][0]["message"]["content"])
+    except (ValueError, KeyError, IndexError, TypeError):
+        raise RuntimeError(f"HTTP {status}, unexpected reply: {(text or out.stderr)[:300]}") from None
 
 
 def problems_with(story, existing):
