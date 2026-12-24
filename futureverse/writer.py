@@ -17,6 +17,7 @@ PROVIDERS = {  # name: (secret, base URL of its OpenAI-style API, model names to
     "groq": ("GROQ_API_KEY", "https://api.groq.com/openai/v1", [r"gpt-oss-120b", r"llama-3\.3-70b", r"qwen", r"70b"]),
     "openrouter": ("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1", [r"^openrouter/free$", r":free$"]),
 }
+AGENT = "futureverse-writer/1.0 (+https://github.com/manpreet1singh2/futureverse)"  # the default Python agent is refused (error 1010)
 SKIP = re.compile(r"image|tts|audio|live|embed|vision|guard|whisper|native|computer|robot", re.I)
 
 
@@ -34,7 +35,7 @@ def models(provider):
     if fixed:
         return fixed
     secret, base, wanted = PROVIDERS[provider]
-    r, _, _ = request("GET", base + "/models", timeout=60, action="story models", headers={"Authorization": "Bearer " + os.environ[secret]})
+    r, _, _ = request("GET", base + "/models", timeout=60, action="story models", headers={"Authorization": "Bearer " + os.environ[secret], "User-Agent": AGENT, "Accept": "application/json"})
     names = [m["id"].removeprefix("models/") for m in r.get("data", []) if not SKIP.search(m["id"])]
     out = []
     for pattern in wanted:
@@ -44,7 +45,7 @@ def models(provider):
 
 def ask(provider, model, prompt):
     secret, base, _ = PROVIDERS[provider]
-    r, status, _ = request("POST", base + "/chat/completions", timeout=240, action="story", headers={"Authorization": "Bearer " + os.environ[secret]}, body={
+    r, status, _ = request("POST", base + "/chat/completions", timeout=240, action="story", headers={"Authorization": "Bearer " + os.environ[secret], "User-Agent": AGENT, "Accept": "application/json"}, body={
         "model": model, "temperature": 1.0, "response_format": {"type": "json_object"},
         "messages": [{"role": "system", "content": "You write original, emotionally precise science-fiction for 40-second films. Reply with one JSON object only."},
                      {"role": "user", "content": prompt}]})
