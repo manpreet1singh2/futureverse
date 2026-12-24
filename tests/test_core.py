@@ -337,3 +337,42 @@ def test_writer_adds_hindi_in_a_second_step_and_rejects_bad_hindi(monkeypatch):
     prompt = writer.story_prompt("A", [], SEEDS[:10])
     assert '"hi"' not in prompt and "first person" in prompt and SEEDS[9]["premise"] in prompt
 
+
+
+# ---- real photos from ComfyUI on a processor
+def test_photo_graph_is_filled_and_prompt_leads_with_the_subject():
+    from futureverse import comfy, photo
+    g = comfy.graph("keyframe_cpu.json", prompt="p", negative="n", seed=5)
+    assert not [v for n in g.values() for v in n["inputs"].values() if isinstance(v, str) and "{{" in v]
+    assert g["1"]["inputs"]["ckpt_name"].startswith("Realistic_Vision") and g["8"]["inputs"]["seed"] == 5 and g["7"]["inputs"]["height"] % 8 == 0
+    scene = next(sc for sc in SEEDS[0]["scenes"] if sc["characters"])
+    p = photo.prompt(scene)
+    assert p.startswith("RAW photo") and scene["visual"].strip(". ") in p and "wearing" in p and photo.GATE in __import__("futureverse.cloud").cloud.GATES.values()
+
+
+def test_photo_camera_moves_never_show_an_edge(tmp_path):
+    import cv2, numpy as np
+    from futureverse import photo
+    still = tmp_path / "k.png"
+    cv2.imwrite(str(still), np.full((912, 512, 3), 200, np.uint8))
+    for move in ("slow push in", "slow pull back", "locked off", "slow drift right", "slow track left", "slow crane up", "slow descend", "slow arc left"):
+        out = photo.film(still, tmp_path / "c.mp4", .5, move)
+        cap = cv2.VideoCapture(str(out))
+        frames = [f for ok, f in iter(cap.read, (False, None))]
+        assert frames[0].shape == (1920, 1080, 3) and len(frames) == 15, move
+        assert min(int(f[[0, -1]].min()) for f in frames) > 150 and min(int(f[:, [0, -1]].min()) for f in frames) > 150, move   # a black edge would read near 0
+
+
+def test_cloud_falls_back_to_the_storyboard_when_photos_fail(monkeypatch, capsys):
+    from futureverse import cloud, pipeline
+    asked = []
+
+    def render(rid, backend):
+        asked.append(backend)
+        if backend == "photo":
+            raise RuntimeError("ComfyUI is not running")
+        return {"score": 90}
+    monkeypatch.setattr(pipeline, "render", render)
+    assert cloud.render("x") == ({"score": 90}, "previz") and asked == ["previz"]            # switched off by default
+    save_local({"cloud_backend": "photo"}); asked.clear()
+    assert cloud.render("x") == ({"score": 90}, "previz") and asked == ["photo", "previz"] and "storyboard film instead" in capsys.readouterr().out

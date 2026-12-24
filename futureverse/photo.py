@@ -1,0 +1,63 @@
+"""Realistic still photos made by ComfyUI on a processor (no graphics card), filmed with slow camera movement.
+These are photographs that the camera moves across. Nothing inside the picture moves: this is not generated video."""
+import subprocess, time
+import cv2, numpy as np
+from . import comfy, stories
+from .previz import BH, BW, FPS, H, W
+
+GATE = "Photo footage without a face check: cloud posting only"
+BAD = "blurry, out of focus, low quality, jpeg artifacts, deformed, bad anatomy, extra limbs, painting, drawing, cgi, doll, frame, border"
+
+
+def prompt(scene):
+    """Short and subject first: this small model reads the start of a prompt best."""
+    cast = stories.characters()
+    who = ", ".join(f"{cast[c]['face_lock']}, wearing {cast[c]['wardrobe_lock']}" for c in scene["characters"] if cast[c].get("face_lock"))
+    bits = ["RAW photo, science-fiction film still", f"{scene['shot']} shot", scene["visual"], who, scene["expression"] and f"{scene['expression']} expression",
+            scene["lighting"], scene["weather"] not in ("", "none") and scene["weather"],
+            "photorealistic, natural skin texture, cold blue and steel grey with small amber lights, 35mm film grain, highly detailed, sharp focus"]
+    return ", ".join(b.strip(". ") for b in bits if b)
+
+
+def film(still, out, seconds, move):
+    """Move a virtual camera across one photo. The picture is fitted a little larger than the frame so there is room to travel."""
+    img = cv2.imread(str(still))
+    if img is None:
+        raise RuntimeError("The photo could not be read")
+    s = max(BW / img.shape[1], BH / img.shape[0])
+    big = cv2.resize(img, None, fx=s, fy=s, interpolation=cv2.INTER_LANCZOS4)
+    y, x = (big.shape[0] - BH) // 2, (big.shape[1] - BW) // 2
+    big = big[y:y + BH, x:x + BW]
+    big = cv2.addWeighted(big, 1.3, cv2.GaussianBlur(big, (0, 0), 2.0), -.3, 0)     # enlarging softens; bring edges back
+    n, top = round(seconds * FPS), BW / W
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
+    for i in range(n):
+        u = i / max(1, n - 1)
+        u = u * u * (3 - 2 * u)                                                      # ease in and out
+        if "push" in move or "forward" in move:
+            z = 1.02 + (top - 1.03) * u
+        elif "pull" in move or "up" in move:
+            z = top - .01 - (top - 1.03) * u
+        elif "locked" in move:
+            z = 1.05 + .03 * u
+        else:
+            z = 1.12
+        dx = (u - .5) * (110 if "right" in move else -110 if "left" in move else 0)
+        dy = (u - .5) * (-150 if "up" in move else 150 if "desc" in move or "down" in move else 0)
+        k = z / top
+        mx, my = (BW * k - W) / 2, (BH * k - H) / 2                                  # how far the camera may travel before an edge shows
+        dx, dy = float(np.clip(dx, -mx, mx)), float(np.clip(dy, -my, my))
+        m = np.float32([[k, 0, W / 2 - BW / 2 * k + dx], [0, k, H / 2 - BH / 2 * k + dy]])
+        p.stdin.write(cv2.warpAffine(big, m, (W, H), flags=cv2.INTER_AREA).tobytes())
+    p.stdin.close()
+    if p.wait():
+        raise RuntimeError("The photo could not be turned into a clip")
+    return out
+
+
+def render(scene, out, seconds, seed):
+    key, t = out.with_name(f"{out.stem}_key.png"), time.time()
+    comfy.photo(prompt(scene), stories.universe()["negative"] + ", " + BAD, key, seed)
+    print(f"Photo made in {time.time() - t:.0f} s", flush=True)
+    return film(key, out, seconds, scene["camera"])

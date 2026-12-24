@@ -102,7 +102,9 @@ def evaluate(reel, pl, folder, video, identity):
         gates.append("Footage was already used in another film")
     if any(not m["commercial"] for m in comfy.models().values()):
         gates.append("A model without commercial rights is configured")
-    if reel["backend"] != "comfyui":
+    if reel["backend"] == "photo":
+        gates.append("Photo footage without a face check: cloud posting only")
+    elif reel["backend"] != "comfyui":
         gates.append("Previz footage: private test only")
     used = [c for c in checks if c["value"] is not None]
     score = sum(c["weight"] * c["value"] for c in used) / sum(c["weight"] for c in used) * 100

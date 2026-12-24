@@ -1,7 +1,7 @@
 """Production line. Each finished scene is saved, so a crash or restart continues where it stopped."""
 import json, os, random, shutil, time
 from contextlib import contextmanager
-from . import comfy, db, editing, identity, previz, quality, stories
+from . import comfy, db, editing, identity, photo, previz, quality, stories
 from .config import folder, home, settings
 from .media import probe
 from .publisher import sha
@@ -57,6 +57,9 @@ def _make_scene(row, scene, out, seconds, backend, cast):
     if backend == "previz":
         previz.render(scene, out, seconds, row["seed"])
         return scene, None
+    if backend == "photo":
+        photo.render(scene, out, seconds, row["seed"])
+        return scene, None
     who = _faces(scene, cast)
     if who and not master(who[0]).exists():
         raise RuntimeError(f"{cast[who[0]]['name']} has no approved master image. Create one: python -m futureverse character {who[0]}")
@@ -99,6 +102,8 @@ def render(rid, backend=None):
             raise RuntimeError(f"Only {free_gb():.0f} GB free; rendering needs {settings()['min_free_disk_gb']} GB")
         if backend == "comfyui" and (miss := comfy.preflight(comfy.workflows_needed())):
             raise RuntimeError("ComfyUI is missing: " + "; ".join(miss))
+        if backend == "photo" and (miss := comfy.preflight(["keyframe_cpu.json"])):
+            raise RuntimeError("ComfyUI is missing: " + "; ".join(miss))
         if r["backend"] and r["backend"] != backend:
             db.run("UPDATE scenes SET status='pending' WHERE reel_id=?", rid)
         db.set_reel(rid, status="generating", backend=backend)
@@ -129,7 +134,7 @@ def render(rid, backend=None):
             _, cover = editing.assemble(r["story"], pl, clips, work, tmp, abs(r["episode_no"]))
             q = quality.evaluate(r, pl, work, tmp, {"needed": needed, "worst": worst})
             q["render_seconds"] = round(time.time() - t0)
-            good = q["passed"] or (backend == "previz" and len(q["gates"]) == 1 and q["score"] >= settings()["min_quality_score"])
+            good = q["passed"] or (backend in ("previz", "photo") and len(q["gates"]) == 1 and q["score"] >= settings()["min_quality_score"])
             if not good:
                 out = folder("review") / f"{rid}.mp4"
             os.replace(tmp, out); os.replace(cover, out.with_suffix(".jpg"))

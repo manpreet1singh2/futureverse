@@ -4,6 +4,7 @@
   "allowed_posts_per_24h": [5, 10, 13],
   "cloud_posts_per_24h": 24,
   "cloud_story_stock": 48,
+  "cloud_backend": "previz",
   "story_models": {},
   "hindi_model": "llama-3\\.3-70b",
   "audio_language": "hi",

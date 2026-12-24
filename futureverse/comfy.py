@@ -44,7 +44,7 @@ def preflight(names):
             req = info[t]["input"].get("required", {})
             for k, v in node["inputs"].items():
                 spec = req.get(k)
-                if k in ("unet_name", "clip_name", "vae_name") and spec:
+                if k in ("unet_name", "clip_name", "vae_name", "ckpt_name", "lora_name") and spec:
                     options = spec[0] if isinstance(spec[0], list) else (spec[1] or {}).get("options", [])
                     if v not in options:
                         missing.add(f"model file {v}")
@@ -94,6 +94,11 @@ def keyframe(scene, out, seed, master=None):
         p = "Place the exact same person from image 1 in a new scene. Keep the face, hair, skin, age and clothing identical. " + stories.shot_prompt(scene)
         return execute(graph("keyframe_qwen_edit.json", prompt=p, negative=stories.universe()["negative"], seed=seed, image=upload_image(master)), out)
     return execute(graph("keyframe_zimage.json", prompt=stories.shot_prompt(scene), seed=seed), out)
+
+
+def photo(prompt, negative, out, seed):
+    """One still photo from the small model that runs on a processor. Minutes, not hours."""
+    return execute(graph("keyframe_cpu.json", prompt=prompt, negative=negative, seed=seed), out, timeout=1800)
 
 
 def animate(scene, key, out, seconds, seed):

@@ -71,15 +71,51 @@ def plan(now=None):
     return None, "Every written episode is already on the account"
 
 
+GATES = {"previz": "Previz footage: private test only", "photo": "Photo footage without a face check: cloud posting only"}
+
+
+def render(rid):
+    """Real photos when that is switched on and ComfyUI is up. If the photos fail for any reason the storyboard film is made instead, so the hour is not lost."""
+    from . import pipeline
+    backend = settings().get("cloud_backend", "previz")
+    if backend == "photo":
+        try:
+            return pipeline.render(rid, "photo"), "photo"
+        except Exception as err:
+            print(mask(f"::warning::Photos failed, making the storyboard film instead: {err}")[:500], flush=True)
+    return pipeline.render(rid, "previz"), "previz"
+
+
+def sample(index):
+    """Make one film from real photos without posting it, and keep the photos where they can be looked at."""
+    import shutil
+    import cv2
+    from . import db, pipeline, stories
+    from .media import ff
+    e = all_episodes()[index]
+    rid = db.add_reel(e, stories.fingerprint(e), stories.caption(e), is_test=True)
+    t = time.time()
+    q = pipeline.render(rid, "photo")
+    r, out = pipeline.reel(rid), ROOT / "samples"
+    shutil.rmtree(out, ignore_errors=True); out.mkdir()
+    keys = sorted((pipeline.folder("work") / rid).glob("scene_*_key.png"))
+    for k in keys:
+        cv2.imwrite(str(out / (k.stem.replace("_key", "") + ".jpg")), cv2.imread(str(k)), [cv2.IMWRITE_JPEG_QUALITY, 88])
+    ff("-i", r["video_path"], "-vf", "scale=540:960", "-c:v", "libx264", "-crf", "30", "-preset", "veryfast", "-c:a", "aac", "-b:a", "64k", out / "sample.mp4")
+    (out / "README.md").write_text(f"# Photo test\n\nEpisode: {e['title']}\n\n{len(keys)} photos, whole film made in {time.time() - t:.0f} seconds on a processor, no graphics card.\n\n"
+                                   f"Technical score {q['score']}. Checks: {q['gates']}.\n\nThese are still photos with camera movement, not generated video. Faces are not checked against the character sheets.\n")
+    print((out / "README.md").read_text())
+
+
 def post():
     from . import db, pipeline, stories
     e, why = plan()
     if not e:
         print(why); return 0
     rid = db.add_reel(e, stories.fingerprint(e), stories.caption(e))
-    q = pipeline.render(rid, "previz")
+    q, backend = render(rid)
     r = pipeline.reel(rid)
-    if q["score"] < settings()["min_quality_score"] or q["gates"] != ["Previz footage: private test only"]:
+    if q["score"] < settings()["min_quality_score"] or q["gates"] != [GATES[backend]]:
         print("Not posted. Checks failed:", q["score"], q["gates"]); return 1
     if plan()[0] is None or plan()[0]["title"] != e["title"]:
         print("Not posted. The account changed while rendering."); return 0
@@ -92,7 +128,9 @@ def post():
 
 if __name__ == "__main__":
     try:
-        if sys.argv[1:] == ["wait"]:
+        if sys.argv[1:2] == ["sample"]:
+            sample(int(sys.argv[2]) if len(sys.argv) > 2 else 8)
+        elif sys.argv[1:] == ["wait"]:
             print(wait_seconds())
         elif sys.argv[1:] == ["plan"]:
             e, why = plan()
