@@ -1,0 +1,33 @@
+# Speaks one episode with the standard voice and with the natural voice (Chatterbox Multilingual, on GitHub's own processor)
+# and saves the recordings in samples/voice so they can be listened to. Posts nothing.
+name: Test voice
+on:
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: futureverse-voice-test, cancel-in-progress: false}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      FUTUREVERSE_HOME: /tmp/fv
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt}
+      - uses: actions/cache@v4
+        with: {path: /tmp/fv/models, key: futureverse-models-v1}
+      - uses: actions/cache@v4
+        with: {path: /tmp/fv/voice, key: futureverse-voice-v1}
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          mkdir -p /tmp/fv && echo '{"min_free_disk_gb": 3}' > /tmp/fv/settings.local.json
+          pip install -q -r requirements.txt
+          python -m futureverse get-models > /dev/null
+          bash scripts/start_voice.sh
+          python -m futureverse.voice
+          git add -f samples/voice
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Voice test"
+          git pull -q --rebase
+          git push
