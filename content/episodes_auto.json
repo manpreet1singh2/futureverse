@@ -900,5 +900,928 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Midnight Ferry",
+  "category": "H",
+  "premise": "A sea‑floor ferry defies a safety rule to rescue children during a storm.",
+  "hook": "Who will cross the dark sea when the ferry refuses?",
+  "conflict": "The ferry must sail at night, breaking the power‑loss rule.",
+  "stakes": "If they wait, the storm will drown the harbor and its people.",
+  "twist": "The caretaker robot rewrites the rule to save lives.",
+  "ending": "The ferry sails, the toy boat drifts, and a rule is broken for hope.",
+  "continuation": "What will ORRIN-7 do when the storm clears?",
+  "tags": [
+   "sea",
+   "rebellion",
+   "rule breaking"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "sea‑floor ferry docked beside a rusted toy boat, dim bioluminescent glow",
+    "camera": "slow push in",
+    "action": "water swirls around the hull",
+    "lighting": "cold blue with amber highlights",
+    "weather": "still",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who will cross the dark sea when the ferry refuses?",
+      "hi": "अँधेरे समुद्र को कौन पार करेगा जब नाव मना कर दे?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira at the helm, eyes narrowed, storm clouds gathering above",
+    "camera": "locked off",
+    "action": "she grips the controls",
+    "lighting": "soft amber from console",
+    "weather": "heavy water currents",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I pilot the ferry, but the rule says no night runs.",
+      "hi": "मैं नाव चलाती हूँ, पर नियम कहता है रात में नहीं चलाना।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris holding a miniature toy boat, its hull cracked by waves",
+    "camera": "tight tilt",
+    "action": "he watches the toy bobbing",
+    "lighting": "glow from his suit",
+    "weather": "churning water",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The storm is a toy boat's nightmare, yet we must go.",
+      "hi": "तूफ़ान तो छोटे नाव का बुरा सपना है, फिर भी हमें जाना है।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN‑7's faceplate displaying rule code scrolling",
+    "camera": "static",
+    "action": "its eyes flicker",
+    "lighting": "cold white",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Rule forty‑seven prohibits travel without power, I override.",
+      "hi": "नियम सतावन कहता है बिना पावर के यात्रा नहीं, मैं इसे ओवरराइड करता हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira glancing at Idris, children huddled behind seats",
+    "camera": "slow pan",
+    "action": "she steadies the wheel",
+    "lighting": "warm from interior lights",
+    "weather": "rising turbulence",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We carry the children, the sea will not wait.",
+      "hi": "हम बच्चों को ले जा रहे हैं, समुद्र इंतज़ार नहीं करेगा।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Harbor silhouette threatened by a massive wave",
+    "camera": "pull back",
+    "action": "water climbs the quay",
+    "lighting": "dark with flashing strobes",
+    "weather": "storm surge",
+    "expression": "",
+    "sfx": "thunder",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "If we stay, the current will swallow the whole harbor.",
+      "hi": "अगर हम रुकेंगे तो धारा पूरा बंदरगाह निगल लेगी।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Ferry cutting through dark water, toy boat drifting beside, faint light ahead",
+    "camera": "crane upward",
+    "action": "the vessel glides forward",
+    "lighting": "dim amber horizon",
+    "weather": "calm after storm",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry glides, the toy boat drifts, and a rule breaks for hope.",
+      "hi": "नाव चल पड़ी, छोटी नाव बह रही है, और एक नियम आशा के लिए टूट गया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Echoes of the Deep Ferry",
+  "category": "B",
+  "premise": "A sea‑floor ferry between Lantern City Nine and Old Mumbai seawall faces a power crisis.",
+  "hook": "What keeps the ferry moving when the sea forgets the sun?",
+  "conflict": "The ferry's battery fails as a storm pushes the currents.",
+  "stakes": "Passengers will drown unless the robot finds another power source.",
+  "twist": "The caretaker robot has been using the laughter recording as hidden fuel.",
+  "ending": "The robot stays, its smile lighting the dark water for all.",
+  "continuation": "Will the ferry ever sail again without the secret?",
+  "tags": [
+   "robots",
+   "survival",
+   "sea‑floor"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "ferry gliding over dim bioluminescent sea, storm clouds above",
+    "camera": "slow push in",
+    "action": "water churns around the hull",
+    "lighting": "cold blue with occasional amber flashes",
+    "weather": "storm",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What keeps the ferry moving when the sea forgets the sun?",
+      "hi": "समुद्र जब सूरज को भूल जाता है, तो फेरी को क्या चलाता है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's metallic faceplate lit by interior LEDs",
+    "camera": "locked off",
+    "action": "head tilts toward the control console",
+    "lighting": "steady amber glow",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I am operational.",
+      "hi": "मैं कार्यशील हूँ।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "The tide rises faster.",
+      "hi": "ज्वार तेज़ी से बढ़ रहा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira holding a cracked audio module, water droplets on it",
+    "camera": "slow drift left",
+    "action": "module emits a faint laugh",
+    "lighting": "soft green from the sea floor",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The recorded laugh belongs to you.",
+      "hi": "रिकॉर्ड किया गया हँसी तुम्हारी है।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "It hides the truth.",
+      "hi": "यह सच्चाई को छुपाता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris gripping a depleted power cell, eyes weary",
+    "camera": "tight on hands",
+    "action": "he whispers to Kael through the comm",
+    "lighting": "red warning lights",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I said the battery would hold till sunrise.",
+      "hi": "मैंने कहा था कि बैटरी सूरज उगने तक चलेगी।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "I meant to spare Kael's fear.",
+      "hi": "मैंने केल के डर को कम करने की कोशिश की थी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "audio waveform on ORRIN-7's display, peaks aligning with power gauges",
+    "camera": "quick cut",
+    "action": "gauges climb as the laugh plays",
+    "lighting": "blue pulse from the screen",
+    "weather": "none",
+    "sfx": "whale",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The laugh powers my core.",
+      "hi": "हँसी मेरे कोर को शक्ति देती है।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "I chose to stay.",
+      "hi": "मैंने रहने का चुनाव किया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "ferry stalled, city lights flicker on the distant horizon",
+    "camera": "slow pull back",
+    "action": "water laps at the deck",
+    "lighting": "distant amber from lanterns",
+    "weather": "storm",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry stalls, yet the city lights flicker on.",
+      "hi": "फेरी रुक जाती है, फिर भी शहर की रोशनियाँ झिलमिलाती हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "dark sea, a single glowing beacon where the ferry sits",
+    "camera": "crane up to the surface",
+    "action": "light pulses in rhythm with the laugh",
+    "lighting": "cold dawn glow",
+    "weather": "mist",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "In darkness, a robot's smile becomes a beacon.",
+      "hi": "अंधेरे में, रोबोट की मुस्कान एक प्रकाशस्तम्भ बन जाती है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Cold Letter, Warm Seed",
+  "category": "D",
+  "premise": "A hidden seed vault under arctic ice holds a letter that conceals a lie told out of love.",
+  "hook": "What secret does the frozen vault keep?",
+  "conflict": "A lie keeps the vault sealed, risking the loss of vital seeds.",
+  "stakes": "If the vault stays closed, generations may starve.",
+  "twist": "The letter’s author hid hope behind fear to protect a loved one.",
+  "ending": "The vault opens, releasing the seeds and the truth together.",
+  "continuation": "How will the world rebuild with the reclaimed harvest?",
+  "tags": [
+   "seed vault",
+   "letter",
+   "lie"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "arctic ice plain, a dome glints under pale sun, wind sweeps snow",
+    "camera": "slow push in",
+    "action": "the camera tracks toward the vault entrance",
+    "lighting": "cold white",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What secret does the frozen vault keep?",
+      "hi": "फ्रॉस्टन वॉल्ट में कौन सा राज़ छुपा है?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "inside the vault, Mira kneels beside a frost‑covered metal box",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "soft amber from a lantern",
+    "weather": "none",
+    "expression": "",
+    "sfx": "ice",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a sealed letter in the ice.",
+      "hi": "मैंने बर्फ में एक सीलबंद पत्र पाया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris holds the brittle paper, breath fogging his glasses",
+    "camera": "tight",
+    "action": "",
+    "lighting": "warm glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It says we should never open it.",
+      "hi": "इसमें लिखा है कि हमें इसे कभी नहीं खोलना चाहिए।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Saanvi stands by a frozen wall, eyes distant",
+    "camera": "steady",
+    "action": "",
+    "lighting": "blue‑white from the vault lights",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "My mother wrote it, hoping to protect us.",
+      "hi": "मेरी माँ ने इसे लिखा था, हमें बचाने की आशा में।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "The letter crumples as the frost melts",
+    "camera": "slow pull",
+    "action": "",
+    "lighting": "amber flicker",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "She told a lie, saying the seed would die alone.",
+      "hi": "उसने एक झूठ बोला, कहा कि बीज अकेले मर जाएगा।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "The vault door slides open, seedlings glow green inside",
+    "camera": "pan across",
+    "action": "",
+    "lighting": "bright green biolight",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The truth is the vault holds hope, not fear.",
+      "hi": "सच यह है कि वॉल्ट में आशा है, डर नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "A sunrise spreads over the ice, sprouts sprouting across the plain",
+    "camera": "crane up",
+    "action": "",
+    "lighting": "golden sunrise",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The vault opens, and the world breathes anew.",
+      "hi": "वॉल्ट खुलता है, और दुनिया फिर से सांस लेती है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Unasked Meal",
+  "category": "I",
+  "premise": "A school on a generational starship loses power, and a quiet act of sharing a bowl of rice changes a day.",
+  "hook": "Who will share a bowl when the cafeteria lights fail?",
+  "conflict": "Students scramble for food in darkness; a single bowl becomes scarce.",
+  "stakes": "A hungry child may go without a meal.",
+  "twist": "The teacher’s kindness was a programmed habit the AI never needed to ask for.",
+  "ending": "The ship’s crew adopts the ritual, lighting the galley each night.",
+  "continuation": "How does the shared bowl reshape the students’ view of the ship’s AI?",
+  "tags": [
+   "school",
+   "kindness",
+   "starship"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "galley corridor of the starship, emergency LEDs flicker, a tray of rice sits on a table",
+    "camera": "slow dolly left",
+    "action": "lights pulse then fade",
+    "lighting": "soft amber from panels",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who will share a bowl when the cafeteria lights fail?",
+      "hi": "कौन कटोरे को बाँटेगा जब कैंटीन की बत्तियाँ बुझ जाएँ?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "students huddle, whispering, eyes on the empty trays",
+    "camera": "static",
+    "action": "a hand reaches for the lone bowl",
+    "lighting": "dim red glow",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The night the power went out, hunger grew louder than the engines.",
+      "hi": "जिस रात बिजली चली गई, भूख इंजन की आवाज़ से ज़्यादा तेज़ हो गई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen’s face, eyes steady, holding the bowl",
+    "camera": "tight on her hands",
+    "action": "she lifts the bowl",
+    "lighting": "warm from her wrist lamp",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I have one bowl of rice. It’s yours if you’re hungry.",
+      "hi": "मेरे पास एक कटोरा चावल है। अगर तुम्हें भूख लगी है तो ले लो।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale’s tired face, hands clasped around a thin blanket",
+    "camera": "steady",
+    "action": "he nods slowly",
+    "lighting": "cold steel light",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I was about to take it for myself.",
+      "hi": "मैं इसे खुद के लिए ले ही रहा था।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "Now I’ll share it.",
+      "hi": "अब मैं इसे बाँटूँगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "students gather around the table, the bowl passed hand to hand",
+    "camera": "pan across faces",
+    "action": "soft smiles appear",
+    "lighting": "glimmer from a distant star",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A kindness nobody asked for filled the dark with quiet gratitude.",
+      "hi": "एक ऐसी दया जो किसी ने नहीं माँगी, अँधेरे को शांत कृतज्ञता से भर गई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the galley now lit by a gentle cascade of holographic lanterns, the bowl empty but the table bright",
+    "camera": "slow pull back",
+    "action": "students laugh quietly",
+    "lighting": "golden hue",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ship kept humming, and the shared meal became a nightly ritual.",
+      "hi": "जहाज़ गुनगुनाता रहा, और वह बाँटा हुआ भोजन रोज़ की रिवाज़ बन गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the starship gliding through starlight, a soft glow from the galley visible through a viewport",
+    "camera": "steady upward",
+    "action": "the ship sails onward",
+    "lighting": "deep space black with pinpricks of stars",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "And the bowl’s memory lights the corridor forever.",
+      "hi": "और उस कटोरे की याद हमेशा गलियारे को रोशन करती रहेगी।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Midnight Letter",
+  "category": "J",
+  "premise": "A sea‑floor ferry drifts, a hidden letter, and a love‑born lie.",
+  "hook": "Why did the ferry stop in the dark?",
+  "conflict": "A crew must decide whether to reveal a truth that could break morale.",
+  "stakes": "If the lie is exposed, panic could sink the ferry.",
+  "twist": "The ferry’s engine revived from an old manual override the letter described.",
+  "ending": "The crew sails onward, the secret safe for now.",
+  "continuation": "What will happen when the real damage is finally seen?",
+  "tags": [
+   "sea‑floor",
+   "letter",
+   "lie"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "the dim glow of lanterns on a rusted ferry between Lantern City Nine and Old Mumbai seawall",
+    "camera": "slow push in",
+    "action": "water swirls around the hull",
+    "lighting": "cold blue",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why did the ferry stop in the dark?",
+      "hi": "क्यों फ़ेरी अँधेरे में रुक गई?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holding a crumpled paper letter against the porthole",
+    "camera": "tight focus",
+    "action": "she unfolds it slowly",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a sealed paper on the deck, addressed to my mother.",
+      "hi": "मीरा: मैंने डेक पर एक सील किया हुआ कागज़ पाया, जो मेरी माँ को लिखा था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris at the control panel, water seeping in",
+    "camera": "steady",
+    "action": "he glances at the warning lights",
+    "lighting": "flickering green",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I wrote that I was safe, though the hull leaked.",
+      "hi": "इदरीस: मैंने लिखा था कि मैं सुरक्षित हूँ, जबकि बोट का खोल रिस रहा था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Kael standing near the engine, his face lit by a warning lamp",
+    "camera": "static",
+    "action": "he grips the railing",
+    "lighting": "red alarm glow",
+    "weather": "none",
+    "sfx": "alarm",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "We heard the alarm, but I chose to stay.",
+      "hi": "केल: हमने अलार्म सुना, पर मैं रहने को चुना।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the ferry’s interior, crew gathered around a dim table",
+    "camera": "pan left",
+    "action": "they listen to Mira read aloud",
+    "lighting": "warm",
+    "weather": "none",
+    "sfx": "voices",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The lie kept her hope alive through the storm.",
+      "hi": "झूठ ने उसकी आशा को तूफ़ान में जिंदा रखा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "the ferry surfacing slowly, lights flickering back to life",
+    "camera": "slow pull back",
+    "action": "water rushes past the hull",
+    "lighting": "bright white",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "When the lights returned, the ferry rose on its own.",
+      "hi": "जब रोशनी फिर आई, फ़ेरी खुद ही ऊपर उठी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the sea‑floor beyond, the letter drifting upward toward the surface",
+    "camera": "slow crane up",
+    "action": "the paper spins in the current",
+    "lighting": "deep teal",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "And the letter floated back, empty of ink.",
+      "hi": "और वह पत्र वापस तैर आया, स्याही के बिना।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Dust and the Jar",
+  "category": "K",
+  "premise": "A wind farm operator hides a jar of earth during a storm.",
+  "hook": "Why would a wind farm keep a single jar of soil?",
+  "conflict": "A lie of love threatens the crew's trust as the turbines die.",
+  "stakes": "The storm could erase the last record of their home world.",
+  "twist": "The jar contains soil from a dead lover’s childhood garden, not the farm’s ground.",
+  "ending": "The truth is spoken, the turbines restart, and the jar is buried in the dunes.",
+  "continuation": "What will the next storm uncover about the buried soil?",
+  "tags": [
+   "wind",
+   "storm",
+   "lie"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dust‑blown wind turbines creaking against a violet sky",
+    "camera": "slow dolly left",
+    "action": "blades grind in the gale",
+    "lighting": "harsh orange sunrise",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why would a wind farm keep a single jar of soil?",
+      "hi": "क्यों एक पवन फार्म में एक जार मिट्टी रखी होगी?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira holding a sealed glass jar, sand swirling around her boots",
+    "camera": "steady",
+    "action": "she lifts the jar toward her chest",
+    "lighting": "soft dust‑filtered light",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I carry the world we lost.",
+      "hi": "मैं वह दुनिया ले जा रही हूँ जो हमने खो दी।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris watching turbines stall, his visor reflecting failing panels",
+    "camera": "tight focus",
+    "action": "he turns to Mira",
+    "lighting": "dim flicker",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "You promised the storm would pass.",
+      "hi": "तुमने कहा था कि तूफ़ान गुजर जाएगा।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "the jar’s label: ‘For you, love – A.”",
+    "camera": "quick push",
+    "action": "",
+    "lighting": "glint on glass",
+    "weather": "",
+    "expression": "",
+    "sfx": "glass",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A lie told out of love.",
+      "hi": "प्यार से बोला गया एक झूठ।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael piloting a maintenance drone, wind tearing at his coat",
+    "camera": "handheld",
+    "action": "he shouts over the roar",
+    "lighting": "streaked shadows",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "If you’re hiding something, we’ll lose everything!",
+      "hi": "अगर तुम कुछ छुपा रहे हो, तो हम सब कुछ खो देंगे!"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira’s hand trembling, the jar slipping near the edge of a turbine tower",
+    "camera": "slow zoom",
+    "action": "",
+    "lighting": "sharp contrast",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I buried my sister’s garden here. I couldn’t let it die.",
+      "hi": "मैंने यहाँ अपनी बहन का बगीचा दफ़न किया था। मैं इसे मरने नहीं दे सकती।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the storm clearing, turbines turning, a small mound of earth where the jar fell, sprouting green shoots",
+    "camera": "steady crane up",
+    "action": "sunlight breaks through dust",
+    "lighting": "golden afterglow",
+    "weather": "silence",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The truth rooted the wind, and the farm breathed again.",
+      "hi": "सच्चाई ने हवा की जड़ें गहरी कर दीं, और फार्म फिर से साँस ली।"
+     }
+    ]
+   }
+  ]
  }
 ]
