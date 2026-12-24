@@ -1,0 +1,41 @@
+# After every "Post next Reel" run: if fewer than 48 episodes are waiting and a story key is in the repository secrets,
+# asks a free AI service for new episodes and saves the ones that pass the checks. Does nothing without a key.
+name: Write new episodes
+on:
+  workflow_run:
+    workflows: ["Post next Reel"]
+    types: [completed]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: futureverse-write, cancel-in-progress: false}
+jobs:
+  write:
+    if: vars.FUTUREVERSE_CLOUD == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      IG_USER_ID: ${{ vars.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FUTUREVERSE_CLOUD: ${{ vars.FUTUREVERSE_CLOUD }}
+      FUTUREVERSE_HOME: /tmp/fv
+    steps:
+      - id: keys
+        run: |
+          if [ -n "$GEMINI_API_KEY$GROQ_API_KEY$OPENROUTER_API_KEY" ]; then echo "any=true" >> "$GITHUB_OUTPUT"; else echo "No story key in the repository secrets. Nothing to do."; fi
+      - if: steps.keys.outputs.any == 'true'
+        uses: actions/checkout@v4
+      - if: steps.keys.outputs.any == 'true'
+        uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt}
+      - if: steps.keys.outputs.any == 'true'
+        run: |
+          pip install -q -r requirements.txt
+          python -m futureverse.writer 6 || echo "::warning::No new story was written this time."
+          git add content/episodes_auto.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "New episodes"
+          git pull -q --rebase
+          git push
