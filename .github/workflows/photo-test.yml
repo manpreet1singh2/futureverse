@@ -1,0 +1,33 @@
+# Makes one film from real still photos with ComfyUI on GitHub's own processor (no graphics card) and saves the
+# photos in the samples folder so they can be looked at. It posts nothing.
+name: Test real photos
+on:
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: futureverse-photo-test, cancel-in-progress: false}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      FUTUREVERSE_HOME: /tmp/fv
+      FUTUREVERSE_STORYBOARD_PUBLIC: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements.txt}
+      - uses: actions/cache@v4
+        with: {path: /tmp/fv/models, key: futureverse-models-v1}
+      - uses: actions/cache@v4
+        with: {path: /tmp/fv/comfymodels, key: futureverse-photo-models-v1}
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          mkdir -p /tmp/fv && echo '{"min_free_disk_gb": 3}' > /tmp/fv/settings.local.json
+          pip install -q -r requirements.txt
+          python -m futureverse get-models > /dev/null
+          bash scripts/start_comfyui.sh
+          python -m futureverse.cloud sample || { echo "ComfyUI log:"; tail -60 /tmp/fv/comfyui.log; exit 1; }
+          git add -f samples
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Photo test"
+          git pull -q --rebase
+          git push
