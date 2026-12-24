@@ -10,7 +10,7 @@ SEEDS = json.loads((ROOT / "content/episodes.json").read_text())
 # ---- stories and characters
 def test_every_seed_is_valid_and_original():
     fps = [stories.fingerprint(s) for s in SEEDS]
-    assert len(SEEDS) == 30 and all(not stories.validate(s) for s in SEEDS)
+    assert len(SEEDS) == 50 and all(not stories.validate(s) for s in SEEDS)
     assert max(stories.similarity(a, b) for i, a in enumerate(fps) for b in fps[:i]) < .55
 
 
@@ -22,7 +22,7 @@ def test_renaming_a_character_is_not_original():
 
 def test_stories_never_repeat_and_missing_model_is_reported(monkeypatch):
     ids = [stories.create() for _ in SEEDS]
-    assert len({r["title"] for r in db.rows("SELECT title FROM reels")}) == len(ids) == 30
+    assert len({r["title"] for r in db.rows("SELECT title FROM reels")}) == len(ids) == 50
     monkeypatch.setattr(stories, "ask_local_model", lambda p: (_ for _ in ()).throw(ConnectionError("offline")))
     with pytest.raises(RuntimeError, match="local story model"):
         stories.create()
@@ -213,25 +213,3 @@ def test_cloud_respects_switch_spacing_and_limits(monkeypatch):
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "off"); assert "switched off" in c.plan(now)[1]
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "on"); monkeypatch.delenv("IG_ACCESS_TOKEN"); assert "not set" in c.plan(now)[1]
 
-
-# ---- cloud story writer (GitHub Models)
-def test_cloud_writer_keeps_only_new_valid_stories(monkeypatch, tmp_path):
-    from futureverse import writer
-    first, later = SEEDS[:10], SEEDS[15]
-    monkeypatch.setattr(stories, "all_episodes", lambda: list(first))
-    monkeypatch.setattr(writer, "AUTO", tmp_path / "auto.json")
-    monkeypatch.setattr(writer, "unposted", lambda existing: 0)
-    answers = iter([dict(SEEDS[3], title="A Renamed Copy"), {"title": "broken"}, json.loads(json.dumps(later))])
-    monkeypatch.setattr(writer, "ask_github_model", lambda prompt, model: next(answers))
-    assert writer.write(1) == 0
-    saved = json.loads((tmp_path / "auto.json").read_text())
-    assert [e["title"] for e in saved] == [later["title"]]
-    assert writer.problems_with(dict(later), first + saved) == ["title already used"]
-
-
-def test_cloud_writer_rests_when_enough_episodes_wait(monkeypatch, tmp_path):
-    from futureverse import writer
-    monkeypatch.setattr(writer, "AUTO", tmp_path / "auto.json")
-    monkeypatch.setattr(writer, "unposted", lambda existing: 99)
-    monkeypatch.setattr(writer, "ask_github_model", lambda *a: (_ for _ in ()).throw(AssertionError("must not call the model")))
-    assert writer.write(3) == 0 and not (tmp_path / "auto.json").exists()

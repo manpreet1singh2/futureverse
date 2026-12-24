@@ -19,7 +19,5 @@
     "instagram": {"enabled": false, "api_version": "v26.0"},
     "youtube": {"enabled": false, "visibility": "private", "daily_upload_cap": 10}
   },
-  "video": {"width": 1080, "height": 1920, "fps": 30, "min_seconds": 30, "max_seconds": 60},
-  "cloud_story_stock": 40,
-  "github_models": ["openai/gpt-4.1", "openai/gpt-4o", "openai/gpt-4o-mini"]
+  "video": {"width": 1080, "height": 1920, "fps": 30, "min_seconds": 30, "max_seconds": 60}
 }

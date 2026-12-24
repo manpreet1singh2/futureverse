@@ -162,7 +162,8 @@ eps = [
 ]
 
 from episodes_more import MORE
-eps = eps + MORE
+from episodes_more2 import MORE2
+eps = eps + MORE + MORE2
 
 if __name__ == "__main__":
     (C / "characters").mkdir(parents=True, exist_ok=True)

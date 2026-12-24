@@ -6,7 +6,7 @@
 - **Account:** repository variable `IG_USER_ID`. **Token:** repository secret `IG_ACCESS_TOKEN`, which only you enter.
 - **No duplicates:** each run reads the account's recent posts and skips episodes already there.
 - **Pace:** 13 a day is the ceiling. A post goes out about every 105 minutes when GitHub runs every check; GitHub skips some scheduled checks, so the real number can be lower.
-- **New stories:** `write.yml` runs three times a day. When fewer than 40 episodes are waiting it asks GitHub Models (free, rate-limited, no key) for new ones, with Hindi lines. A story that fails the checks or resembles an earlier one is thrown away. Accepted stories go to `content/episodes_auto.json`. Nobody reads them before they are posted; delete an entry from that file to drop it.
+- **New stories:** episodes are hand-written in `scripts/` and built into `content/episodes.json`. There are fifty. GitHub retired its free model service (GitHub Models) in 2026, so stories cannot be written on GitHub for free; the local story model (Ollama) on your own computer is the free way to make more.
 - **It stops by itself** when no unposted episode is left.
 - **These are storyboards, not realistic video.** Realistic footage still needs ComfyUI on your computer.
-- **Cost:** the repository is public, so GitHub Actions minutes are free and unlimited. GitHub Models is free within its rate limits; never switch on paid usage for Models. GitHub pauses scheduled workflows after 60 days without any change to the repository; the writer's commits count as changes.
+- **Cost:** the repository is public, so GitHub Actions minutes are free and unlimited. GitHub pauses scheduled workflows after 60 days without any change to the repository.
