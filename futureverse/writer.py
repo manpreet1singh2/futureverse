@@ -68,12 +68,38 @@ def ask(provider, model, prompt):
             raise
     try:
         text = r["choices"][0]["message"]["content"]
-        return json.loads(text[text.index("{"):text.rindex("}") + 1])
-    except (ValueError, KeyError, IndexError, TypeError):
+    except (KeyError, IndexError, TypeError):
         raise RuntimeError(f"HTTP {status}, unexpected reply: {json.dumps(r)[:300]}") from None
+    try:
+        return json.loads(text[text.index("{"):text.rindex("}") + 1])
+    except (ValueError, AttributeError):
+        return None   # the model answered, but not with one complete JSON object; the caller asks again
+
+
+def tidy(story):
+    """Repair the small slips a model makes, so a good story is not thrown away for them."""
+    if isinstance(story, list) and len(story) == 1:
+        story = story[0]
+    if not isinstance(story, dict) or not isinstance(story.get("scenes"), list):
+        return story
+    cast, faces = stories.characters(), 0
+    for sc in story["scenes"]:
+        if not isinstance(sc, dict):
+            return story
+        for key in stories.SCENE:
+            sc.setdefault(key, [] if key in ("characters", "lines") else "")
+        seen = [c for c in sc["characters"] if c in cast and cast[c]["face_lock"]] if isinstance(sc["characters"], list) else []
+        faces += bool(seen)
+        sc["characters"] = seen if faces <= 3 else []          # voice-only and unknown IDs cannot be shown; at most 3 scenes show a face
+        if sc["sfx"] not in stories.SOUNDS:
+            sc["sfx"] = "tone"
+        if sc["shot"] not in stories.SHOTS:
+            sc["shot"] = "medium"
+    return story
 
 
 def problems_with(story, existing):
+    story = tidy(story)
     if not isinstance(story, dict):
         return ["not a JSON object"]
     errs = stories.validate(story)
@@ -84,8 +110,6 @@ def problems_with(story, existing):
         return ["title already used"]
     if any(story["hook"] in e["hook"] or e["hook"] in story["hook"] for e in existing):
         return ["opening line already used"]
-    if sum(1 for s in story["scenes"] if s["characters"]) > 3:
-        return ["more than 3 scenes show a face"]
     fp = stories.fingerprint(story)
     worst = max((stories.similarity(fp, stories.fingerprint(e)) for e in existing), default=0)
     if worst > 0.55:
@@ -123,11 +147,11 @@ def write(count):
         seen = Counter(e["category"] for e in existing[-15:])
         category = min(stories.CATEGORIES, key=lambda c: (seen[c], sum(e["category"] == c for e in existing)))
         errs = []
-        for attempt in range(3):
+        for attempt in range(4):
             live = [r for r in routes if r not in dead]
             if not live:
                 break
-            provider, model = live[0] if attempt < 2 or len(live) == 1 else live[1]   # two tries on the best model, then the next one
+            provider, model = live[0] if attempt < 3 or len(live) == 1 else live[1]   # three tries on the best model, then the next one
             try:
                 story = ask(provider, model, stories.llm_prompt(category, [e for e in errs if "did not answer" not in e], [e["title"] for e in existing]))
             except Exception as err:
@@ -135,6 +159,7 @@ def write(count):
                 errs = [mask(f"{provider} {model} did not answer: {err}")[:420]]; print(errs[0]); continue
             finally:
                 PAUSE(GAP[provider])
+            story = tidy(story)
             if isinstance(story, dict):
                 story["category"] = category
             errs = problems_with(story, existing)

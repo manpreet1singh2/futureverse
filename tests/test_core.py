@@ -269,8 +269,8 @@ def test_writer_does_nothing_without_a_key_or_when_enough_wait(monkeypatch, tmp_
 def test_writer_keeps_only_new_valid_stories_and_falls_back(monkeypatch, tmp_path):
     monkeypatch.setenv("GEMINI_API_KEY", "k"); monkeypatch.setenv("GROQ_API_KEY", "k")
     good = json.loads(json.dumps(SEEDS[15]))
-    w, calls = writer_env(monkeypatch, tmp_path, [RuntimeError("HTTP 429 quota"), dict(SEEDS[3], title="A Renamed Copy"), dict(SEEDS[4], title="Another Copy")])
-    assert w.write(1) == 1 and calls == ["gemini", "groq", "groq"] and not (tmp_path / "auto.json").exists()   # gemini down, groq's copy rejected, groq asked again
+    w, calls = writer_env(monkeypatch, tmp_path, [RuntimeError("HTTP 429 quota"), dict(SEEDS[3], title="A Renamed Copy"), dict(SEEDS[4], title="Another Copy"), None])
+    assert w.write(1) == 1 and calls == ["gemini", "groq", "groq", "groq"] and not (tmp_path / "auto.json").exists()   # gemini down, groq's copy rejected, groq asked again
     w, calls = writer_env(monkeypatch, tmp_path, [{"title": "broken"}, good])
     assert w.write(1) == 0 and calls == ["gemini", "gemini"]                                          # a rejected story is retried on the same model
     assert [e["title"] for e in json.loads((tmp_path / "auto.json").read_text())] == [good["title"]]
@@ -300,5 +300,18 @@ def test_writer_waits_when_a_free_plan_says_slow_down(monkeypatch):
         return {"choices": [{"message": {"content": '{"title": "x"}'}}]}, 200, {}
     monkeypatch.setattr(writer, "request", fake)
     assert writer.ask("groq", "openai/gpt-oss-120b", "p") == {"title": "x"}
+    monkeypatch.setattr(writer, "request", lambda *a, **k: ({"choices": [{"message": {"content": '[{"title": "cut off'}}]}, 200, {}))
+    assert writer.ask("groq", "llama", "p") is None
     assert waits == [8.465] and "reasoning_effort" in sent[0] and "reasoning_effort" not in sent[2] and sent[0]["max_tokens"] == 3000
+
+
+def test_writer_repairs_small_slips_instead_of_rejecting(monkeypatch):
+    from futureverse import writer
+    story = json.loads(json.dumps(SEEDS[15]))
+    for sc in story["scenes"]:
+        sc["characters"] = ["FV-C01", "FV-C06", "nobody"]; sc["sfx"] = "kazoo"; del sc["expression"]
+    fixed = writer.tidy([story])
+    assert [sc["characters"] for sc in fixed["scenes"]] == [["FV-C01"]] * 3 + [[]] * (len(fixed["scenes"]) - 3)
+    assert writer.problems_with(fixed, SEEDS[:10]) == []
+    assert writer.problems_with("nonsense", SEEDS[:10]) == ["not a JSON object"]
 
