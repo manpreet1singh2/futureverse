@@ -212,3 +212,26 @@ def test_cloud_respects_switch_spacing_and_limits(monkeypatch):
     c = cloud_env(monkeypatch, [], (50, 50)); assert "limit" in c.plan(now)[1]
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "off"); assert "switched off" in c.plan(now)[1]
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "on"); monkeypatch.delenv("IG_ACCESS_TOKEN"); assert "not set" in c.plan(now)[1]
+
+
+# ---- cloud story writer (GitHub Models)
+def test_cloud_writer_keeps_only_new_valid_stories(monkeypatch, tmp_path):
+    from futureverse import writer
+    first, later = SEEDS[:10], SEEDS[15]
+    monkeypatch.setattr(stories, "all_episodes", lambda: list(first))
+    monkeypatch.setattr(writer, "AUTO", tmp_path / "auto.json")
+    monkeypatch.setattr(writer, "unposted", lambda existing: 0)
+    answers = iter([dict(SEEDS[3], title="A Renamed Copy"), {"title": "broken"}, json.loads(json.dumps(later))])
+    monkeypatch.setattr(writer, "ask_github_model", lambda prompt, model: next(answers))
+    assert writer.write(1) == 0
+    saved = json.loads((tmp_path / "auto.json").read_text())
+    assert [e["title"] for e in saved] == [later["title"]]
+    assert writer.problems_with(dict(later), first + saved) == ["title already used"]
+
+
+def test_cloud_writer_rests_when_enough_episodes_wait(monkeypatch, tmp_path):
+    from futureverse import writer
+    monkeypatch.setattr(writer, "AUTO", tmp_path / "auto.json")
+    monkeypatch.setattr(writer, "unposted", lambda existing: 99)
+    monkeypatch.setattr(writer, "ask_github_model", lambda *a: (_ for _ in ()).throw(AssertionError("must not call the model")))
+    assert writer.write(3) == 0 and not (tmp_path / "auto.json").exists()

@@ -10,6 +10,7 @@ FREE_HOSTS = {
     "www.googleapis.com": ("youtube", "Free quota; excess is refused, never billed", 400),
     "youtubeanalytics.googleapis.com": ("youtube", "Free quota", 400),
     "oauth2.googleapis.com": ("google-oauth", "Free", 1000),
+    "models.github.ai": ("github-models", "Free rate-limited tier; excess is refused unless paid usage is switched on, which this project never does", 100),
 }
 LOCAL = {"127.0.0.1", "localhost", "::1"}
 

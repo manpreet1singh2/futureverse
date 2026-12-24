@@ -6,7 +6,7 @@ recent posts, so an episode already posted is never posted again and spacing is 
 import json, os, sys, time
 from datetime import datetime
 from . import instagram
-from .config import ROOT, settings
+from .config import settings
 from .net import ApiError
 from .security import mask
 
@@ -29,14 +29,15 @@ def plan(now=None):
     per_day = settings()["posts_per_24h"]
     posts = account_posts()
     times = [t for t, _ in posts]
-    if times and now - max(times) < DAY / per_day - 300:
+    if times and now - max(times) < DAY / per_day - 900:
         return None, "Too soon after the last post"
     if sum(1 for t in times if t > now - DAY) >= per_day:
         return None, f"Already {per_day} posts in the last 24 hours"
     used, total = instagram.limit()
     if used >= total:
         return None, "Instagram's own publishing limit is reached"
-    for e in json.loads((ROOT / "content/episodes.json").read_text()):
+    from .stories import all_episodes
+    for e in all_episodes():
         if not any(e["hook"] in c for _, c in posts):
             return e, None
     return None, "Every written episode is already on the account"

@@ -27,6 +27,12 @@ def universe():
     return json.loads((ROOT / "content/universe.json").read_text())
 
 
+def all_episodes():
+    """Hand-written episodes first, then the ones the cloud writer added."""
+    auto = ROOT / "content/episodes_auto.json"
+    return json.loads((ROOT / "content/episodes.json").read_text()) + (json.loads(auto.read_text()) if auto.exists() else [])
+
+
 def words(story):
     t = " ".join([story["premise"], story["twist"], story["ending"]] + [l["text"] for s in story["scenes"] for l in s["lines"]])
     return [w for w in re.findall(r"[a-z]+", t.lower()) if w not in STOP and len(w) > 2]
@@ -89,7 +95,7 @@ def validate(story):
 
 def seed_candidates(is_test=False):
     used = {r["title"] for r in db.rows("SELECT title FROM reels WHERE is_test=?", int(is_test))}
-    return [e for e in json.loads((ROOT / "content/episodes.json").read_text()) if e["title"] not in used]
+    return [e for e in all_episodes() if e["title"] not in used]
 
 
 def pick_category(weights=None):
@@ -110,9 +116,9 @@ def ask_local_model(prompt):
     return json.loads(r["message"]["content"])
 
 
-def llm_prompt(category, problems=()):
+def llm_prompt(category, problems=(), made=None):
     u, cast = universe(), characters()
-    made = [r["title"] for r in db.rows("SELECT title FROM reels ORDER BY episode_no DESC LIMIT 60")]
+    made = made if made is not None else [r["title"] for r in db.rows("SELECT title FROM reels ORDER BY episode_no DESC LIMIT 60")]
     example = json.loads((ROOT / "content/episodes.json").read_text())[0]
     return "\n".join([
         f"World: {u['history']}", "Timeline: " + json.dumps(u["timeline"]), "Places: " + "; ".join(u["locations"]), "Open mysteries: " + "; ".join(u["mysteries"]),
