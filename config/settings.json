@@ -5,6 +5,7 @@
   "cloud_posts_per_24h": 24,
   "cloud_story_stock": 48,
   "cloud_backend": "photo",
+  "kaggle": {"width": 480, "height": 832, "frames": 81, "steps": 20, "clip_limit_s": 2400, "budget_s": 9000},
   "story_models": {},
   "hindi_model": "llama-3\\.3-70b",
   "audio_language": "hi",

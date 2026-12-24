@@ -395,3 +395,18 @@ def test_photo_films_start_early_enough_to_post_on_the_hour(monkeypatch):
     monkeypatch.setattr(cloud, "account_posts", lambda: [(now - 300, "x")])
     assert cloud.wait_seconds(now) == 3600 - 2400 - 300 and cloud.plan(now)[1] == "Too soon after the last post"
 
+
+def test_kaggle_job_is_complete_and_the_kernel_holds_no_secrets(monkeypatch):
+    from futureverse import kaggle
+    work = kaggle.job(SEEDS[0])
+    assert len(work["clips"]) == len(SEEDS[0]["scenes"]) and work["width"] % 32 == 0 and work["height"] % 32 == 0 and (work["clips"][0]["frames"] - 1) % 4 == 0
+    assert SEEDS[0]["scenes"][0]["visual"].strip(". ") in work["clips"][0]["prompt"] and "camera:" in work["clips"][0]["prompt"] and len(kaggle.job(SEEDS[0], only=1)["clips"]) == 1
+    src = (ROOT / "futureverse/kaggle_kernel.py").read_text()
+    compile(src.replace("__JOB__", json.dumps(work).replace("'''", "' ' '")), "kernel", "exec")
+    assert "KAGGLE_KEY" not in src and "IG_ACCESS" not in src and "/kaggle/working/out" in src
+    monkeypatch.setenv("KAGGLE_USERNAME", "REPLACE_ME"); monkeypatch.setenv("KAGGLE_KEY", "REPLACE_ME")
+    with pytest.raises(RuntimeError, match="placeholder"):
+        kaggle._env()
+    monkeypatch.setenv("KAGGLE_USERNAME", "someone"); monkeypatch.setenv("KAGGLE_KEY", "KGAT_abc")
+    assert kaggle._env()[1]["KAGGLE_API_TOKEN"] == "KGAT_abc"
+
