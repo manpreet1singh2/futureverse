@@ -247,10 +247,15 @@ def writer_env(mp, tmp_path, answers, stock=0):
     mp.setattr(writer, "models", lambda p: {"gemini": ["gemini-9-flash"], "groq": ["gpt-oss-120b"]}[p])
     it, calls = iter(answers), []
 
-    def ask(provider, model, prompt):
+    last = {}
+
+    def ask(provider, model, prompt, temperature=1.0, system=""):
+        if "translator" in system:                       # the Hindi step: hand back the story's own Hindi lines
+            return {"hi": [line["hi"] for sc in last["story"]["scenes"] for line in sc["lines"]]}
         calls.append(provider); a = next(it)
         if isinstance(a, Exception):
             raise a
+        last["story"] = json.loads(json.dumps(a)) if isinstance(a, dict) and "scenes" in a else None
         return a
     mp.setattr(writer, "ask", ask)
     return writer, calls
@@ -314,4 +319,21 @@ def test_writer_repairs_small_slips_instead_of_rejecting(monkeypatch):
     assert [sc["characters"] for sc in fixed["scenes"]] == [["FV-C01"]] * 3 + [[]] * (len(fixed["scenes"]) - 3)
     assert writer.problems_with(fixed, SEEDS[:10]) == []
     assert writer.problems_with("nonsense", SEEDS[:10]) == ["not a JSON object"]
+
+
+def test_writer_adds_hindi_in_a_second_step_and_rejects_bad_hindi(monkeypatch):
+    from futureverse import writer
+    story = json.loads(json.dumps(SEEDS[15])); want = [line.pop("hi") for sc in story["scenes"] for line in sc["lines"]]
+    seen = {}
+
+    def ok(provider, model, prompt, temperature=1.0, system=""):
+        seen.update(t=temperature, prompt=prompt); return {"hi": want}
+    monkeypatch.setattr(writer, "ask", ok)
+    assert writer.add_hindi("groq", "m", story) == [] and seen["t"] == 0.2 and "1. [" in seen["prompt"]
+    assert [line["hi"] for sc in story["scenes"] for line in sc["lines"]] == want and not stories.validate(story)
+    for bad in (want[:-1], ["LATTICE बंद है"] + want[1:], ["७ दिन बाद"] + want[1:], ["हाँ"] + want[1:], "nonsense"):
+        monkeypatch.setattr(writer, "ask", lambda *a, **k: {"hi": bad})
+        assert writer.add_hindi("groq", "m", json.loads(json.dumps(story)))
+    prompt = writer.story_prompt("A", [], SEEDS[:10])
+    assert '"hi"' not in prompt and "first person" in prompt and SEEDS[9]["premise"] in prompt
 

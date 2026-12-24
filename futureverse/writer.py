@@ -4,7 +4,7 @@ Tried in this order: Google Gemini (GEMINI_API_KEY), Groq (GROQ_API_KEY), OpenRo
 Every story must pass the same checks as a hand-written one and must not resemble any earlier episode, or it is thrown away.
 Nobody reads a story before it is posted. These services are free only while billing is off on the account that owns the key.
 """
-import json, os, re, sys, time
+import json, os, random, re, sys, time
 from collections import Counter
 from . import stories
 from .config import ROOT, settings
@@ -45,12 +45,11 @@ def models(provider):
     return out[:3]
 
 
-def ask(provider, model, prompt):
+def ask(provider, model, prompt, temperature=1.0, system="You write original, emotionally precise science-fiction for 40-second films. Reply with one JSON object only."):
     """One request. A free plan that says "slow down" is obeyed: wait as long as it asks (at most 90 seconds) and try once more."""
     secret, base, _ = PROVIDERS[provider]
-    body = {"model": model, "temperature": 1.0, "max_tokens": 3000, "response_format": {"type": "json_object"},
-            "messages": [{"role": "system", "content": "You write original, emotionally precise science-fiction for 40-second films. Reply with one JSON object only."},
-                         {"role": "user", "content": prompt}]}
+    body = {"model": model, "temperature": temperature, "max_tokens": 3000, "response_format": {"type": "json_object"},
+            "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
     if "gpt-oss" in model:
         body["reasoning_effort"] = "low"   # otherwise its thinking uses up the answer's token allowance
     head = {"Authorization": "Bearer " + os.environ[secret], "User-Agent": AGENT, "Accept": "application/json"}
@@ -74,6 +73,69 @@ def ask(provider, model, prompt):
         return json.loads(text[text.index("{"):text.rindex("}") + 1])
     except (ValueError, AttributeError):
         return None   # the model answered, but not with one complete JSON object; the caller asks again
+
+
+PLACES = ["a ferry between two sea-floor cities", "a seed vault under arctic ice", "a night market on an orbital ring", "a flooded railway station", "a wind farm in a dust storm",
+          "a hospital ward run by one old machine", "a school on a slow starship", "a lighthouse keeper's kitchen", "a repair bay full of sleeping robots", "a rooftop garden above the clouds",
+          "a mine on a quiet moon", "a border post between two settlements", "a radio shack on a mountain", "a greenhouse on a red planet", "a library boat on a canal", "a desert well at noon"]
+THINGS = ["a child's drawing", "a broken watch", "a jar of real soil", "a recorded laugh", "a single spare bolt", "a paper letter", "an unfinished song", "a key with no lock", "a bowl of rice",
+          "a pair of worn boots", "a candle", "a chess piece", "a blanket", "a photograph with one face missing", "a toy boat", "a seed"]
+TURNS = ["a kindness nobody asked for", "a promise kept too late", "a lie told out of love", "a machine that chooses to wait", "a stranger who turns out to be family", "a rule broken for the right reason",
+         "a goodbye that becomes a beginning", "a gift returned after many years", "a mistake that saves everyone", "a question a machine cannot answer"]
+
+
+def spark():
+    """A different starting point every time, so the stories do not all circle the same idea."""
+    return f"Build it around: {random.choice(PLACES)}; {random.choice(THINGS)}; {random.choice(TURNS)}."
+
+
+def story_prompt(category, problems, existing):
+    """English only. The Hindi is a separate, careful step: asking for both at once gave broken Hindi."""
+    u, cast = stories.universe(), stories.characters()
+    example = json.loads(json.dumps(existing[0]))
+    for sc in example["scenes"]:
+        for line in sc["lines"]:
+            line.pop("hi", None)
+    common = Counter(w for e in existing[-40:] for w in re.findall(r"[A-Za-z]{4,}", e["title"])).most_common(12)
+    return "\n".join([
+        f"World: {u['history']}", "Places: " + "; ".join(u["locations"]),
+        "Cast (use these IDs; characters without a look can only speak): " + json.dumps({k: [c["name"], c["role"], c["personality"], "has a look" if c["face_lock"] else "voice only"] for k, c in cast.items()}),
+        f"Write one new episode in category {category} ({stories.CATEGORIES[category]}). {spark()}",
+        "Rules: 7 scenes, one or two lines each. 60 to 95 spoken words in total. First line at most 12 words and it raises a question. One clear conflict, one real surprise, an ending that stands alone.",
+        "The narrator (FV-C00) describes; every other character speaks in the first person, as real dialogue, never describing their own actions. Short spoken sentences. No jargon.",
+        "Fiction only: never state an invented fact as real science. No real people, brands, films or existing characters. At most 3 scenes list a character in 'characters'.",
+        "Most episodes are small human stories that do NOT mention LATTICE, relics or the Mirror. Do not use these words in the title: " + ", ".join(w for w, _ in common) + ".",
+        f"shot must be one of {list(stories.SHOTS)}. sfx must be one of {stories.SOUNDS}.",
+        "Ideas already used, write something clearly different: " + " | ".join(e["premise"] for e in existing[-25:]),
+        "Return exactly this JSON shape, with new content: " + json.dumps(example),
+        ("Your last attempt was rejected: " + "; ".join(problems)) if problems else ""])
+
+
+NAMES_HI = "Mira = मीरा, Idris = इदरीस, ORRIN-7 = ओरिन सेवन, Saanvi = सान्वी, Kael = केल, LATTICE = लैटिस, Kestrel = केस्ट्रेल, Teegarden = टीगार्डन, Europa = यूरोपा"
+
+
+def add_hindi(provider, model, story):
+    """Second step: every spoken line into plain spoken Hindi. Returns a list of problems; empty means every line now has its Hindi."""
+    lines = [line for sc in story["scenes"] for line in sc["lines"]]
+    cast = stories.characters()
+    numbered = "\n".join(f"{i + 1}. [{cast.get(line.get('speaker'), {}).get('name', 'Narrator')}] {line.get('text', '')}" for i, line in enumerate(lines))
+    prompt = "\n".join([
+        "Translate these lines of a short film into Hindi for a voice actor to speak. Story: " + str(story.get("premise", "")),
+        "Use simple, natural, everyday spoken Hindi, the way people in Delhi actually talk. Correct grammar and gender. Devanagari script only: no English letters and no digits; write numbers as Hindi words.",
+        "Translate the meaning, not word for word. Keep each line about as short as the English. Names: " + NAMES_HI + ".",
+        f'Return JSON: {{"hi": [...]}} with exactly {len(lines)} strings, in the same order.', numbered])
+    reply = ask(provider, model, prompt, temperature=0.2, system="You are a professional Hindi dubbing translator. Reply with one JSON object only.")
+    hi = reply.get("hi") if isinstance(reply, dict) else None
+    if not isinstance(hi, list) or len(hi) != len(lines) or not all(isinstance(x, str) for x in hi):
+        return ["the Hindi translation did not come back as one line per English line"]
+    for line, text in zip(lines, hi):
+        text = text.strip()
+        if re.search(r"[A-Za-z0-9\u0966-\u096F]", text) or not re.search(r"[\u0900-\u097F]{2}", text):
+            return ["a Hindi line contains English letters or digits"]
+        if not 0.4 <= len(text) / max(1, len(line.get("text", ""))) <= 2.5:
+            return ["a Hindi line is far longer or shorter than its English line"]
+        line["hi"] = text
+    return []
 
 
 def tidy(story):
@@ -137,6 +199,7 @@ def write(count):
             print(mask(f"{p}: could not list models: {err}")[:300])
     if not routes:
         print("No story service is usable. Put GEMINI_API_KEY, GROQ_API_KEY or OPENROUTER_API_KEY in the repository secrets."); return 0
+    print("Models:", ", ".join(f"{p} {m}" for p, m in routes))
     existing = stories.all_episodes()
     stock = unposted(existing)
     if stock is not None and stock >= s["cloud_story_stock"]:
@@ -153,16 +216,19 @@ def write(count):
                 break
             provider, model = live[0] if attempt < 3 or len(live) == 1 else live[1]   # three tries on the best model, then the next one
             try:
-                story = ask(provider, model, stories.llm_prompt(category, [e for e in errs if "did not answer" not in e], [e["title"] for e in existing]))
+                story = tidy(ask(provider, model, story_prompt(category, [e for e in errs if "did not answer" not in e], existing)))
+                PAUSE(GAP[provider])
+                if isinstance(story, dict):
+                    story["category"] = category
+                errs = [e for e in problems_with(story, existing) if "Hindi" not in e]      # the English story must be sound before it is translated
+                if not errs:
+                    hp, hm = next((r for r in live if re.search(s["hindi_model"], r[1])), (provider, model))
+                    errs = add_hindi(hp, hm, story) or problems_with(story, existing)
             except Exception as err:
                 dead.add((provider, model))
                 errs = [mask(f"{provider} {model} did not answer: {err}")[:420]]; print(errs[0]); continue
             finally:
                 PAUSE(GAP[provider])
-            story = tidy(story)
-            if isinstance(story, dict):
-                story["category"] = category
-            errs = problems_with(story, existing)
             if not errs:
                 story = {k: story[k] for k in stories.FIELDS}
                 existing.append(story); auto.append(story); added += 1
