@@ -189,7 +189,7 @@ def test_three_day_rehearsal():
 
 # ---- cloud posting (GitHub Actions)
 def cloud_env(mp, posts, limit=(0, 50)):
-    save_local({"cloud_backend": "previz"})          # these older tests describe the storyboard timing
+    save_local({"cloud_backend": "previz", "natural_voice": {"on": False}})          # these older tests describe the storyboard timing
     from futureverse import cloud
     mp.setenv("FUTUREVERSE_CLOUD", "on"); mp.setenv("IG_USER_ID", "1"); mp.setenv("IG_ACCESS_TOKEN", "t" * 12)
     mp.setattr(cloud, "account_posts", lambda: posts); mp.setattr(instagram, "limit", lambda: limit)
@@ -389,13 +389,15 @@ def test_photo_films_start_early_enough_to_post_on_the_hour(monkeypatch):
     from futureverse import cloud
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "on"); monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_ACCESS_TOKEN", "t")
     now = 1_800_000_000
-    save_local({"cloud_backend": "previz"})
+    save_local({"cloud_backend": "previz", "natural_voice": {"on": False}})
     monkeypatch.setattr(cloud, "account_posts", lambda: [(now - 1300, "x")]); monkeypatch.setattr(instagram, "limit", lambda: (0, 100))
     assert cloud.wait_seconds(now) == 3600 - 300 - 1300 and cloud.plan(now)[1] == "Too soon after the last post"     # storyboard: start 5 minutes before the hour
-    save_local({"cloud_backend": "photo"})
+    save_local({"cloud_backend": "photo", "natural_voice": {"on": False}})
     assert cloud.wait_seconds(now) == 60 and cloud.plan(now)[0]                                                      # photos: start 40 minutes before
     monkeypatch.setattr(cloud, "account_posts", lambda: [(now - 300, "x")])
     assert cloud.wait_seconds(now) == 3600 - 2400 - 300 and cloud.plan(now)[1] == "Too soon after the last post"
+    save_local({"cloud_backend": "photo", "natural_voice": {"on": True, "lead_s": 780}})
+    assert cloud.wait_seconds(now) == 3600 - 2400 - 780 - 300                                                        # the natural voice needs its own head start
 
 
 def test_kaggle_job_is_complete_and_the_kernel_holds_no_secrets(monkeypatch):
@@ -436,7 +438,7 @@ def test_natural_voice_is_all_or_nothing_and_off_by_default(tmp_path, monkeypatc
     script = tmp_path / "fake.py"; script.write_text(FAKE_VOICE)
     monkeypatch.setattr(voice, "SCRIPT", script)
     a = tmp_path / "a"; a.mkdir()
-    assert voice.prepare(story, a) == 0 and not list(a.glob("*.wav"))                      # switched off in the settings
+    assert voice.prepare(story, a, {"on": False}) == 0 and not list(a.glob("*.wav"))       # switched off
     on = {"on": True, "reference": "builtin"}
     monkeypatch.setattr(voice, "_python", lambda: Path("/nonexistent/python"))
     assert voice.prepare(story, a, on) == 0                                                 # not installed: the standard voice is used
@@ -448,5 +450,15 @@ def test_natural_voice_is_all_or_nothing_and_off_by_default(tmp_path, monkeypatc
     assert job["lines"] and all(x["language"] in ("hi", "en") and "।" not in x["text"] for x in job["lines"])
     b = tmp_path / "b"; b.mkdir()
     story["scenes"][1]["lines"][0]["text"] = "SKIP this one."
-    assert voice.prepare(story, b, on) == 0 and not list(b.glob("*.wav"))                   # one line failed twice: nothing is kept
+    assert voice.prepare(story, b, on) == 0 and not list(b.glob("*.wav"))                   # one line failed every try: nothing is kept
+    rep = json.loads((b / "voice_report.json").read_text(encoding="utf-8"))
+    assert [r["good"] for r in rep] == [True, True, False] and rep[2]["tries"] == 3
+    c = tmp_path / "c"; c.mkdir()
+    assert voice.prepare(story, c, on, keep=True) == 2 and len(list(c.glob("voice_hi_*.wav"))) == 2      # the test keeps what was made
+    heard = iter([0.4, 0.9, 0.95, 0.9])
+    monkeypatch.setattr(voice, "_match", lambda x, lang: next(heard))
+    story["scenes"][1]["lines"][0]["text"] = "Nobody came."
+    d = tmp_path / "d"; d.mkdir()
+    assert voice.prepare(story, d, on) == 3                                                 # a line whose words were heard wrongly is spoken again
+    assert max(r["tries"] for r in json.loads((d / "voice_report.json").read_text(encoding="utf-8"))) == 2
     assert voice._sound("एक शांत प्रकाशस्तंभ था", 2.0) and not voice._sound("एक शांत प्रकाशस्तंभ था", 30) and not voice._sound("...", 1)

@@ -33,7 +33,8 @@ def pace():
 
 def lead():
     """Seconds to allow for making a film before its posting time. Photos on a processor take 18 to 35 minutes; the storyboard takes about five."""
-    return 2400 if settings().get("cloud_backend") == "photo" else 300
+    voice = (settings().get("natural_voice") or {})
+    return (2400 if settings().get("cloud_backend") == "photo" else 300) + (voice.get("lead_s", 600) if voice.get("on") else 0)
 
 
 def wait_seconds(now=None):

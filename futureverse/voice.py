@@ -80,9 +80,21 @@ def _sound(text, seconds):
     return n > 0 and .035 * n <= seconds <= .24 * n + 2.2
 
 
-def prepare(story, where, variant=None):
+def _match(x, lang):
+    """How much of the line a speech-recognition model hears back, 0 to 1. None when it cannot be checked (no key, or the service is busy)."""
+    try:
+        got = heard(x["out"], lang)
+    except Exception as err:
+        print(f"Word check not available: {err}"[:160], flush=True)
+        return None
+    flat = lambda t: re.sub(r"[\W_]", "", t)
+    return None if got is None else round(difflib.SequenceMatcher(None, flat(x["text"]), flat(got)).ratio(), 2)
+
+
+def prepare(story, where, variant=None, keep=False):
     """Speak every missing line with the natural voice in one go. Returns how many lines it made.
-    It is all or nothing: if a single line fails twice, nothing is kept and the standard voice speaks the whole film, so one film never mixes two voices."""
+    A line is accepted only if its length fits its text and, when a Groq key is present, a speech-recognition model hears the right words. A failed line is tried again.
+    It is all or nothing: if one line still fails, nothing is kept and the standard voice speaks the whole film, so one film never mixes two voices. (keep=True is for the test: keep what was made.)"""
     cfg = {**(settings().get("natural_voice") or {}), **(variant or {})}
     lang = settings()["audio_language"]
     if not cfg.get("on") or not _python().is_file():
@@ -94,40 +106,51 @@ def prepare(story, where, variant=None):
             if not p.exists():
                 c, hi = characters()[l["speaker"]], lang != "en" and bool(l.get(lang))
                 jobs.append({"final": p, "effect": "announcer" if l.get("urgent") else c["voice"]["effect"], "text": (l[lang] if hi else l["text"]).replace("।", "."),
-                             "language": lang if hi else "en", "out": str(p.with_suffix(".nat.wav")),
+                             "language": lang if hi else "en", "out": str(p.with_suffix(".nat.wav")), "tries": 0, "match": None, "good": False,
                              "ref": str(_reference(l["speaker"], where, lang)) if cfg["reference"] == "kokoro" else None,
-                             "exaggeration": min(1.0, cfg["exaggeration"] + (.2 if l.get("urgent") else 0)), "cfg": cfg["cfg"], "temperature": cfg["temperature"]})
+                             "exaggeration": min(1.0, cfg["exaggeration"] + (.2 if l.get("urgent") else 0))})
     if not jobs:
         return 0
-    ok = lambda x: Path(x["out"]).exists() and _sound(x["text"], sf.info(x["out"]).duration)
     job, report, end = where / "voice_job.json", where / "voice_report.json", time.time() + cfg["timeout_s"]
-    for attempt in range(2):
-        todo = [x for x in jobs if not ok(x)]
+    for attempt in range(cfg.get("tries", 3)):
+        todo = [x for x in jobs if not x["good"]]
         if not todo or time.time() > end:
             break
-        job.write_text(json.dumps({"lines": [{k: v for k, v in x.items() if k not in ("final", "effect")} for x in todo], "threads": os.cpu_count() or 4, "attempt": attempt,
-                                   "seed": int(hashlib.sha256(story["title"].encode()).hexdigest()[:6], 16), "report": str(report)}, ensure_ascii=False), encoding="utf-8")
+        for x in todo:                          # each new try is a little calmer and sticks closer to the text
+            Path(x["out"]).unlink(missing_ok=True)
+            x.update(tries=attempt + 1, temperature=max(.5, cfg["temperature"] - .12 * attempt), cfg=min(.5, cfg["cfg"] + .1 * attempt))
+        job.write_text(json.dumps({"lines": [{k: x[k] for k in ("text", "language", "out", "ref", "exaggeration", "cfg", "temperature")} for x in todo], "threads": os.cpu_count() or 4,
+                                   "attempt": attempt, "seed": int(hashlib.sha256(story["title"].encode()).hexdigest()[:6], 16), "report": str(report)}, ensure_ascii=False), encoding="utf-8")
         try:
-            subprocess.run([str(_python()), str(SCRIPT), str(job)], timeout=max(60, end - time.time()), env={**os.environ, "HF_HOME": str(folder("voice") / "hf")})
+            subprocess.run([str(_python()), str(SCRIPT), str(job)], timeout=max(60, end - time.time()), env={**os.environ, "HF_HOME": str(folder("voice") / "hf"), "TQDM_DISABLE": "1"})
         except subprocess.TimeoutExpired:
             print("::warning::The natural voice took too long.", flush=True)
-    bad = [x for x in jobs if not ok(x)]
-    if bad:
+        for x in todo:
+            x["seconds"] = round(sf.info(x["out"]).duration, 2) if Path(x["out"]).exists() else 0
+            fits = bool(x["seconds"]) and _sound(x["text"], x["seconds"])
+            x["match"] = _match(x, x["language"]) if fits and cfg.get("check_words", True) else None
+            x["good"] = fits and (x["match"] is None or x["match"] >= cfg.get("min_match", .75))
+            print(f"Try {attempt + 1}: {x['seconds']} s, fits its text: {fits}, words heard: {x['match']} -> {'accepted' if x['good'] else 'rejected'}", flush=True)
+    report.write_text(json.dumps([{k: x[k] for k in ("text", "tries", "match", "good")} | {"seconds": x.get("seconds", 0)} for x in jobs], ensure_ascii=False), encoding="utf-8")
+    bad = [x for x in jobs if not x["good"]]
+    if bad and not keep:
         for x in jobs:
             Path(x["out"]).unlink(missing_ok=True)
-        print(f"::warning::The natural voice could not speak {len(bad)} of {len(jobs)} lines. The standard voice speaks this film.", flush=True)
+        print(f"::warning::The natural voice could not speak {len(bad)} of {len(jobs)} lines well. The standard voice speaks this film.", flush=True)
         return 0
     for x in jobs:
+        if not Path(x["out"]).exists():
+            continue
         audio, rate = sf.read(x["out"])
         loud = np.flatnonzero(np.abs(audio) > 0.01)
         audio = audio[max(0, loud[0] - int(.025 * rate)): loud[-1] + int(.1 * rate)] if len(loud) else audio
         sf.write(x["out"], audio, rate)
         ff("-i", x["out"], "-filter_complex", EFFECTS[x["effect"]] + ",aresample=48000", "-ac", "1", x["final"])
         Path(x["out"]).unlink()
-    return len(jobs)
+    return len(jobs) - len(bad)
 
 
-def heard(mp3, lang):
+def heard(audio, lang):
     """What a speech-recognition model (Whisper on Groq's free tier) hears in a recording. Used only by the voice test, to check the words objectively."""
     from .net import request
     key = os.environ.get("GROQ_API_KEY", "")
@@ -136,7 +159,7 @@ def heard(mp3, lang):
     b = "fv" + os.urandom(8).hex()
     body = b"".join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode() for k, v in
                     {"model": "whisper-large-v3", "language": lang, "response_format": "json", "temperature": "0"}.items())
-    body += f'--{b}\r\nContent-Disposition: form-data; name="file"; filename="a.mp3"\r\nContent-Type: audio/mpeg\r\n\r\n'.encode() + Path(mp3).read_bytes() + f"\r\n--{b}--\r\n".encode()
+    body += f'--{b}\r\nContent-Disposition: form-data; name="file"; filename="a{Path(audio).suffix}"\r\nContent-Type: application/octet-stream\r\n\r\n'.encode() + Path(audio).read_bytes() + f"\r\n--{b}--\r\n".encode()
     r = request("POST", "https://api.groq.com/openai/v1/audio/transcriptions", data=body, timeout=180, action="transcribe",
                 headers={"Authorization": "Bearer " + key, "Content-Type": "multipart/form-data; boundary=" + b, "User-Agent": "futureverse-voice-test/1.0"})[0]
     return r.get("text", "")
@@ -152,23 +175,28 @@ def test(index=8):
     lines = [(i, j, l) for i, s in enumerate(e["scenes"]) for j, l in enumerate(s["lines"])]
     said = " ".join(spoken(l) for _, _, l in lines)
     flat = lambda t: re.sub(r"[\W_]", "", t)
-    ways = {"A_standard_voice": None, "B_natural_voice_builtin_speaker": {"on": True, "reference": "builtin", "cfg": 0.0}, "C_natural_voice_hindi_speakers": {"on": True, "reference": "kokoro"}}
+    ways = {"A_standard_voice": None, "B_natural_voice_one_builtin_speaker": {"on": True, "reference": "builtin"}, "C_natural_voice_own_speaker_per_character": {"on": True, "reference": "kokoro"}}
     out = [f"# Voice test\n\nEpisode: {e['title']} ({len(lines)} lines). The same words, three voices. Listen and compare.\n"]
     for name, variant in ways.items():
         where, t = folder("work") / ("voicetest_" + name), time.time()
         where.mkdir(parents=True, exist_ok=True)
         for f in where.glob("*"):
             f.unlink()
-        made = prepare(e, where, variant) if variant else len(lines)
         files = [where / f"voice_{lang}_{i}_{j}.wav" for i, j, _ in lines]
         if variant is None:
             for (_, _, l), p in zip(lines, files):
                 speak(l["speaker"], l, p, l.get("urgent", False))
-        took = time.time() - t
-        if not made or not all(f.exists() for f in files):
-            out.append(f"## {name}\n\nFAILED: this voice did not deliver every line (see the run's log).\n"); print(out[-1], flush=True); continue
+            detail = ""
+        else:
+            prepare(e, where, variant, keep=True)
+            rep = json.loads((where / "voice_report.json").read_text(encoding="utf-8")) if (where / "voice_report.json").exists() else []
+            detail = "- Lines accepted: " + f"{sum(r['good'] for r in rep)} of {len(lines)}" + "\n" + "".join(
+                f"  - line {n + 1}: {r['seconds']} s, tries {r['tries']}, words heard {r['match']}, {'accepted' if r['good'] else 'REJECTED'}\n" for n, r in enumerate(rep))
+        took, have = time.time() - t, [f for f in files if f.exists()]
+        if not have:
+            out.append(f"## {name}\n\nFAILED: this voice made no line at all (see the run's log).\n"); print(out[-1], flush=True); continue
         gap = np.zeros(int(.3 * 48000))
-        audio = np.concatenate([np.concatenate([sf.read(f)[0], gap]) for f in files])
+        audio = np.concatenate([np.concatenate([sf.read(f)[0], gap]) for f in have])
         sf.write(where / "all.wav", audio, 48000)
         ff("-i", where / "all.wav", "-c:a", "libmp3lame", "-b:a", "128k", keep / (name + ".mp3"))
         try:
@@ -176,9 +204,9 @@ def test(index=8):
             check = "not checked (no GROQ_API_KEY)" if got is None else f"{100 * difflib.SequenceMatcher(None, flat(said), flat(got)).ratio():.0f}% of the letters match what a speech-recognition model heard"
         except Exception as err:
             check, got = f"check not available: {err}"[:200], None
-        out.append(f"## {name}\n\n- File: {name}.mp3, {len(audio) / 48000:.0f} s of speech\n- Made in {took:.0f} s on a processor\n- Words: {check}\n" + (f"- Heard: {got}\n" if got else ""))
+        out.append(f"## {name}\n\n- File: {name}.mp3, {len(audio) / 48000:.0f} s of speech, {len(have)} of {len(lines)} lines\n- Made in {took:.0f} s on a processor\n- Whole recording: {check}\n{detail}" + (f"- Heard: {got}\n" if got else ""))
         print(out[-1], flush=True)
-    out.append(f"## The words that should be spoken\n\n{said}\n\nThe letter check says only whether the words are right. It cannot say how natural or human a voice sounds; that needs ears.\n")
+    out.append(f"## The words that should be spoken\n\n{said}\n\nThe word check says only whether the words are right. It cannot say how natural or human a voice sounds; that needs ears.\n")
     (keep / "README.md").write_text("\n".join(out), encoding="utf-8")
     return 0
 
