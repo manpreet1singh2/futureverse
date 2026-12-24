@@ -70,7 +70,7 @@
    ],
    "seed": "{{seed}}",
    "steps": 6,
-   "cfg": 1.5,
+   "cfg": 2.0,
    "sampler_name": "lcm",
    "scheduler": "sgm_uniform",
    "positive": [

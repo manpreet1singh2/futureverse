@@ -1,6 +1,6 @@
 """Realistic still photos made by ComfyUI on a processor (no graphics card), filmed with slow camera movement.
 These are photographs that the camera moves across. Nothing inside the picture moves: this is not generated video."""
-import subprocess, time
+import re, subprocess, time
 import cv2, numpy as np
 from . import comfy, stories
 from .previz import BH, BW, FPS, H, W
@@ -9,14 +9,29 @@ GATE = "Photo footage without a face check: cloud posting only"
 BAD = "blurry, out of focus, low quality, jpeg artifacts, deformed, bad anatomy, extra limbs, painting, drawing, cgi, doll, frame, border"
 
 
-def prompt(scene):
-    """Short and subject first: this small model reads the start of a prompt best."""
+SAFE = "nsfw, nude, cleavage, bare midriff, crop top, lingerie"
+
+
+def _people(scene):
     cast = stories.characters()
-    who = ", ".join(f"{cast[c]['face_lock']}, wearing {cast[c]['wardrobe_lock']}" for c in scene["characters"] if cast[c].get("face_lock"))
-    bits = ["RAW photo, science-fiction film still", f"{scene['shot']} shot", scene["visual"], who, scene["expression"] and f"{scene['expression']} expression",
-            scene["lighting"], scene["weather"] not in ("", "none") and scene["weather"],
+    return [cast[c] for c in scene["characters"] if cast[c].get("face_lock")]
+
+
+def prompt(scene):
+    """Person first, then the place: this small model reads the start of a prompt best and otherwise draws whoever it likes."""
+    who = ", ".join(f"{c['face_lock']}, fully dressed in {c['wardrobe_lock']}" for c in _people(scene))
+    bits = [f"RAW photo of {who}" if who else "RAW photo", "science-fiction film still", f"{scene['shot']} shot", scene["visual"],
+            scene["expression"] and who and f"{scene['expression']} expression", scene["lighting"], scene["weather"] not in ("", "none") and scene["weather"],
             "photorealistic, natural skin texture, cold blue and steel grey with small amber lights, 35mm film grain, highly detailed, sharp focus"]
     return ", ".join(b.strip(". ") for b in bits if b)
+
+
+def negative(scene):
+    """The model leans towards young women whatever is asked. Say plainly who must not appear."""
+    locks = " ".join(c["face_lock"] for c in _people(scene))
+    men, women = bool(re.search(r"\bman\b", locks)), bool(re.search(r"\bwoman\b", locks))
+    wrong = "woman, girl, female, feminine, breasts" if men and not women else "man, beard, masculine" if women and not men else ""
+    return ", ".join(x for x in (wrong, SAFE, stories.universe()["negative"], BAD) if x)
 
 
 def film(still, out, seconds, move):
@@ -58,6 +73,6 @@ def film(still, out, seconds, move):
 
 def render(scene, out, seconds, seed):
     key, t = out.with_name(f"{out.stem}_key.png"), time.time()
-    comfy.photo(prompt(scene), stories.universe()["negative"] + ", " + BAD, key, seed)
+    comfy.photo(prompt(scene), negative(scene), key, seed)
     print(f"Photo made in {time.time() - t:.0f} s", flush=True)
     return film(key, out, seconds, scene["camera"])

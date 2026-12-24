@@ -347,7 +347,10 @@ def test_photo_graph_is_filled_and_prompt_leads_with_the_subject():
     assert g["1"]["inputs"]["ckpt_name"].startswith("Realistic_Vision") and g["8"]["inputs"]["seed"] == 5 and g["7"]["inputs"]["height"] % 8 == 0
     scene = next(sc for sc in SEEDS[0]["scenes"] if sc["characters"])
     p = photo.prompt(scene)
-    assert p.startswith("RAW photo") and scene["visual"].strip(". ") in p and "wearing" in p and photo.GATE in __import__("futureverse.cloud").cloud.GATES.values()
+    assert p.startswith("RAW photo of a ") and scene["visual"].strip(". ") in p and "fully dressed in" in p and photo.GATE in __import__("futureverse.cloud").cloud.GATES.values()
+    kael = {**scene, "characters": ["FV-C05"]}; mira = {**scene, "characters": ["FV-C01"]}; empty = {**scene, "characters": []}
+    assert photo.negative(kael).startswith("woman, girl") and photo.negative(mira).startswith("man, beard") and photo.negative(empty).startswith("nsfw")
+    assert all("nsfw" in photo.negative(x) for x in (kael, mira, empty)) and photo.prompt(empty).startswith("RAW photo, science")
 
 
 def test_photo_camera_moves_never_show_an_edge(tmp_path):
