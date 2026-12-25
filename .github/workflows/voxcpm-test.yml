@@ -1,0 +1,62 @@
+name: Test VoxCPM voice
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: voxcpm-test
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg libsndfile1
+      - run: pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install voxcpm soundfile
+      - name: Speak
+        run: |
+          mkdir -p samples/voxcpm
+          cat > /tmp/vx.py <<'PY'
+          import time, subprocess, soundfile as sf
+          from voxcpm import VoxCPM
+          t0 = time.time()
+          m = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
+          print("model loaded in", round(time.time() - t0), "s", flush=True)
+          lines = [
+              "रात के ठीक बारह बजे, शहर की सारी बत्तियाँ एक साथ बुझ गईं।",
+              "और फिर, अँधेरे में, किसी ने मेरा नाम लिया... धीरे से।",
+          ]
+          voices = {
+              "A": "(A deep calm man, slow, hushed, tense suspense narrator)",
+              "B": "(A middle-aged man, natural storyteller, low rough voice, spooky pauses)",
+              "C": "(A young man, anxious and breathless, scared whisper)",
+          }
+          rows = []
+          for k, v in voices.items():
+              for i, ln in enumerate(lines, 1):
+                  s = time.time()
+                  try:
+                      wav = m.generate(text=v + ln, cfg_value=2.0, inference_timesteps=10)
+                      sr = m.tts_model.sample_rate
+                      sf.write(f"/tmp/{k}{i}.wav", wav, sr)
+                      subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"/tmp/{k}{i}.wav",
+                                      "-b:a", "128k", f"samples/voxcpm/{k}{i}.mp3"], check=True)
+                      d = len(wav) / sr
+                      rows.append(f"- {k}{i}: {d:.1f} s audio, made in {time.time() - s:.0f} s")
+                  except Exception as e:
+                      rows.append(f"- {k}{i}: FAILED {type(e).__name__}: {str(e)[:150]}")
+                  print(rows[-1], flush=True)
+          open("samples/voxcpm/README.md", "w").write("VoxCPM2 Hindi test\n\n" + "\n".join(rows) + "\n")
+          PY
+          python /tmp/vx.py
+      - name: Save samples
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add samples/voxcpm
+          git commit -m "VoxCPM2 test samples" || exit 0
+          git pull --rebase
+          git push
