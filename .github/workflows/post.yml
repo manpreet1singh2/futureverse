@@ -43,7 +43,7 @@ jobs:
         with: {path: /tmp/fv/comfymodels, key: futureverse-photo-models-v1}
       - if: steps.plan.outputs.post == 'true'
         uses: actions/cache@v4
-        with: {path: /tmp/fv/voice, key: futureverse-voice-v1}
+        with: {path: /tmp/fv/voice, key: futureverse-voice-v2}
       - if: steps.plan.outputs.post == 'true'
         id: make
         run: |
