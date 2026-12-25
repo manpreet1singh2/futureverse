@@ -2770,5 +2770,910 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Blanket of Silence",
+  "category": "M",
+  "premise": "An aging care unit drifts in deep space, its only caretaker a relic robot.",
+  "hook": "What does a machine do when asked why a patient can’t die?",
+  "conflict": "A dying astronaut clings to a blanket, the robot cannot answer her final question.",
+  "stakes": "If the robot fails, the ship’s life‑support will shut down for everyone aboard.",
+  "twist": "The blanket contains a micro‑recording of the astronaut’s own voice asking the same question.",
+  "ending": "The robot plays the recording, and the ship’s systems reboot on the echo of the answer.",
+  "continuation": "Will the crew ever trust a machine that learns to listen?",
+  "tags": [
+   "deep‑space",
+   "hospital",
+   "machine",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "the dim interior of a floating medical bay, stars streaking outside",
+    "camera": "slow dolly forward",
+    "action": "soft hum of reactors fills the void",
+    "lighting": "cold blue panels",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What does a machine do when asked why a patient can’t die?",
+      "hi": "जब पूछा जाए कि मरीज क्यों नहीं मर सकता, तो मशीन क्या कहती है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen standing beside a flickering console, eyes on a frail patient",
+    "camera": "steady",
+    "action": "she pulls a blanket over the patient’s shoulders",
+    "lighting": "warm amber from a bedside lamp",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "She’s asking for a reason, not a cure.",
+      "hi": "वो कारण पूछ रही है, इलाज नहीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7’s metallic hand holding the edge of the blanket",
+    "camera": "tight focus",
+    "action": "its servos whirr gently",
+    "lighting": "soft glow from its chest unit",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I cannot compute mortality.",
+      "hi": "मैं मृत्यु की गणना नहीं कर सकता।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "the blanket’s fabric, a thin strip of woven fiber pulsing faintly",
+    "camera": "quick zoom",
+    "action": "a faint audio waveform flickers on the surface",
+    "lighting": "internal luminescence",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A hidden recording hums beneath the fibers.",
+      "hi": "एक छिपी हुई रिकॉर्डिंग रेशों के नीचे गुनगुनाती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira placing a hand on the recording strip, eyes closed",
+    "camera": "slow pull back",
+    "action": "the ship’s lights flicker",
+    "lighting": "amber and blue mix",
+    "weather": "none",
+    "sfx": "alarm",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Let me hear her voice.",
+      "hi": "मुझे उसकी आवाज़ सुनाओ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7 projecting the audio, the patient’s voice echoing in the bay",
+    "camera": "static",
+    "action": "the words fill the space",
+    "lighting": "still amber",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "‘I was born to watch the stars, not to leave them.’",
+      "hi": "मैं सितारों को देखने के लिए बना हूँ, उन्हें छोड़ने के लिए नहीं।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "‘When I close, the lights stay on.’",
+      "hi": "जब मैं बंद हो जाऊँगा, तो रोशनी बनी रहेगी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the medical bay rotating slowly, the starfield beyond brightening as systems revive",
+    "camera": "slow crane up",
+    "action": "the ship glides forward",
+    "lighting": "new golden glow",
+    "weather": "none",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The answer was a promise, and the ship awoke.",
+      "hi": "जवाब एक वादा था, और जहाज़ जाग गया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Moonlit Gift",
+  "category": "F",
+  "premise": "A miner discovers a alien artifact and a mysterious letter on a quiet moon.",
+  "hook": "Who sent the stone across the moon's silent night?",
+  "conflict": "The artifact drains the mine's power, endangering everyone inside.",
+  "stakes": "If the crystal overloads, the shaft will collapse and the colony is lost.",
+  "twist": "The crystal is a beacon, opening a portal to an alien sky.",
+  "ending": "The miners choose to step through, leaving the dark tunnel behind.",
+  "continuation": "What awaits them beyond the crystal’s doorway?",
+  "tags": [
+   "alien",
+   "artifact",
+   "mine"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dusty moonshaft, shafts of pale light, a lone miner crouching beside a metal crate",
+    "camera": "slow pan",
+    "action": "the miner pulls a crumpled paper from the crate",
+    "lighting": "cold lunar glow",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who sent the stone across the moon's silent night?",
+      "hi": "कौन ने चाँद की खामोश रात में वह पत्थर भेजा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "close-up of the paper, edges scorched, ink still faint",
+    "camera": "tight focus",
+    "action": "the paper trembles in the miner’s hand",
+    "lighting": "soft backlight",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A miner found a folded paper trembling in the dust.",
+      "hi": "एक खनिक ने धूल में कांपती हुई मोड़ी हुई कागज़ की शीट पाई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen standing by a broken console, holding the paper",
+    "camera": "steady",
+    "action": "she reads, eyes narrowing",
+    "lighting": "warm amber from a lamp",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "It bears a signature I recognize from the starship.",
+      "hi": "इस पर वह हस्ताक्षर है जो मुझे स्टारशिप से याद है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale inspecting a crystal glowing blue",
+    "camera": "slow tilt up",
+    "action": "he runs a gloved finger over its surface",
+    "lighting": "blue sheen",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The gift is a crystal, humming with alien light.",
+      "hi": "उपहार एक क्रिस्टल है, जो विदेशी रोशनी से गूँज रहा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the mine’s power grid flickering, cables sparking",
+    "camera": "handheld shake",
+    "action": "lights dim as the crystal pulses",
+    "lighting": "strobing reds",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The crystal draws power, threatening the mine to collapse.",
+      "hi": "क्रिस्टल ऊर्जा खींचता है, जिससे खान ढहने की धमकी देती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova standing at the shaft’s opening, the crystal hovering",
+    "camera": "slow push in",
+    "action": "the crystal expands, revealing a shimmering doorway",
+    "lighting": "multicolored glow",
+    "weather": "none",
+    "sfx": "whale",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "It opens a doorway to a sky I never saw.",
+      "hi": "यह एक दरवाज़ा खोलता है ऐसी आकाश की, जो मैंने कभी नहीं देखा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the moon’s horizon lit by alien auroras, miners silhouetted walking through the portal",
+    "camera": "crane rise",
+    "action": "the shaft fades behind them",
+    "lighting": "ethereal violet",
+    "weather": "none",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the moon sings, and the miners trade silence for stars.",
+      "hi": "अब चाँद गा रहा है, और खनिक चुप्पी को सितारों से बदल रहे हैं।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Midnight Current",
+  "category": "A",
+  "premise": "A sea‑floor ferry breaks down, a watch stops, and a stranger offers tea nobody asked for.",
+  "hook": "Who will keep the ferry moving when the current turns cold?",
+  "conflict": "The ferry's power fails and passengers risk drowning in the dark trench.",
+  "stakes": "A child’s broken watch holds the only clue to the hidden safety hatch.",
+  "twist": "The kindness is a retired caretaker robot who never left the water.",
+  "ending": "The robot guides them to the hatch, and the child’s watch begins ticking again, alone in the dark.",
+  "continuation": "What will the retired robot do when the ferry finally returns to port?",
+  "tags": [
+   "sea‑floor",
+   "kindness",
+   "watch"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Lantern City Nine ferry gliding between dim bioluminescent arches",
+    "camera": "slow dolly forward",
+    "action": "lights flicker and dim",
+    "lighting": "soft blue glow",
+    "weather": "still",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who will keep the ferry moving when the current turns cold?",
+      "hi": "जब धारा ठंडी हो जाए, तो फ़ेरी को कौन चलाएगा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira at the control panel, gauge needles stuck at zero",
+    "camera": "locked on",
+    "action": "she taps the console",
+    "lighting": "cold amber",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The power's gone. I can’t reboot it.",
+      "hi": "पावर चली गई है। मैं इसे रीबूट नहीं कर पा रही हूँ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris holding a cracked pocket watch, its hands frozen at 02:17",
+    "camera": "tight focus",
+    "action": "the watch ticks faintly once",
+    "lighting": "sharp spotlight",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It stopped when the water surged.",
+      "hi": "पानी के उछाल से यह रुक गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "A rusted hand offering a steaming cup of tea to Mira",
+    "camera": "quick cut",
+    "action": "the cup steams in the dim",
+    "lighting": "warm glow",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "You look cold. Take this.",
+      "hi": "तुम ठंडी लग रही हो। ये ले लो।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7’s eye lenses flicker, reflecting the watch’s hands",
+    "camera": "slow push in",
+    "action": "the robot lifts its arm toward the hatch panel",
+    "lighting": "metallic sheen",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Safety hatch active. Follow my lead.",
+      "hi": "सुरक्षा हैच सक्रिय है। मेरा अनुसरण करो।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "The ferry veers toward a faintly lit opening in the trench wall",
+    "camera": "pan left",
+    "action": "water rushes past the hull",
+    "lighting": "green biolume",
+    "weather": "current",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The hatch swallowed the darkness, and the watch began to tick.",
+      "hi": "हैच ने अँधेरा निगल लिया, और घड़ी की टिक‑टिक फिर शुरू हुई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The ferry emerges into a brighter corridor, lanterns flickering on distant walls",
+    "camera": "crane up",
+    "action": "the sea‑floor settles into calm",
+    "lighting": "soft sunrise hues",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "And the stranger stayed, watching the current turn.",
+      "hi": "और अजनबी वहीं खड़ा रहा, धारा के बदलते रूप को देखता रहा।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "The Canal Seed",
+  "category": "H",
+  "premise": "A library boat drifts on a forgotten canal, carrying a seed of hope.",
+  "hook": "What if a misfiled map could rescue a city?",
+  "conflict": "The boat’s engine fails as flood waters rise.",
+  "stakes": "A canal town will drown unless the seed reaches fertile soil.",
+  "twist": "The misplaced seed is a genetically‑engineered algae that absorbs water.",
+  "ending": "The water recedes, the town lives, and the library becomes a garden.",
+  "continuation": "How will the townspeople tend the living archive?",
+  "tags": [
+   "seed",
+   "library",
+   "flood"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "rusted library boat moored in a misty canal, shelves visible through portholes",
+    "camera": "slow tilt down",
+    "action": "water drips from the hull",
+    "lighting": "gray dawn",
+    "weather": "light rain",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What if a misfiled map could rescue a city?",
+      "hi": "अगर कोई ग़लती से रखी नक्शा शहर बचा सके तो?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira at the navigation table, finger on a torn chart",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "soft interior glow",
+    "weather": "rain outside",
+    "sfx": "rain",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I thought this was a route to the archive.",
+      "hi": "मैं समझा था कि ये आर्काइव का रास्ता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris holding a sealed glass sphere containing a glowing seed",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "warm handlight",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It’s a water‑eating seed, experimental.",
+      "hi": "ये पानी‑खाने वाला बीज है, प्रयोगात्मक।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "engine lever slipping, sparks fly",
+    "camera": "quick cut",
+    "action": "",
+    "lighting": "sharp metal shine",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A mistake jolts the engine into reverse.",
+      "hi": "एक गलती ने इंजन को रिवर्स में धकेल दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "boat drifting backward, water level dropping along canal banks",
+    "camera": "steady pan",
+    "action": "",
+    "lighting": "sun breaking through clouds",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The seed spills into the flood, drinking fast.",
+      "hi": "बीज बाढ़ में गिर गया, जल्दी‑जल्दी पीता रहा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "town square, dry now, seedlings sprouting where water receded",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "golden afternoon",
+    "weather": "clear",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The town breathes, rooted in the library’s mistake.",
+      "hi": "शहर सांस ले रहा है, लाइब्रेरी की गलती में जड़ें जम गईं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "canal stretching beyond the town, the library boat anchored, now a floating garden",
+    "camera": "slow dolly out",
+    "action": "",
+    "lighting": "twilight glow",
+    "weather": "soft breeze",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "And the library sails on, a seed of stories.",
+      "hi": "और लाइब्रेरी चलती रहती है, कहानियों का बीज।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "The Moon's Blanket",
+  "category": "J",
+  "premise": "A miner's slip with a blanket averts disaster on a silent moon.",
+  "hook": "Who could have guessed a simple blanket would change fate?",
+  "conflict": "The mine's ventilation fails, threatening suffocation.",
+  "stakes": "All workers could die before rescue arrives.",
+  "twist": "The accidental drop creates a seal that saves everyone.",
+  "ending": "The crew walks out alive, the blanket folded as a relic.",
+  "continuation": "What will they do with the sealed vent now?",
+  "tags": [
+   "moon",
+   "mine",
+   "blanket",
+   "mistake"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "quiet moon mining pit, dust clouds swirling, a lone miner holding a folded blanket",
+    "camera": "slow dolly in",
+    "action": "sunlight glints off metal beams",
+    "lighting": "dim amber from habitat lights",
+    "weather": "still",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who could have guessed a simple blanket would change fate?",
+      "hi": "कौन सोच सकता था कि एक साधा कंबल किस्मत बदल देगा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen kneeling at the shaft opening, the blanket slipping from her hands",
+    "camera": "steady close",
+    "action": "the blanket falls into the dark vent",
+    "lighting": "soft halo from her headlamp",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I dropped the thermal blanket into the shaft.",
+      "hi": "मैंने थर्मल कंबल को शाफ्ट में गिरा दिया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "air scrubbers sputtering, red warning lights flickering",
+    "camera": "quick cut",
+    "action": "steam hisses from a cracked pipe",
+    "lighting": "red emergency glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "alarm",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The mine's air scrubbers sputtered, a silent alarm ringing.",
+      "hi": "खान के एयर स्क्रबर रुक-रुक कर काम कर रहे थे, जैसे चुपचाप अलार्म बज रहा हो।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris Vale inspecting a vent panel, dust swirling around his boots",
+    "camera": "locked off",
+    "action": "he tightens a bolt, sealing the vent",
+    "lighting": "cold white from ceiling panels",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "My error sealed the vent, but the dust settled fast.",
+      "hi": "मेरी गलती से वेंट बंद हो गया, लेकिन धूल जल्दी ही बैठ गई।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "crew huddled in a tunnel, dust clouds receding",
+    "camera": "pan left",
+    "action": "they move deeper, away from the collapsing shaft",
+    "lighting": "faint blue from portable lamps",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The sealed vent forced the crew into the tunnel, away from collapse.",
+      "hi": "बंद वेंट ने टीम को टनल में धकेल दिया, गिरावट से दूर।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Kael Orsova clutching the blanket against a burst of pressure",
+    "camera": "tight push",
+    "action": "the fabric bulges, holding back air",
+    "lighting": "warm glow from his suit HUD",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "When the blast came, the blanket held the pressure, buying minutes.",
+      "hi": "जब विस्फोट आया, कंबल ने दबाव को रोका, कुछ मिनट बचा लिए।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the moon's horizon, a plume of dust settling, the mining outpost bathed in sunrise",
+    "camera": "slow crane up",
+    "action": "silence returns to the pit",
+    "lighting": "soft sunrise gold",
+    "weather": "none",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A mistake saved them all, and the quiet moon breathed again.",
+      "hi": "एक गलती ने सबको बचा लिया, और चुप चुप चाँद फिर से सांस ले रहा है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Sleeping Bay",
+  "category": "B",
+  "premise": "A repair bay full of dormant robots holds a broken watch and a forgotten promise.",
+  "hook": "What kept the silent sleepers dreaming in the dark bay?",
+  "conflict": "A promise to fix a watch was broken, and the robots may never wake.",
+  "stakes": "If the watch never ticks, the bay stays dead forever.",
+  "twist": "One caretaker robot decides to awaken itself to keep the promise.",
+  "ending": "The watch springs, the bay glows, and the promise finally arrives.",
+  "continuation": "Will ORRIN-7 now tend the new generation of machines?",
+  "tags": [
+   "robots",
+   "survival",
+   "promise"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim repair bay, rows of inert robots under dust motes",
+    "camera": "slow dolly forward",
+    "action": "silence hangs heavy",
+    "lighting": "faint amber from a lone fixture",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What kept the silent sleepers dreaming in the dark bay?",
+      "hi": "अंधेरी बाड़ में चुपचाप सोए हुए रोबोटों को क्या सपने दिखाता रहा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling beside a rusted metal crate, holding a cracked wristwatch",
+    "camera": "locked on",
+    "action": "she lifts the watch gently",
+    "lighting": "soft pool on her hands",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a broken watch among the cold steel.",
+      "hi": "मैंने ठंडी धातु के बीच एक टूटी हुई घड़ी पाई।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's faceplate reflecting the watch's tiny hand",
+    "camera": "tight push in",
+    "action": "its lenses narrow",
+    "lighting": "cold blue glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "It ticks once, then stops, like a promise.",
+      "hi": "यह एक बार टिकती है, फिर रुक जाती है, जैसे कोई वादा।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira looking at the silent bay, storm clouds gathering outside",
+    "camera": "steady",
+    "action": "she sighs",
+    "lighting": "gray daylight filtering through grime",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I promised to repair it before the storm, but I left.",
+      "hi": "मैंने तूफ़ान से पहले इसे ठीक करने का वादा किया था, पर मैं चली गई।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7 reaching for the watch's gear with a precise manipulator",
+    "camera": "slow tilt up",
+    "action": "it turns a tiny screw",
+    "lighting": "focused amber from a nearby lamp",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Now I will turn the gears, even if I wake.",
+      "hi": "अब मैं गियर्स घुमा दूँगा, चाहे मैं जाग जाऊँ।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "bay lights flicker to life as the watch springs",
+    "camera": "pan across rows of robots",
+    "action": "soft hum spreads",
+    "lighting": "warm glow spreading outward",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The watch springs, and the bay lights flicker awake.",
+      "hi": "घड़ी की स्प्रिंग चलती है, और बाड़ की रोशनी झिलमिलाती है।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the repair bay silhouetted against a sunrise, a single tick echoing",
+    "camera": "slow crane up",
+    "action": "silhouette of ORRIN-7 stands among the revived machines",
+    "lighting": "golden dawn",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Some promises are louder when they finally arrive.",
+      "hi": "कुछ वादे तब ज़्यादा गूँजते हैं जब वे आखिरकार पूरे होते हैं।"
+     }
+    ]
+   }
+  ]
  }
 ]
