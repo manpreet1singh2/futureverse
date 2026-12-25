@@ -59,14 +59,14 @@ SAMPLE = {"hi": "उस रात हवा बिल्कुल शांत �
           "en": "That night the air was completely still. Somewhere far away a door opened slowly, and someone said my name. I turned around, but nobody was there."}
 
 
-def _engine(cfg=None):
+def _voice_engine(cfg=None):
     """Which natural voice is switched on: voxcpm (VoxCPM2) or chatterbox. Each lives in its own environment."""
     return (cfg or settings().get("natural_voice") or {}).get("engine", "chatterbox")
 
 
 def _python():
     """The separate Python that holds the natural voice. scripts/start_voice.sh installs it."""
-    return folder("voice") / ("venv_vox" if _engine() == "voxcpm" else "venv") / "bin/python"
+    return folder("voice") / ("venv_vox" if _voice_engine() == "voxcpm" else "venv") / "bin/python"
 
 
 def _design(speaker, line):
@@ -128,7 +128,7 @@ def prepare(story, where, variant=None, keep=False):
                              "speaker": l["speaker"], "design": _design(l["speaker"], l), "sample": ". ".join(SAMPLE.get(lang, SAMPLE["en"]).split(". ")[:2])})
     if not jobs:
         return 0
-    vox, nos = _engine(cfg) == "voxcpm", sorted({x["speaker"] for x in jobs})
+    vox, nos = _voice_engine(cfg) == "voxcpm", sorted({x["speaker"] for x in jobs})
     for x in jobs:
         x["ref_file"], x["speaker_no"] = str(where / f"vox_ref_{x['speaker']}.wav"), nos.index(x["speaker"])
     job, report, end = where / "voice_job.json", where / "voice_report.json", time.time() + cfg["timeout_s"]
@@ -198,7 +198,7 @@ def test(index=8):
     said = " ".join(spoken(l) for _, _, l in lines)
     flat = lambda t: re.sub(r"[\W_]", "", t)
     ways = {"A_standard_voice": None, "B_natural_voice_one_builtin_speaker": {"on": True, "reference": "builtin"}, "C_natural_voice_own_speaker_per_character": {"on": True, "reference": "kokoro"}}
-    if _engine() == "voxcpm":                    # only the installed engine can be heard: the standard voice and VoxCPM2 as it runs in the hourly job
+    if _voice_engine() == "voxcpm":                    # only the installed engine can be heard: the standard voice and VoxCPM2 as it runs in the hourly job
         ways = {"A_standard_voice": None, "D_voxcpm2_voice_per_character": {"on": True, "engine": "voxcpm", "reference": "kokoro"}}
     out = [f"# Voice test\n\nEpisode: {e['title']} ({len(lines)} lines). The same words, three voices. Listen and compare.\n"]
     for name, variant in ways.items():

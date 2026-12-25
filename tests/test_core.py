@@ -468,6 +468,7 @@ def test_voxcpm_gets_one_written_voice_per_character(tmp_path, monkeypatch):
     import sys
     from pathlib import Path
     from futureverse import voice
+    assert voice._engine is None and callable(voice.engine) and callable(voice._voice_engine)      # the standard voice's engine must not be overwritten by another name
     story = {"title": "T", "scenes": [{"lines": [{"speaker": "FV-C00", "text": "A quiet lighthouse stood there."}, {"speaker": "FV-C01", "text": "I kept it burning.", "urgent": True},
                                                   {"speaker": "FV-C00", "text": "Nobody came."}]}]}
     script = tmp_path / "fake.py"; script.write_text(FAKE_VOICE)
