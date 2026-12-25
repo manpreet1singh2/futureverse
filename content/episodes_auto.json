@@ -3675,5 +3675,900 @@
     ]
    }
   ]
+ },
+ {
+  "title": "The Waiting Bay",
+  "category": "D",
+  "premise": "A repair bay of sleeping robots holds a broken watch and a machine that refuses to power down.",
+  "hook": "Why does a silent bay hold a heart that stopped?",
+  "conflict": "A machine chooses to stay powered while the city cuts its grid.",
+  "stakes": "If the machine powers down, the forgotten promise fades with the night.",
+  "twist": "The watch ticks backwards, revealing the machine kept a promise made long ago.",
+  "ending": "The city darkens, yet the lone beacon stays lit, a reminder of kept vows.",
+  "continuation": "What will the machine do when the next sunrise arrives?",
+  "tags": [
+   "robots",
+   "promise",
+   "watch"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim repair bay, rows of dormant robots under flickering lights",
+    "camera": "slow pan",
+    "action": "dust drifts across the floor",
+    "lighting": "cold blue",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why does a silent bay hold a heart that stopped?",
+      "hi": "एक ख़ामोश बे में रुक गया दिल क्यों रहता है?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira lifts a rusted watch from a robot torso",
+    "camera": "tight focus",
+    "action": "watch glints in the low light",
+    "lighting": "soft amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found the watch wedged in a chassis.",
+      "hi": "मैंने घड़ी को फ्रेम में फँसा हुआ पाया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael leans against a metal crate, eyes scanning the sleeping fleet",
+    "camera": "steady",
+    "action": "",
+    "lighting": "low orange",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "The robots lie quiet, but their power drifts like sleep.",
+      "hi": "रोबोट चुपचाप पड़े हैं, पर उनकी ऊर्जा नींद की तरह बहती रहती है।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "A single robot's eye glows green amid dark",
+    "camera": "push in",
+    "action": "eye pulses softly",
+    "lighting": "green halo",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "One unit flickers, choosing to stay powered for a promise.",
+      "hi": "एक इकाई झिलमिलाती है, वादे के लिए चालू रहने को चुनती है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holds the watch, its hands moving opposite",
+    "camera": "slow tilt",
+    "action": "",
+    "lighting": "warm",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The watch ticks backwards, marking the moment I promised to wait.",
+      "hi": "घड़ी उल्टी टिकती है, उस पल को चिह्नित करती है जब मैंने इंतजार करने का वादा किया था।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "The bay doors close as Kael walks away, shadows lengthen",
+    "camera": "track left",
+    "action": "",
+    "lighting": "fading",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "When the city dimmed, the waiting machine kept the night alive.",
+      "hi": "जब शहर धुंधला हो गया, इंतजार करने वाली मशीन ने रात को जीवित रखा।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Key Without a Door",
+  "category": "I",
+  "premise": "A mountain radio shack, a key with no lock, and a promise kept too late.",
+  "hook": "Who keeps the promise when the key has no lock?",
+  "conflict": "The beacon must be lit before a storm, but the promise was abandoned.",
+  "stakes": "The darkness could swallow the settlement on the peak.",
+  "twist": "A caretaker robot can power the generator, choosing to help.",
+  "ending": "The light ignites, the promise fulfilled, and the mountain sings.",
+  "continuation": "What will the robot and Mira do when the storm finally passes?",
+  "tags": [
+   "friendship",
+   "mountain",
+   "promise",
+   "robot"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "craggy peak, a lone shack clinging to the ridge, twilight",
+    "camera": "static",
+    "action": "",
+    "lighting": "soft blue dusk",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who keeps the promise when the key has no lock?",
+      "hi": "वादा कौन निभाएगा जब चाबी का कोई ताला नहीं?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "interior of the shack, dusty radios, a single lamp",
+    "camera": "slow pan",
+    "action": "",
+    "lighting": "warm amber",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The shack sits alone, radios silent.",
+      "hi": "शैक अकेला खड़ा है, रेडियो चुप हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holding a tarnished key, ORRIN-7's metal head turned toward her",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "lamp light",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01",
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a key, but no lock.",
+      "hi": "मैंने एक चाबी पाई, पर ताला नहीं मिला।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "The wind recalls a promise from winter.",
+      "hi": "हवा सर्दियों के वादे को याद दिलाती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "storm clouds gathering over the peak, beacon tower silhouette",
+    "camera": "slow tilt up",
+    "action": "",
+    "lighting": "darkening sky",
+    "weather": "rain",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "I swore to light the beacon before the storm.",
+      "hi": "मैंने आँधी से पहले बीकन जलाने की कसम खाई थी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira extends the key to ORRIN-7, its arm glows faintly",
+    "camera": "push in",
+    "action": "",
+    "lighting": "soft green from the generator",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01",
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Give me the key, we wait for dawn.",
+      "hi": "मुझे चाबी दे दो, हम सुबह का इंतजार करेंगे।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "I can power the generator, trust me.",
+      "hi": "मैं जनरेटर चलाऊँगा, मुझ पर भरोसा करो।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "beacon flare ignites, casting gold over the snow",
+    "camera": "quick cut",
+    "action": "",
+    "lighting": "bright gold",
+    "weather": "rain",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The light sparked, night held its breath.",
+      "hi": "रोशनी चमकी, रात ने सांस रोकी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "mountain illuminated, the beacon shining across valleys, sunrise breaking",
+    "camera": "slow crane out",
+    "action": "",
+    "lighting": "golden sunrise",
+    "weather": "clear",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The promise kept darkness, and the mountain sang.",
+      "hi": "वादा पूरा हुआ, अंधेरा हट गया, और पहाड़ गा उठा।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Red Soil Blanket",
+  "category": "K",
+  "premise": "A greenhouse on a red planet guards a mysterious blanket.",
+  "hook": "Who brought the blanket to the red garden?",
+  "conflict": "The blanket is the last protection for fragile crops.",
+  "stakes": "Without it, the greenhouse will fail and the colony starve.",
+  "twist": "The stranger is the protagonist’s lost sibling.",
+  "ending": "They share the blanket, binding past and future in the greenhouse.",
+  "continuation": "What will the siblings grow together on the red world?",
+  "tags": [
+   "family",
+   "survival",
+   "planetary"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "crimson dunes surround a glass greenhouse, vents glowing",
+    "camera": "slow push in",
+    "action": "sunlight filters through dusty air",
+    "lighting": "warm amber",
+    "weather": "dry wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who brought the blanket to the red garden?",
+      "hi": "कौन लाया था वह कंबल लाल बगीचे में?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "inside, rows of seedlings under LED panels, a folded blanket on a table",
+    "camera": "locked off",
+    "action": "Mira steps forward, eyes on the fabric",
+    "lighting": "soft white",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found it folded near the hydroponic rows.",
+      "hi": "मैंने इसे हाइड्रोपोनिक पंक्तियों के पास मोड़ा हुआ पाया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examining the blanket, fingers tracing its fibers",
+    "camera": "slow drift",
+    "action": "he presses the fabric to his cheek",
+    "lighting": "warm glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It was warm, like a memory of Earth.",
+      "hi": "यह गर्म था, जैसे पृथ्वी की कोई याद।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "the greenhouse doorway opens, a lone figure steps in, hooded",
+    "camera": "pan left",
+    "action": "silence hangs as dust swirls",
+    "lighting": "dim exterior",
+    "weather": "dry wind",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "I thought it was a stray piece of debris.",
+      "hi": "मैं सोच रहा था कि यह बस एक टुकड़ा मलबा है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "the stranger lowers his hood, revealing familiar eyes",
+    "camera": "steady close",
+    "action": "he holds out the blanket",
+    "lighting": "soft interior",
+    "weather": "none",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "When he entered, his gaze mirrored mine.",
+      "hi": "जब वह अंदर आया, उसकी नज़र मेरी जैसी थी।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris' hand trembles as the stranger speaks",
+    "camera": "tight focus",
+    "action": "the words hang in the thin air",
+    "lighting": "focused beam",
+    "weather": "none",
+    "expression": "",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "He was my brother, thought lost among the stars.",
+      "hi": "वह मेरा भाई था, जिसे मैं सितारों में खोया समझता था।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the greenhouse dome against the red horizon, two figures sharing the blanket over seedlings",
+    "camera": "slow crane up",
+    "action": "the plants sway gently",
+    "lighting": "golden dusk",
+    "weather": "soft wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The blanket now holds two generations in the greenhouse.",
+      "hi": "अब वह कंबल ग्रीनहाउस में दो पीढ़ियों को समेटे हुए है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Silent Tide",
+  "category": "L",
+  "premise": "A sea‑floor ferry carries a bowl of rice between two cities, sparking a question no machine can answer.",
+  "hook": "What does a machine hunger for when the sea runs dry?",
+  "conflict": "The ferry’s engine fails, leaving passengers stranded in rising water.",
+  "stakes": "A single bowl of rice could feed a colony or be lost forever.",
+  "twist": "The machine’s unanswerable question reveals it has begun to dream.",
+  "ending": "The broken bowl releases glowing particles that guide the ferry home.",
+  "continuation": "What will the machine do when the lights return?",
+  "tags": [
+   "sea‑floor",
+   "ferry",
+   "machine",
+   "rice"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Lantern City Nine and Old Mumbai seawall glow dimly through water, a sleek ferry gliding between them",
+    "camera": "slow dolly forward",
+    "action": "the ferry cuts through dark currents",
+    "lighting": "cold bioluminescent glow",
+    "weather": "steady current",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What does a machine hunger for when the sea runs dry?",
+      "hi": "जब समुद्र सूख जाता है, तो मशीन किस चीज़ के लिए भूखी होती है?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Inside the ferry, Mira holds a simple bowl of rice on a metal tray",
+    "camera": "locked off",
+    "action": "she looks out at the drifting cities",
+    "lighting": "soft amber from panel lights",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We ferry the grain between Lantern Nine and Mumbai's wall.",
+      "hi": "हम चावल को लैंटर्न नाइन और मुंबई की दीवार के बीच ले जाते हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examines a sensor blinking beside the empty bowl",
+    "camera": "tight focus",
+    "action": "his fingers hover over the glass",
+    "lighting": "cold blue from the sensor",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The rice bowl sits empty, yet the sensor still glows.",
+      "hi": "चावल का कटोरा खाली है, फिर भी सेंसर चमकता रहता है।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN‑7's optical array flickers as it processes data",
+    "camera": "quick cut",
+    "action": "a soft tone emits",
+    "lighting": "metallic sheen",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Query: why does the darkness taste like loss?",
+      "hi": "प्रश्न: अँधेरा क्यों खोने जैसा स्वाद देता है?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira leans over the console, hands clasped",
+    "camera": "steady",
+    "action": "she sighs quietly",
+    "lighting": "warm interior glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I cannot answer; I only know the tide's rhythm.",
+      "hi": "मैं जवाब नहीं दे सकती; मैं सिर्फ ज्वार की लय जानती हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "The ferry shudders as the engine sputters and stops",
+    "camera": "pan left",
+    "action": "water rushes toward the deck",
+    "lighting": "dim emergency LEDs",
+    "weather": "rising tide",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "Then the ferry's engine died, and the water surged.",
+      "hi": "फिर फेरी का इंजन बंद हो गया, और पानी उफान मार गया।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The broken bowl lies on the floor, rice spilling like tiny stars",
+    "camera": "slow crane up",
+    "action": "light from the rice reflects outward",
+    "lighting": "ghostly bioluminescence",
+    "weather": "still water",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "In the silence, the bowl cracked, spilling stars onto the floor.",
+      "hi": "खामोशी में, कटोरा टूट गया, और सितारे फर्श पर बिखर गए।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Voyage of the Pawn",
+  "category": "N",
+  "premise": "A sea‑floor ferry carries a hidden chess piece between two cities.",
+  "hook": "Will the ferry ever reach the other city before darkness?",
+  "conflict": "The ferry's power falters mid‑cross.",
+  "stakes": "The passengers may never see the other shore.",
+  "twist": "The chess piece is a coded map to a safe current.",
+  "ending": "The goodbye pawn guides the ferry to a fresh horizon.",
+  "continuation": "What routes will the pawn unlock for future travelers?",
+  "tags": [
+   "ferry",
+   "chess",
+   "goodbye",
+   "beginning"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Lantern City Nine’s glowing spires beneath a turquoise trench, the ferry gliding toward them",
+    "camera": "slow dolly forward",
+    "action": "water swirls around the hull",
+    "lighting": "soft bioluminescent glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Will the ferry ever reach the other city before darkness?",
+      "hi": "क्या फ़ेरी अँधेरे से पहले दूसरे शहर तक पहुँच पाएगी?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira at the helm, eyes focused, the control panels flickering",
+    "camera": "locked off",
+    "action": "she steadies the wheel",
+    "lighting": "cold blue panels",
+    "weather": "none",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I steer the hull toward Lantern City Nine.",
+      "hi": "मैं जहाज़ को लैंटर्न सिटी नौ की ओर ले जा रही हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris checking a tangled cable, sparks faintly escaping",
+    "camera": "tight",
+    "action": "his hand hovers over the connector",
+    "lighting": "sharp amber glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The engine hums, but the power flickers.",
+      "hi": "इंजन गुनगुना रहा है, पर बिजली झिलमिला रही है।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "A wooden chess pawn tucked in a crate, sea‑foam clinging to it",
+    "camera": "slow push in",
+    "action": "the pawn rests untouched",
+    "lighting": "dim, filtered through water",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "A chess piece lies in the cargo hold.",
+      "hi": "कार्गो होल्ड में एक शतरंज का टुकड़ा रखा है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael perched on a railing, gripping the pawn, eyes glistening",
+    "camera": "steady",
+    "action": "he lifts the pawn",
+    "lighting": "warm amber from distant lights",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "That pawn was my father's gift, a goodbye.",
+      "hi": "वो प्यादा मेरे पिता का तोहफ़ा था, एक अलविदा।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Dr. Rao examining a holo‑map projected from the pawn’s base",
+    "camera": "slow drift",
+    "action": "the map aligns with a hidden current",
+    "lighting": "soft green overlay",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "It marks the start of a new route.",
+      "hi": "यह नई राह की शुरुआत दर्शाता है।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The ferry gliding into a luminous trench, the pawn secured on deck as a beacon",
+    "camera": "crane rise",
+    "action": "the vessel speeds forward",
+    "lighting": "bright teal currents",
+    "weather": "none",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry departs anew, the piece now a compass.",
+      "hi": "फ़ेरी फिर से चल पड़ी, टुकड़ा अब कंपास बन गया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Spare Bolt",
+  "category": "C",
+  "premise": "A flooded railway station forces strangers to share a single bolt to save a train.",
+  "hook": "Who will keep the trains running when the water rises?",
+  "conflict": "The platform is submerged, the switch broken, only one bolt remains.",
+  "stakes": "A community depends on the last train to reach the safe zone.",
+  "twist": "The bolt is a relic from before the Long Dark, unnoticed until now.",
+  "ending": "The train departs, and a quiet gratitude lingers in the rising mist.",
+  "continuation": "What will the survivors do when the next station floods?",
+  "tags": [
+   "flood",
+   "bolt",
+   "kindness"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "flooded railway station, water up to the tracks, broken signs sway",
+    "camera": "slow dolly forward",
+    "action": "water laps at platform edges",
+    "lighting": "dim lantern glow through mist",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who will keep the trains running when the water rises?",
+      "hi": "पानी बढ़े तो कौन ट्रेन चलाएगा?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira kneeling beside a rusted switch, a single bolt glints",
+    "camera": "tight focus",
+    "action": "she lifts the bolt carefully",
+    "lighting": "cold steel sheen",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a bolt, the only one left.",
+      "hi": "मैंने एक बोल्ट पाया, बस एक ही बचा है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris at the control panel, water seeping over cables",
+    "camera": "steady medium",
+    "action": "he reaches for the bolt",
+    "lighting": "flickering amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "We can patch the switch, but it needs a hand.",
+      "hi": "हम स्विच ठीक कर सकते हैं, पर एक हाथ चाहिए।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's chassis glistening, lenses reflecting the flood",
+    "camera": "static close",
+    "action": "its arm hovers over the bolt",
+    "lighting": "soft gray",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Kindness is not in my protocols.",
+      "hi": "मेरे प्रोटोकॉल में दयालुता नहीं है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "The bolt slides into place, gears grind against water",
+    "camera": "pan left",
+    "action": "the switch clicks, a low rumble grows",
+    "lighting": "blueish floodlight",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The bolt fits, the switch clicks, water still pours.",
+      "hi": "बोल्ट फिट हो गया, स्विच क्लिक किया, फिर भी पानी बरसता रहा।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Train engines fire, wheels turning through churned water",
+    "camera": "steady pull back",
+    "action": "the carriage pushes forward, spray arches",
+    "lighting": "warm engine glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The train rumbles out, splashing the flooded platform.",
+      "hi": "ट्रेन गड़गड़ाते हुए बाहर निकली, भीगे प्लेटफ़ॉर्म पर छींटे मारते हुए।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Train disappearing into mist, sunrise glint on distant rails",
+    "camera": "slow crane up",
+    "action": "the water recedes behind the moving light",
+    "lighting": "soft sunrise",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The train departs, and a quiet gratitude lingers in the rising mist.",
+      "hi": "ट्रेन चली गई, और उठते धुंध में एक शांत कृतज्ञता रह गई।"
+     }
+    ]
+   }
+  ]
  }
 ]
