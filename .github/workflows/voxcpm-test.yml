@@ -14,8 +14,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg libsndfile1
+      - run: pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
       - run: pip install voxcpm soundfile
-      - run: pip list
       - name: Speak
         run: |
           mkdir -p samples/voxcpm
