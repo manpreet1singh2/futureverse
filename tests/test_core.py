@@ -439,7 +439,7 @@ def test_natural_voice_is_all_or_nothing_and_off_by_default(tmp_path, monkeypatc
     monkeypatch.setattr(voice, "SCRIPT", script)
     a = tmp_path / "a"; a.mkdir()
     assert voice.prepare(story, a, {"on": False}) == 0 and not list(a.glob("*.wav"))       # switched off
-    on = {"on": True, "reference": "builtin"}
+    on = {"on": True, "reference": "builtin", "engine": "chatterbox", "tries": 3}
     monkeypatch.setattr(voice, "_python", lambda: Path("/nonexistent/python"))
     assert voice.prepare(story, a, on) == 0                                                 # not installed: the standard voice is used
     monkeypatch.setattr(voice, "_python", lambda: Path(sys.executable))
@@ -462,6 +462,22 @@ def test_natural_voice_is_all_or_nothing_and_off_by_default(tmp_path, monkeypatc
     assert voice.prepare(story, d, on) == 3                                                 # a line whose words were heard wrongly is spoken again
     assert max(r["tries"] for r in json.loads((d / "voice_report.json").read_text(encoding="utf-8"))) == 2
     assert voice._sound("एक शांत प्रकाशस्तंभ था", 2.0) and not voice._sound("एक शांत प्रकाशस्तंभ था", 30) and not voice._sound("...", 1)
+
+
+def test_voxcpm_gets_one_written_voice_per_character(tmp_path, monkeypatch):
+    import sys
+    from pathlib import Path
+    from futureverse import voice
+    story = {"title": "T", "scenes": [{"lines": [{"speaker": "FV-C00", "text": "A quiet lighthouse stood there."}, {"speaker": "FV-C01", "text": "I kept it burning.", "urgent": True},
+                                                  {"speaker": "FV-C00", "text": "Nobody came."}]}]}
+    script = tmp_path / "fake.py"; script.write_text(FAKE_VOICE)
+    monkeypatch.setattr(voice, "SCRIPT_VOX", script)
+    monkeypatch.setattr(voice, "_python", lambda: Path(sys.executable))
+    a = tmp_path / "a"; a.mkdir()
+    assert voice.prepare(story, a, {"on": True, "reference": "builtin", "engine": "voxcpm"}) == 3
+    lines = json.loads((a / "voice_job.json").read_text(encoding="utf-8"))["lines"]
+    assert lines[0]["ref_file"] == lines[2]["ref_file"] != lines[1]["ref_file"] and lines[0]["speaker_no"] != lines[1]["speaker_no"]
+    assert "woman" in lines[1]["design"] and "urgent" in lines[1]["design"] and "man" in lines[0]["design"] and "woman" not in lines[0]["design"]
 
 
 def test_jobs_on_github_get_a_name_for_their_commits(monkeypatch):

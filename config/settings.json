@@ -9,7 +9,7 @@
   "story_models": {},
   "hindi_model": "llama-3\\.3-70b",
   "audio_language": "hi",
-  "natural_voice": {"on": true, "reference": "kokoro", "exaggeration": 0.7, "cfg": 0.3, "temperature": 0.75, "tries": 3, "min_match": 0.65, "check_words": true, "lead_s": 780, "timeout_s": 1800},
+  "natural_voice": {"on": true, "engine": "voxcpm", "reference": "kokoro", "exaggeration": 0.7, "cfg": 0.3, "temperature": 0.75, "tries": 2, "min_match": 0.65, "check_words": true, "lead_s": 1100, "timeout_s": 1500},
   "subtitle_language": "en",
   "min_quality_score": 85,
   "require_human_approval": true,

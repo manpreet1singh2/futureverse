@@ -7,3 +7,14 @@ def private_home(tmp_path, monkeypatch):
     for k in ("IG_USER_ID", "IG_ACCESS_TOKEN", "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
         monkeypatch.delenv(k, raising=False)
     return tmp_path
+
+
+@pytest.fixture(autouse=True)
+def only_the_hand_written_episodes(monkeypatch):
+    """The cloud writer keeps adding episodes to content/episodes_auto.json. The tests describe the 50 hand-written ones, so they must not depend on that file."""
+    import json
+    from futureverse import cloud, stories
+    from futureverse.config import ROOT
+    base = lambda: json.loads((ROOT / "content/episodes.json").read_text())
+    monkeypatch.setattr(cloud, "all_episodes", base)
+    monkeypatch.setattr(stories, "all_episodes", base)
