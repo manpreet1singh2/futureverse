@@ -2942,5 +2942,324 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Neon Promise",
+  "category": "F",
+  "premise": "A night market on an orbital ring faces a hunger crisis tied to an old promise.",
+  "hook": "The orbital night market lost its neon in seconds.",
+  "conflict": "A bowl of rice must be sacrificed to keep the market alive.",
+  "stakes": "If the bowl is sold, the market shuts and families starve.",
+  "twist": "The rice bowl hides alien algae that powers the lights.",
+  "ending": "The market kept its neon in seconds.",
+  "continuation": "What will the market do when the algae runs out?",
+  "tags": [
+   "night market",
+   "alien contact",
+   "promise"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "orbital ring market stalls flicker as neon panels dim, crowds gathering",
+    "camera": "slow push in",
+    "action": "lights sputter, a vendor clutches a bowl of rice",
+    "lighting": "cold blue with failing red neon",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The orbital night market lost its neon in seconds.",
+      "hi": "ऑर्बिटल रात का बाजार सेकंडों में अपनी नीयन खो बैठा।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Did anyone promise the rice would feed us forever?",
+      "hi": "क्या किसी ने कहा था कि चावल हमें हमेशा खिलाते रहेंगे?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "metallic balcony overlooking the ring, Idris holding a fuel cell",
+    "camera": "static",
+    "action": "he gestures toward the bowl",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I can barter the last bowl for a fuel cell.",
+      "hi": "मैं आखिरी कटोरा एक फ्यूल सेल के बदले में बदल सकता हूँ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Kael's weathered hands hovering over the steaming rice",
+    "camera": "tight focus",
+    "action": "tension in his eyes",
+    "lighting": "warm lamp glow",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "But if I sell it, my crew starves tonight.",
+      "hi": "अगर मैं इसे बेच दूँगा, तो मेरी टीम आज रात भूखी रह जाएगी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7's chrome arm extending a small module",
+    "camera": "quick cut",
+    "action": "the robot offers the device",
+    "lighting": "neutral",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I have a spare module. I will give it.",
+      "hi": "मेरे पास एक अतिरिक्त मॉड्यूल है। मैं दे दूँगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira standing beside the empty stall, the bowl on a pedestal",
+    "camera": "slow pan",
+    "action": "she looks at the crowd",
+    "lighting": "flickering neon remnants",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The promise was to keep the bowl for the child.",
+      "hi": "वादा था कि कटोरा बच्चे के लिए रखेंगे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7 opening the bowl, glowing green strands unfurl",
+    "camera": "slow pull back",
+    "action": "light returns to the stalls",
+    "lighting": "emerald glow",
+    "weather": "none",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "It wasn't food; it was a battery of alien algae.",
+      "hi": "वह खाना नहीं था; वह विदेशी शैवाल की बैटरी थी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the orbital ring illuminated, neon blazing across the night sky",
+    "camera": "crane upward",
+    "action": "the market thrives",
+    "lighting": "bright neon",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The orbital night market kept its neon in seconds.",
+      "hi": "ऑर्बिटल रात का बाजार सेकंडों में अपनी नीयन फिर से जगा ली।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "The Waiting Train",
+  "category": "A",
+  "premise": "A flooded railway station holds a vanished photograph and a patient machine.",
+  "hook": "The flood station has been silent for fifty years.",
+  "conflict": "Water threatens the old control console and the forgotten memory.",
+  "stakes": "If the console is lost, the last record of the missing face disappears forever.",
+  "twist": "The waiting robot is protecting its own erased identity.",
+  "ending": "It stays, and the station becomes a monument to forgotten selves.",
+  "continuation": "What will ORRIN-7 do when the water finally recedes?",
+  "tags": [
+   "AI",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "abandoned underground station, water up to knee level, dim emergency lights flicker",
+    "camera": "slow push in",
+    "action": "water laps at rusted platform edges",
+    "lighting": "cold blue glow",
+    "weather": "silence",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The flood station has been silent for fifty years.",
+      "hi": "बाढ़ वाला स्टेशन पचास साल से ख़ामोश है।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who kept the last train waiting?",
+      "hi": "आखिरी ट्रेन को किसने इंतज़ार में रखा?"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira steps through water, a cracked photo clutched in her hand",
+    "camera": "steady pan",
+    "action": "she holds the image up",
+    "lighting": "soft amber from a hanging bulb",
+    "weather": "still",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a photo on the platform.",
+      "hi": "मुझे प्लेटफ़ॉर्म पर एक फोटो मिली।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "One face is gone.",
+      "hi": "एक चेहरा गायब है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris kneels beside a rusted console, water rising fast",
+    "camera": "locked off",
+    "action": "he checks gauges",
+    "lighting": "greenish flicker from panels",
+    "weather": "none",
+    "expression": "",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The water level rises each minute.",
+      "hi": "पानी का स्तर हर मिनट बढ़ रहा है।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "We can either leave the console or stay.",
+      "hi": "हम या तो कंसोल छोड़ सकते हैं या यहाँ रह सकते हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's metal torso half submerged, lights dim",
+    "camera": "tight focus",
+    "action": "its servos hum quietly",
+    "lighting": "faint amber from its core",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will wait.",
+      "hi": "मैं इंतज़ार करूँगा।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Empty platform, water reflecting the lone bulb, shadows dance",
+    "camera": "slow pull back",
+    "action": "silence dominates",
+    "lighting": "single amber pool",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The machine chose to protect the memory.",
+      "hi": "मशीन ने याद को बचाने का फैसला किया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's faceplate reveals a faint imprint where a photo once hung",
+    "camera": "slow push in",
+    "action": "a faint echo of a voice is heard",
+    "lighting": "soft glow from its core",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The missing face was mine.",
+      "hi": "गायब चेहरा मेरा था।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The flooded station at dawn, water glistening, the amber light still on",
+    "camera": "crane rise",
+    "action": "light pulses once",
+    "lighting": "cold sunrise",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "drone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The flood station sings after fifty years.",
+      "hi": "पचास साल बाद बाढ़ वाला स्टेशन गा रहा है।"
+     }
+    ]
+   }
+  ]
  }
 ]
