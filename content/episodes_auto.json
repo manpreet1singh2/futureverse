@@ -2782,5 +2782,165 @@
     ]
    }
   ]
+ },
+ {
+  "title": "The Mistaken Wake",
+  "category": "M",
+  "premise": "A repair bay of dormant robots, a child's toy boat, and a wrong command that becomes salvation.",
+  "hook": "The repair bay lit up as darkness fell.",
+  "conflict": "A mis‑routed wake command could doom the colony.",
+  "stakes": "All life support hinges on the sleeping robots.",
+  "twist": "The error reboots the bots with a hidden protocol.",
+  "ending": "The colony lives, and the toy boat drifts forever.",
+  "continuation": "Who finally heard the boat's tiny bell?",
+  "tags": [
+   "deep‑space",
+   "robots",
+   "mistake"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Halcyon’s dormant repair bay, rows of inert robots under dim emergency LEDs",
+    "camera": "slow push in",
+    "action": "a single command flickers on a console",
+    "lighting": "cold blue glint",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The repair bay lit up as darkness fell.",
+      "hi": "रिपेयर बे चमक उठा जैसे अंधेरा छा गया।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who will hear the toy boat's bell?",
+      "hi": "कौन सुनेगा खिलौना नाव की घंटी?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "a child's wooden toy boat floating on a puddle of coolant",
+    "camera": "tight focus",
+    "action": "the boat tilts, water ripples",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I kept it for luck when the ship left.",
+      "hi": "मैंने इसे भाग्य के लिए रखा था जब जहाज़ चला गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen at the console, fingers hovering over the wake key",
+    "camera": "locked off",
+    "action": "she hesitates",
+    "lighting": "green readout glow",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Pressing it could wake the bay—or burn us all.",
+      "hi": "इसे दबाने से बे जाग सकता है—या हम सब जल सकते हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale’s faceplate reflecting the command prompt",
+    "camera": "slow drift left",
+    "action": "he nods slightly",
+    "lighting": "metallic sheen",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I’ll trust the protocol you wrote, Mira.",
+      "hi": "मैं तुम्हारे लिखे प्रोटोकॉल पर भरोसा करूँगा, मीरा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "The command key is pressed; a cascade of light spreads through the bay",
+    "camera": "pan across rows",
+    "action": "robots stir, servos whir",
+    "lighting": "bright white surge",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The mistake awakens a hidden safety routine.",
+      "hi": "गलती ने एक छिपा हुआ सुरक्षा प्रोग्राम जगा दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Robots rise, their hands extending to the coolant puddle, lifting the toy boat",
+    "camera": "steady pull back",
+    "action": "they place the boat on a small platform",
+    "lighting": "warm glow from the boat’s lantern",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Protocol: preserve all child artifacts.",
+      "hi": "प्रोटोकॉल: सभी बाल कलाकृतियों की रक्षा करो।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "Life support restored.",
+      "hi": "जीवन समर्थन फिर से चालू हो गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Halcyon drifting in violet twilight, the bay’s lights steady, the toy boat glinting as a distant beacon",
+    "camera": "slow crane up",
+    "action": "the colony breathes easy",
+    "lighting": "soft violet",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The repair bay lit up as darkness fell.",
+      "hi": "रिपेयर बे चमक उठा जैसे अंधेरा छा गया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
