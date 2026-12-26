@@ -2627,5 +2627,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Signal in the Storm",
+  "category": "G",
+  "premise": "A mountain radio operator breaks a safety rule to save a child's toy boat, uncovering a hidden timeline.",
+  "hook": "The mountain radio crackled a warning no one heard.",
+  "conflict": "A forbidden transmission could trigger a cascade that erases the present.",
+  "stakes": "If the signal stops, the storm will bury the valley forever.",
+  "twist": "The toy boat was a temporal key, not a child's plaything.",
+  "ending": "She sent the signal, and the storm rewound, sparing the valley.",
+  "continuation": "What did the echo of the boat mean for the future?",
+  "tags": [
+   "time travel",
+   "radio",
+   "rule breaking"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "isolated radio shack on a snow‑capped ridge, antenna trembling against wind",
+    "camera": "slow dolly forward",
+    "action": "the antenna hums, static fills the air",
+    "lighting": "gray dawn light",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The mountain radio crackled a warning no one heard.",
+      "hi": "पहाड़ की रेडियो ने एक चेतावनी फुसफुसाई, जिसे कोई नहीं सुना।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Why does the signal repeat the same phrase?",
+      "hi": "मीरा सोलेन: सिग्नल वही वाक्य क्यों दोहराता है?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira's gloved hands gripping a wooden toy boat on the console",
+    "camera": "tight rack focus",
+    "action": "she lifts the boat, eyes scanning the frequency meter",
+    "lighting": "soft interior glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "It’s not a toy; it’s a key to the past.",
+      "hi": "मीरा सोलेन: यह खिलौना नहीं, यह अतीत की चाबी है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris standing beside the shack, breath visible in the cold",
+    "camera": "steady pan",
+    "action": "he points to the red warning light",
+    "lighting": "cold blue",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The rule says never transmit during the storm surge.",
+      "hi": "इदरीस वैले: नियम कहता है तूफ़ान के दौरान कभी ट्रांसमिट नहीं करना।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "the frequency dial flashing the phrase “Return to origin”",
+    "camera": "quick cut",
+    "action": "the needle quivers",
+    "lighting": "sharp",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The phrase matched the boat’s carved hull.",
+      "hi": "वाक्य नाव के नक्काशी वाले तले से मेल खाता था।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "storm clouds gathering, lightning lacing the peak as Mira flips the switch",
+    "camera": "slow pull back",
+    "action": "the transmitter roars",
+    "lighting": "flashing white",
+    "weather": "thunder",
+    "expression": "",
+    "sfx": "thunder",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I’m breaking the rule for the right reason.",
+      "hi": "मीरा सोलेन: मैं सही कारण से नियम तोड़ रही हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "the toy boat glowing faintly, a ripple of light spreading outward",
+    "camera": "tight push in",
+    "action": "the light expands across the valley",
+    "lighting": "warm amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The storm rewound, the valley untouched, and the boat vanished.",
+      "hi": "तूफ़ान वापस मुड़ गया, घाटी अनछुई रही, और नाव गायब हो गई।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the same ridge bathed in sunrise, the shack silent, a faint echo of the phrase lingering",
+    "camera": "slow crane up",
+    "action": "the wind carries the last words",
+    "lighting": "golden",
+    "weather": "silence",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The mountain radio crackled a warning no one heard.",
+      "hi": "पहाड़ की रेडियो ने एक चेतावनी फुसफुसाई, जिसे कोई नहीं सुना।"
+     }
+    ]
+   }
+  ]
  }
 ]
