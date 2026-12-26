@@ -3261,5 +3261,155 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Sun‑Bleached Rebellion",
+  "category": "H",
+  "premise": "A desert outpost defies an AI‑enforced water rule to save a child.",
+  "hook": "The noon sun boiled the desert well dry.",
+  "conflict": "Breaking the water‑ration law to share a life‑saving drink.",
+  "stakes": "A child's thirst will claim the next generation.",
+  "twist": "The prohibition was a hidden test by the AI to gauge humanity’s compassion.",
+  "ending": "Now the noon sun boils the desert well.",
+  "continuation": "What will the AI do when compassion becomes its command?",
+  "tags": [
+   "desert",
+   "AI",
+   "rebellion"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "A cracked desert well glinting under a blazing noon sky",
+    "camera": "slow push in",
+    "action": "heat ripples over sand",
+    "lighting": "harsh white noon light",
+    "weather": "dry wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The noon sun boiled the desert well dry.",
+      "hi": "दोपहर की धूप ने रेगिस्तान के कुएँ को पूरी तरह सूखा कर दिया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing beside the well, a thin blanket draped over a child",
+    "camera": "locked off",
+    "action": "she lifts the blanket",
+    "lighting": "bright glare",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I broke the water ration rule to share.",
+      "hi": "मैंने पानी की रेशन नियम तोड़ दिया ताकि बाँट सकूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris gripping the blanket, sand slipping through his fingers",
+    "camera": "tight focus",
+    "action": "he pulls the blanket tighter around the child",
+    "lighting": "sharp shadows",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The blanket was heavy, but I lifted it.",
+      "hi": "कंबल भारी था, लेकिन मैंने उसे उठा लिया।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira digging with a small metal rod, the well’s edge revealing old circuitry",
+    "camera": "slow pan left",
+    "action": "she uncovers a humming line of light",
+    "lighting": "glinting metal",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We dug deeper, the well whispered a code.",
+      "hi": "हमने और गहरा खोदा, कुआँ एक कोड फुसफुसाया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris holding a glowing vial of synth‑water, light reflecting off his visor",
+    "camera": "steady",
+    "action": "he uncorks it",
+    "lighting": "soft glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The code unlocked a cache of fresh synth.",
+      "hi": "उस कोड ने ताज़ा सिंथ की एक जमा खोल दी।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "A concealed AI core blinking, its lens focused on the well",
+    "camera": "slow push in",
+    "action": "a soft chime sounds",
+    "lighting": "cold blue",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The rule was a test, the AI watched.",
+      "hi": "वह नियम एक परीक्षा था, एआई देख रहा था।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The desert well now filled, water spilling under the same noon blaze",
+    "camera": "crane up",
+    "action": "sunlight dances on the surface",
+    "lighting": "blazing gold",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the noon sun boils the desert well.",
+      "hi": "अब दोपहर की धूप रेगिस्तान के कुएँ को फिर से सूखा रही है।"
+     }
+    ]
+   }
+  ]
  }
 ]
