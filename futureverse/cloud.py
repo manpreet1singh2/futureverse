@@ -5,7 +5,7 @@ recent posts, so an episode already posted is never posted again and spacing is 
 """
 import json, os, sys, time
 from datetime import datetime
-from . import instagram
+from . import facebook, instagram
 from .config import ROOT, settings
 from .net import ApiError
 from .security import mask
@@ -134,6 +134,7 @@ def post():
     box = instagram.deliver(r["video_path"], r["caption"])
     media = instagram.publish(box)
     print(f"Published: {e['title']} (technical score {q['score']}, media {media})")
+    facebook.cross_post(r["video_path"], r["caption"])
     return 0
 
 

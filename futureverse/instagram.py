@@ -138,4 +138,6 @@ if __name__ == "__main__":
         except ApiError as err:
             bad += 1
             print(mask(f"## {what}: NOT available to this app. Instagram answered: {err}")[:600])
+    from . import facebook
+    facebook.check()
     sys.exit(1 if bad == 4 else 0)

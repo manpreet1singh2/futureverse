@@ -602,3 +602,28 @@ def test_writer_removes_waiting_episodes_with_a_weak_hook_but_never_a_posted_one
     monkeypatch.setattr(cloud, "account_posts", down)
     keep, n = writer.prune_weak([weak_posted, weak_waiting, strong])
     assert n == 0 and len(keep) == 3
+
+
+def test_facebook_finds_the_linked_page_and_never_raises(monkeypatch, tmp_path):
+    from futureverse import facebook
+    monkeypatch.setenv("IG_USER_ID", "111"); monkeypatch.setenv("IG_ACCESS_TOKEN", "tok")
+    calls = []
+
+    def fake(method, url, **kw):
+        calls.append((method, url, kw.get("form")))
+        if url.endswith("/me/accounts"):
+            return {"data": [{"id": "9", "name": "Other", "access_token": "a", "instagram_business_account": {"id": "5"}},
+                             {"id": "7", "name": "FV", "access_token": "ptok", "instagram_business_account": {"id": "111"}}]}, 200, {}
+        if kw.get("form", {}).get("upload_phase") == "start":
+            return {"video_id": "v1"}, 200, {}
+        return {"success": True}, 200, {}
+    monkeypatch.setattr(facebook, "request", fake)
+    video = tmp_path / "a.mp4"; video.write_bytes(b"x")
+    assert facebook.page()[:2] == ("7", "ptok")
+    assert facebook.cross_post(video, "cap") is True
+    assert calls[-1][2]["video_state"] == "PUBLISHED" and "/7/video_reels" in calls[-1][1]
+
+    def refuse(*a, **k):
+        raise facebook.ApiError("no permission", definite=True)
+    monkeypatch.setattr(facebook, "request", refuse)
+    assert facebook.cross_post(video, "cap") is False
