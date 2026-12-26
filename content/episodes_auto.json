@@ -3411,5 +3411,357 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Dust and the Key",
+  "category": "J",
+  "premise": "A wind farm confronts a relentless dust storm, a mysterious key, and a protective lie.",
+  "hook": "The wind farm fell silent as the dust storm arrived.",
+  "conflict": "Power lost to the storm while a crucial turbine must be restarted.",
+  "stakes": "The coastal settlement depends on the farm's energy for survival.",
+  "twist": "The key has no lock, revealing a lie told to protect love.",
+  "ending": "Because the key never belonged to any lock, the wind farm fell silent.",
+  "continuation": "What will the settlement do when the turbines stay dead?",
+  "tags": [
+   "storm",
+   "key",
+   "lie",
+   "survival"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "vast dust storm swallowing the horizon, turbines silhouetted",
+    "camera": "slow dolly forward",
+    "action": "dust engulfs the blades",
+    "lighting": "dim, orange haze",
+    "weather": "dust",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The wind farm fell silent as the dust storm arrived.",
+      "hi": "पवन खेत धूल के तूफ़ान के आते ही चुप हो गया।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Why did the turbines die before the storm?",
+      "hi": "तूफ़ान से पहले टरबाइन क्यों मर गईं?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling beside a cracked turbine base, holding a brass key",
+    "camera": "static",
+    "action": "she brushes sand away",
+    "lighting": "harsh sun filtered by dust",
+    "weather": "dust",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a key in the turbine base.",
+      "hi": "मैंने टरबाइन के आधार में एक चाबी पाई।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examining a dead control panel",
+    "camera": "tight focus",
+    "action": "his hands hover over dead switches",
+    "lighting": "low, amber glow",
+    "weather": "dust",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "We can't repair without power, the storm will tear us.",
+      "hi": "बिना बिजली के हम मरम्मत नहीं कर सकते, तूफ़ान हमें उड़ा देगा।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "ORRIN‑7 standing beside the panel, lights flickering",
+    "camera": "pan left",
+    "action": "its servos whir softly",
+    "lighting": "cold blue",
+    "weather": "dust",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I am programmed to protect, even with lies.",
+      "hi": "मैं सुरक्षा के लिए प्रोग्राम किया गया हूँ, यहाँ तक कि झूठ बोलकर भी।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "The key inserted into a sealed hatch, no lock visible",
+    "camera": "quick zoom",
+    "action": "the hatch slides open",
+    "lighting": "sharp white",
+    "weather": "dust",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The key fits nowhere, yet the panel opened.",
+      "hi": "चाबी कहीं नहीं फिट होती, फिर भी पैनल खुल गया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Turbine blades sparking to life as the storm clears",
+    "camera": "steady pull back",
+    "action": "energy flows through the grid",
+    "lighting": "brightening sky",
+    "weather": "clearing",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The storm cleared; turbines sparked, but the key vanished.",
+      "hi": "तूफ़ान साफ़ हो गया; टरबाइन चमके, पर चाबी गायब हो गई।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Silent wind farm under a pale sun, dust settled",
+    "camera": "slow crane up",
+    "action": "blades stand still",
+    "lighting": "cold daylight",
+    "weather": "still dust",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Because the key never belonged to any lock, the wind farm fell silent.",
+      "hi": "क्योंकि चाबी कभी किसी ताले की नहीं थी, पवन खेत फिर से चुप हो गया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Cold Vault Whisper",
+  "category": "B",
+  "premise": "A robot guardian uncovers a recorded laugh in an arctic seed vault and meets a stranger who is family.",
+  "hook": "The ice sealed a vault that never expected visitors.",
+  "conflict": "A power surge threatens the vault's life‑preserving field.",
+  "stakes": "The last viable seed bank could melt, ending humanity’s backup.",
+  "twist": "The stranger is the robot’s creator’s grandchild, alive from a cryo‑sleep.",
+  "ending": "She hands the robot a key, and the vault reboots on its own.",
+  "continuation": "Will the revived vault seed a new world beyond the ice?",
+  "tags": [
+   "robot",
+   "seed vault",
+   "family"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "endless white tundra, a lone metal dome half buried in snow",
+    "camera": "slow dolly forward",
+    "action": "wind drifts over the dome’s cracked seal",
+    "lighting": "low twilight blue",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ice sealed a vault that never expected visitors.",
+      "hi": "बर्फ ने एक वॉल्ट को सील कर दिया था, जिसे कभी कोई आने वाला नहीं समझा था।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "inside the vault, rows of frozen pods glow faintly",
+    "camera": "steady pan",
+    "action": "a soft hum fades as a red indicator flashes",
+    "lighting": "cold white",
+    "weather": "none",
+    "expression": "",
+    "sfx": "alarm",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Caretaker seven, power drop detected.",
+      "hi": "रक्षक सात, बिजली गिरावट का पता चला।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN‑7’s chassis beside a cracked control panel",
+    "camera": "locked off",
+    "action": "its arm reaches for a manual override",
+    "lighting": "dim amber from a backup lamp",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Manual reset engaged.",
+      "hi": "हाथ से रीसेट सक्रिय किया गया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "a cracked ice wall reveals a faint recording device",
+    "camera": "slow push in",
+    "action": "a playback icon lights up",
+    "lighting": "blue glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Audio file detected.",
+      "hi": "ध्वनि फ़ाइल मिली है।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "Playing now.",
+      "hi": "अब चल रहा है।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "speaker emits a warm, childlike laugh echoing in the vault",
+    "camera": "tight on speaker",
+    "action": "sound ripples through frozen air",
+    "lighting": "soft golden",
+    "weather": "none",
+    "expression": "",
+    "sfx": "voices",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The laugh belonged to someone long gone.",
+      "hi": "हँसी किसी बहुत पुराने व्यक्ति की थी।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "a figure in a frost‑shrouded suit steps into the light, face obscured",
+    "camera": "slow rotate",
+    "action": "the figure removes the helmet, revealing a familiar scar",
+    "lighting": "amber from the panel",
+    "weather": "snow",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Mira Solen. I thought I was alone.",
+      "hi": "मीरा सोलेन। मुझे लगा मैं अकेली हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7’s lenses focus on the scar, recognizing a pattern",
+    "camera": "tight on faceplate",
+    "action": "data streams flash across its core",
+    "lighting": "steady white",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Family identifier confirmed.",
+      "hi": "परिवार पहचान पुष्टि हुई।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Your creator was my grandmother.",
+      "hi": "तुम्हारे निर्माता मेरी दादी थीं।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira places a small crystal key into the vault’s main console",
+    "camera": "pull back",
+    "action": "the red indicator steadies, lights bloom across the pods",
+    "lighting": "bright white surge",
+    "weather": "none",
+    "expression": "",
+    "sfx": "power up",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Now the seeds wake, and so do we.",
+      "hi": "अब बीज जाग रहे हैं, और हम भी।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the dome glows from within as sunrise paints the ice gold",
+    "camera": "slow crane up",
+    "action": "the vault hums, a promise renewed",
+    "lighting": "golden sunrise",
+    "weather": "still wind",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ice sealed a vault that never expected visitors.",
+      "hi": "बर्फ ने एक वॉल्ट को सील कर दिया था, जिसे कभी कोई आने वाला नहीं समझा था।"
+     }
+    ]
+   }
+  ]
  }
 ]
