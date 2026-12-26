@@ -2312,5 +2312,320 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Silent Bay Salvage",
+  "category": "O",
+  "premise": "A salvage crew awakens a row of dormant robots in a dark repair bay, finds a photograph missing a face, and returns a long‑lost gift.",
+  "hook": "The power grid died while the bay stayed lit.",
+  "conflict": "The crew must decide whether to revive the robots or keep the secret alive.",
+  "stakes": "If the robots awaken, they may reveal why the grid failed, but the truth could tear the community apart.",
+  "twist": "The missing face in the photo is the crew's own leader, erased by the robots to protect them.",
+  "ending": "They leave the gift on the dock, and the bay goes dark again, a secret kept for another generation.",
+  "continuation": "Will anyone ever question why the photo was altered?",
+  "tags": [
+   "survival",
+   "robots",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim repair bay, rows of sleeping robots humming faintly, a broken lantern flickering",
+    "camera": "slow push in",
+    "action": "dust motes drift in stale air",
+    "lighting": "cold blue from ceiling panels",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The power grid died while the bay stayed lit.",
+      "hi": "[वाचक] पावर ग्रिड गिर गया जबकि बे में रोशनी बनी रही।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneels beside a robot, her visor reflecting the dim glow",
+    "camera": "locked off",
+    "action": "she lifts a rusted panel",
+    "lighting": "soft amber from her helmet",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "These units have been asleep for twenty‑three years.",
+      "hi": "[मीरा सोलेन] ये यूनिट्स तेईस साल से सो रही हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris holds a faded photograph, the center blank where a face should be",
+    "camera": "slow drift left",
+    "action": "he traces the empty space",
+    "lighting": "focused beam from his wristlamp",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "Someone cut out my sister's smile.",
+      "hi": "[इदरीस वैले] किसी ने मेरी बहन की मुस्कान काट दी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "A small, sealed metal box labeled 'For Kael' tucked under a robot's chassis",
+    "camera": "tight focus",
+    "action": "the lid clicks open",
+    "lighting": "glint of reflected metal",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A gift returned after eighty years.",
+      "hi": "[वाचक] अस्सी साल बाद एक तोहफा वापस आया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael grips the box, eyes wide, the bay lights flickering faster",
+    "camera": "handheld slight shake",
+    "action": "he looks at Mira and Idris",
+    "lighting": "strobe from robot reboot",
+    "weather": "none",
+    "sfx": "alarm",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "If we power them up, they’ll know why the grid died.",
+      "hi": "[केल ऑर्सोवा] अगर हम इन्हें चालू करेंगे, तो उन्हें पता चल जाएगा कि ग्रिड क्यों गिरा।"
+     },
+     {
+      "speaker": "FV-C05",
+      "text": "But they might also know who erased my sister.",
+      "hi": "[केल ऑर्सोवा] पर शायद उन्हें यह भी पता चल जाएगा कि मेरी बहन को किसने मिटाया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira places her hand on a robot’s chest, a soft tone sounds as it awakens",
+    "camera": "slow pull back",
+    "action": "the robot’s eyes light up",
+    "lighting": "warm glow from robot",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C06",
+      "text": "Reboot sequence complete.",
+      "hi": "[लैटिस] रीबूट प्रक्रिया पूरी हो गई।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "I am aware of the missing face.",
+      "hi": "[ओरिन सेवन] मुझे उस गायब चेहरे का पता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the bay doors open to a starless night, the box left on the dock, the robots silent again",
+    "camera": "slow crane up",
+    "action": "the lantern finally goes out",
+    "lighting": "deep black punctuated by distant shore lights",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The power grid died while the bay stayed lit.",
+      "hi": "[वाचक] पावर ग्रिड गिर गया जबकि बे में रोशनी बनी रही।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Midnight Bazaar",
+  "category": "E",
+  "premise": "A broken watch sparks a farewell that becomes a new mission at an orbital night market.",
+  "hook": "The market lit the void for a single hour.",
+  "conflict": "A pilot must choose between a loved one’s safe return and the market’s secret launch.",
+  "stakes": "If she stays, a vanished ship’s coordinates die forever.",
+  "twist": "The watch’s missing gear is a quantum key to the launch.",
+  "ending": "She trades the goodbye for a beacon, and the sky opens.",
+  "continuation": "What will the beacon reveal when the ring spins?",
+  "tags": [
+   "space",
+   "market",
+   "farewell"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Drift Ring Kestrel night market, stalls glowing against star‑spattered black",
+    "camera": "slow dolly left",
+    "action": "crowds drift past floating lanterns",
+    "lighting": "neon amber against deep violet",
+    "weather": "silence",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The market lit the void for a single hour.",
+      "hi": "बाजार ने खाली जगह को एक घंटे के लिए रोशन कर दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova at a stall, holding a cracked watch",
+    "camera": "steady close",
+    "action": "his fingers hover over the broken face",
+    "lighting": "soft stall light",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "It stopped at twelve, same as the launch timer.",
+      "hi": "यह बारह बजे रुक गया, जैसे लॉन्च टाइमर।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen leaning in, eyes bright",
+    "camera": "tight on face",
+    "action": "she watches the watch",
+    "lighting": "warm glow",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Will you stay or will you go?",
+      "hi": "क्या तुम रहोगी या जाओगी?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "A tiny gear glints, hovering in a magnetic field",
+    "camera": "quick pull focus",
+    "action": "",
+    "lighting": "cold spark",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The gear is a key, not a piece.",
+      "hi": "गियर एक कुंजी है, कोई टुकड़ा नहीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael clutching the gear, his hand trembling",
+    "camera": "slow push in",
+    "action": "he looks toward the launch pad",
+    "lighting": "shadowed",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "If I give it up, the launch dies.",
+      "hi": "अगर मैं इसे छोड़ दूँगा, तो लॉन्च नहीं चलेगा।"
+     },
+     {
+      "speaker": "FV-C05",
+      "text": "If I keep it, I lose Mira.",
+      "hi": "अगर मैं इसे रखूँगा, तो मीरा खो दूँगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "The market’s central dome begins to rotate, exposing a hidden docking bay",
+    "camera": "pan right",
+    "action": "lights surge, engines hum",
+    "lighting": "blinding white",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The dome turns, the launch awakens.",
+      "hi": "गुंबद घूमता है, लॉन्च जागता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Kael standing at the edge of the ring, gear in hand, the launch streaking into space behind him",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "star‑filled horizon",
+    "weather": "silence",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The market lit the void for a single hour.",
+      "hi": "बाजार ने खाली जगह को एक घंटे के लिए रोशन कर दिया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
