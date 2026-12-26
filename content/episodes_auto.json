@@ -4570,5 +4570,910 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Moon Mine's Whisper",
+  "category": "E",
+  "premise": "A miner discovers a jar of Earth soil on a quiet moon and returns it after decades, sparking a strange salvation.",
+  "hook": "What does a silent moon keep hidden in its dark?",
+  "conflict": "The mine’s support beams are failing, threatening the crew.",
+  "stakes": "If the tunnel collapses, the moon’s only settlement is lost.",
+  "twist": "The soil reacts with the rock, sealing the breach unexpectedly.",
+  "ending": "The moon’s silence endures, and the jar finds its place among the stars.",
+  "continuation": "What will the next returned gift reveal?",
+  "tags": [
+   "moon",
+   "mine",
+   "soil",
+   "gift"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Dusty lunar surface, a lone mining rig perched on a crater rim",
+    "camera": "slow pan left",
+    "action": "sunlight glints off metal struts",
+    "lighting": "cold pale glare",
+    "weather": "none",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What does a silent moon keep hidden in its dark?",
+      "hi": "एक चुपचाप चाँद अपनी अँधेरी गहराई में क्या छुपा रखता है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holding a sealed glass jar filled with dark Earth soil",
+    "camera": "tight focus",
+    "action": "she turns the jar toward the camera",
+    "lighting": "soft interior light",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a jar of Earth soil buried beneath the ore.",
+      "hi": "मैंने खनिजों के नीचे एक जार में धरती की मिट्टी पाई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris standing beside a cracked tunnel wall, the jar in his hand",
+    "camera": "steady",
+    "action": "he looks up at the ceiling",
+    "lighting": "dim amber glow",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It feels like a gift from home, returned after decades.",
+      "hi": "यह घर से आया एक तोहफ़ा जैसा लगता है, दशकों बाद वापस आया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "The tunnel trembles, dust clouds rising as support beams strain",
+    "camera": "handheld shake",
+    "action": "rocks shift, a beam cracks",
+    "lighting": "stark shadows",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The tunnel trembled; the mine's support beams began to fail.",
+      "hi": "सुरंग हिलने लगी; खदान की सहारा बीमें टूटने लगीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira pressing the jar against the cracked wall",
+    "camera": "tight push in",
+    "action": "soil seeps onto the rock",
+    "lighting": "focused beam",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I will give you the soil, maybe it will calm the rock.",
+      "hi": "मैं तुम्हें मिट्टी दूँगी, शायद यह चट्टान को शांत कर दे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris watching as the rock surface smooths and seals",
+    "camera": "slow pull back",
+    "action": "the fissure closes like breathing flesh",
+    "lighting": "warm glow",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The soil spreads, and the walls seal as if breathing.",
+      "hi": "मिट्टी फैलती है, और दीवारें ऐसे सील हो जाती हैं जैसे सांस ले रही हों।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The quiet moon horizon, the mining rig silhouetted against a violet twilight",
+    "camera": "slow crane up",
+    "action": "a faint light flickers from the jar as it lifts into space",
+    "lighting": "twilight hues",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The moon stays quiet, and the jar returns to the stars.",
+      "hi": "चाँद फिर भी चुप रहता है, और जार सितारों की ओर लौट जाता है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Red Soil Remedy",
+  "category": "O",
+  "premise": "A greenhouse on a red planet survives a mistake involving worn boots.",
+  "hook": "Can a single misstep grow hope on scarlet soil?",
+  "conflict": "A cracked panel threatens to kill the seedlings.",
+  "stakes": "Without food, the settlement will starve.",
+  "twist": "The broken boots create a cooling leak that saves the crops.",
+  "ending": "The colony thrives, remembering the boots that saved them.",
+  "continuation": "What will the survivors plant next?",
+  "tags": [
+   "survival",
+   "greenhouse",
+   "mistake"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "the crimson horizon of a barren planet, a lone greenhouse dome glints",
+    "camera": "slow push in",
+    "action": "dust swirls as the sun rises",
+    "lighting": "harsh orange",
+    "weather": "none",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Can a single misstep grow hope on scarlet soil?",
+      "hi": "क्या एक छोटी सी चूक लाल मिट्टी पर आशा उगा सकती है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "inside the dome, rows of fragile seedlings under dim lights",
+    "camera": "locked off",
+    "action": "a hand steadies a planting tool",
+    "lighting": "soft white",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I planted the seedlings in the dome's last slot, hopeful.",
+      "hi": "मैंने बीजों को गुंबद के आखिरी स्लॉट में लगाया, उम्मीद के साथ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "worn boots resting beside a cracked seal",
+    "camera": "tight focus",
+    "action": "a foot shifts weight",
+    "lighting": "cold blue",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "My boots are cracked, but the seals hold.",
+      "hi": "मेरे जूते फटे हुए हैं, लेकिन सील ठीक हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "boot sole catching a panel edge, tearing it",
+    "camera": "quick cut",
+    "action": "the panel ripples outward",
+    "lighting": "sharp glare",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I slipped, the boots tore the panel.",
+      "hi": "मैं फिसल गई, जूते ने पैनल फाड़ दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "water rushes into the greenhouse, cooling the interior",
+    "camera": "steady pan",
+    "action": "steam rises from vents",
+    "lighting": "misty",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The breach flooded the greenhouse, cooling the overheated vents.",
+      "hi": "फटा हुआ हिस्सा ग्रीनहाउस में पानी भर गया, जिससे गर्म वेंट ठंडे हो गए।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "seedlings gleaming with fresh droplets, roots exposed",
+    "camera": "slow drift",
+    "action": "leaves unfurl",
+    "lighting": "warm amber",
+    "weather": "none",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The water washed the dust, the seedlings thrived.",
+      "hi": "पानी ने धूल धुला दी, बीजों ने बढ़ना शुरू किया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the settlement dome against the red sky, smoke plumes far away",
+    "camera": "slow crane up",
+    "action": "colonists gather near the greenhouse",
+    "lighting": "golden dusk",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the colony breathes, born from a broken pair.",
+      "hi": "अब कॉलोनी सांस ले रही है, टूटे जूते से जन्मी।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Moonlit Key",
+  "category": "F",
+  "premise": "A miner discovers a key with no lock in a quiet moon's mine, and a stranger who turns out to be family appears.",
+  "hook": "What does a silent key unlock in the moon's dark?",
+  "conflict": "The key seems useless, yet the mine collapses as a stranger arrives.",
+  "stakes": "A hidden hatch could save the miner or trap them forever.",
+  "twist": "The stranger is the miner's long‑lost sibling, and the key belongs to a ship they built together.",
+  "ending": "The hatch opens to a vessel bearing the family name, offering a new horizon.",
+  "continuation": "What will they do with the ship beyond the moon?",
+  "tags": [
+   "alien contact",
+   "family",
+   "mystery"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Dust‑laden entrance of a quiet moon mine, shafts disappearing into black rock",
+    "camera": "slow dolly forward",
+    "action": "wind of the tunnel brushes loose grit",
+    "lighting": "dim lantern glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What does a silent key unlock in the moon's dark?",
+      "hi": "एक चुपचाप चाबी चाँद की अंधेरी गुफा में क्या खोलती है?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Rusted mining equipment strewn across a cavern floor",
+    "camera": "static",
+    "action": "metal clanks softly",
+    "lighting": "soft amber from a headlamp",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The mine yawns, empty shafts humming faintly.",
+      "hi": "खदान गहरी खींचती है, खाली गड्ढे धीरे‑धीरे गुनगुनाते हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira's gloved hand holding a small brass key against a stone wall",
+    "camera": "tight pull",
+    "action": "she turns the key over slowly",
+    "lighting": "focused headlamp beam",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a metal key half buried in dust.",
+      "hi": "मीरा ने धूल में आधी दबी धातु की चाबी निकाली।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris's face lit by a flickering torch, eyes on the key",
+    "camera": "locked off",
+    "action": "he presses the key against a seam",
+    "lighting": "cold blue from a distant vent",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It fits nothing, but the wall trembles when I hold it.",
+      "hi": "इदरीस ने कहा, यह किसी चीज़ में नहीं फिट होती, पर जब मैं इसे पकड़ता हूँ तो दीवार कांपती है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "A figure emerges from shadows, visor reflecting the mine's gloom",
+    "camera": "slow pan",
+    "action": "the stranger lifts a gloved hand",
+    "lighting": "silhouette against a faint glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A stranger steps from the tunnel, his eyes familiar.",
+      "hi": "एक अजनबी सुरंग से बाहर आया, उसकी आँखें पहचानने वाली थीं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Kael's face, scarred, eyes widened, voice trembling",
+    "camera": "tight on mouth",
+    "action": "he lowers the visor slowly",
+    "lighting": "warm inner light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "Father, I thought the moon had taken you.",
+      "hi": "केल ने कहा, पिता, मैंने सोचा था चाँद ने आपको ले लिया।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "A hidden hatch yawns open, revealing a sleek ship bearing an etched family crest",
+    "camera": "crane up to the sky",
+    "action": "the vessel's lights flicker alive",
+    "lighting": "soft sunrise over the horizon",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The key opens a hidden hatch, revealing a ship that bears their name.",
+      "hi": "चाबी एक छिपा हुआ दरवाज़ा खोलती है, जिसमें उनका नाम वाला जहाज़ दिखता है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Cloud Garden Gambit",
+  "category": "G",
+  "premise": "A rooftop garden above the clouds hides a time‑bent chess piece.",
+  "hook": "Who moved the pawn when the sky was still falling?",
+  "conflict": "A machine refuses to tell why the piece vanished from history.",
+  "stakes": "If the answer is lost, the garden’s bloom will die forever.",
+  "twist": "The piece was a future self, placed to test curiosity.",
+  "ending": "Mira watches the garden grow, unanswered, and smiles.",
+  "continuation": "What will Idris do when the next piece appears?",
+  "tags": [
+   "time travel",
+   "chess",
+   "garden"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a floating greenhouse perched on a silver platform above endless clouds",
+    "camera": "slow dolly left",
+    "action": "mist curls around solar arches",
+    "lighting": "soft dawn glow",
+    "weather": "quiet wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who moved the pawn when the sky was still falling?",
+      "hi": "कौन ने प्यादा चलाया जब आकाश अभी भी गिर रहा था?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneels beside a marble chess piece half‑buried in soil",
+    "camera": "steady close",
+    "action": "she brushes away clover",
+    "lighting": "golden leaf light",
+    "weather": "still",
+    "sfx": "leaves",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found it where the vines never grew.",
+      "hi": "मैंने उसे वहीं पाया जहाँ बेलें कभी नहीं उगी थीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "the chess piece, a knight, glowing faintly",
+    "camera": "tight push in",
+    "action": "its surface flickers",
+    "lighting": "inner pulse",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A machine once answered everything except why it vanished.",
+      "hi": "एक मशीन ने कभी सबका जवाब दिया, सिवाय इस बात के कि वह क्यों गायब हुई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris stands before an old console embedded in the garden wall",
+    "camera": "pan right",
+    "action": "he taps a holographic key",
+    "lighting": "cold blue",
+    "weather": "wind gusts",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It asks me what I would give to see tomorrow.",
+      "hi": "वह मुझसे पूछती है कि मैं कल देखना चाहूँ तो क्या दूँगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "the console flashes a single question mark",
+    "camera": "static",
+    "action": "the display holds",
+    "lighting": "sharp white",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The machine cannot answer its own mystery.",
+      "hi": "मशीन अपनी ही रहस्य का जवाब नहीं दे सकती।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the garden bursts into bloom as the knight lifts, hovering",
+    "camera": "slow rise",
+    "action": "flowers open in cascade",
+    "lighting": "radiant sunrise",
+    "weather": "gentle breeze",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "When the piece rises, the clouds remember the past.",
+      "hi": "जब टुकड़ा उठता है, तो बादल अतीत को याद करते हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the floating greenhouse glints against endless sky, a lone knight hovering above the treetops",
+    "camera": "steady crane up",
+    "action": "the world stretches below",
+    "lighting": "bright horizon",
+    "weather": "clear",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "And the question remains, unanswered, in the wind.",
+      "hi": "और सवाल वही रहता है, अनुत्तरित, हवा में।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Cold Light of the Missing Face",
+  "category": "M",
+  "premise": "A seed vault beneath Arctic ice hides a secret photograph and a love‑born lie.",
+  "hook": "What secret sleeps beneath the endless white?",
+  "conflict": "A thaw threatens the seeds and a buried truth.",
+  "stakes": "The last heirloom of Earth could be lost forever.",
+  "twist": "The missing face belongs to the liar’s own mother.",
+  "ending": "The vault opens, but the photograph is blank, and the lie lives on.",
+  "continuation": "Will the truth ever surface from the ice?",
+  "tags": [
+   "seed vault",
+   "photograph",
+   "lie"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Arctic ice shelf, a faint glow from a buried vault entrance",
+    "camera": "slow tilt up",
+    "action": "the surface cracks under a sunrise",
+    "lighting": "cold blue",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What secret sleeps beneath the endless white?",
+      "hi": "अंतहीन सफ़ेद के नीचे कौन सा राज छुपा है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling beside the vault door, frost on her gloves",
+    "camera": "steady",
+    "action": "",
+    "lighting": "pale dawn",
+    "weather": "wind",
+    "sfx": "ice",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The seeds are safe, but I need that photo.",
+      "hi": "बीज सुरक्षित हैं, पर मुझे वो फोटो चाहिए।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris holding a worn photograph, one face empty",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "soft interior light",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It’s missing the woman who loved me.",
+      "hi": "उसमें वो औरत नहीं है जो मुझसे प्यार करती थी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "A cracked ice core revealing a frozen data crystal",
+    "camera": "quick pull",
+    "action": "",
+    "lighting": "glint",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The crystal stores the vault’s last key.",
+      "hi": "क्रिस्टल में वॉल्ट की आखिरी चाबी रखी है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira whispering to Idris, eyes fixed on the empty spot",
+    "camera": "locked",
+    "action": "",
+    "lighting": "warm glow",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01",
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I told him she died to keep him safe.",
+      "hi": "मैंने उसे बताया कि वह मर गई, ताकि वह सुरक्षित रहे।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "You saved me, but you stole my mother.",
+      "hi": "तुमने मेरी ज़िन्दगी बचाई, पर मेरी माँ चुरा ली।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris turning the crystal, a hologram of a smiling woman appears",
+    "camera": "slow drift",
+    "action": "",
+    "lighting": "emerald hue",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "She never died; she hid the seeds.",
+      "hi": "वह कभी नहीं मरी; उसने बीज छुपा रखे थे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The vault opens, releasing a cloud of spores into the sunrise",
+    "camera": "crane up",
+    "action": "",
+    "lighting": "golden light",
+    "weather": "clear",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The world breathes again, while the lie remains unseen.",
+      "hi": "दुनिया फिर से सांस ले रही है, पर झूठ अभी भी अनदेखा है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Seed of the Quiet Moon",
+  "category": "H",
+  "premise": "A miner discovers a living seed in a dormant mine and must decide whether to leave it behind.",
+  "hook": "What does a seed mean in a moon's silent mine?",
+  "conflict": "The mine is collapsing, threatening the seed and the miner’s life.",
+  "stakes": "If the seed dies, the moon will remain barren forever.",
+  "twist": "The seed is a dormant AI core that can revive the mine’s systems.",
+  "ending": "The mine blooms into a garden, and the moon breathes anew.",
+  "continuation": "What will the revived mine mean for the settlements beyond?",
+  "tags": [
+   "seed",
+   "moon",
+   "rebellion"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "A cratered moonlit landscape over a yawning mine entrance",
+    "camera": "slow dolly in",
+    "action": "dust swirls as a lone figure approaches",
+    "lighting": "cold silver moonlight",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What does a seed mean in a moon's silent mine?",
+      "hi": "चाँद की खामोश खान में बीज का क्या मतलब है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Inside the dim tunnel, a glint catches Mira's eye",
+    "camera": "steady pan",
+    "action": "she kneels beside a small glowing pod",
+    "lighting": "faint amber from her helmet",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found the seed curled in the dust, alive.",
+      "hi": "मैंने धूल में लिपटा हुआ बीज पाया, वह जीवित था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examines cracked panels as power flickers",
+    "camera": "tight on his hands",
+    "action": "sparks jump from a broken conduit",
+    "lighting": "strobing red alerts",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The mine's power flickered; the wall cracked open.",
+      "hi": "खान की बिजली झपकी, दीवार फट कर खुल गई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's chrome faceplate reflects the seed",
+    "camera": "slow push in",
+    "action": "its servos whir softly",
+    "lighting": "soft green indicator glow",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will guard it. My circuit will not shut.",
+      "hi": "मैं इसकी रक्षा करूँगा। मेरा सर्किट बंद नहीं होगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Rao stands at a control console, eyes on the seed",
+    "camera": "steady",
+    "action": "she taps a key, data streams across screens",
+    "lighting": "cool blue panels",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "Goodbyes are endings, but this one is a seed.",
+      "hi": "विदाई अंत होती है, पर यह एक बीज है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Kael pilots a rescue craft as the tunnel collapses behind him",
+    "camera": "handheld shake",
+    "action": "debris rains down, the seed slips into a vent",
+    "lighting": "flashing warning lights",
+    "weather": "none",
+    "sfx": "alarm",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "When the tunnel collapsed, the seed fell, sprouting light.",
+      "hi": "जब सुरंग ढह गई, बीज गिरा और रोशनी उग आई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The mine opens into a luminous garden under a violet sky",
+    "camera": "slow crane up",
+    "action": "flora spreads, the moon's surface glows",
+    "lighting": "warm golden hues",
+    "weather": "none",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The mine became a garden, and the moon breathed anew.",
+      "hi": "खान एक बगीचा बन गया, और चाँद ने नई साँस ली।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
