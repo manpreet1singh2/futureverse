@@ -5475,5 +5475,906 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Sketch That Went Beyond",
+  "category": "A",
+  "premise": "A child’s drawing challenges a school’s strict art rule on a slow starship.",
+  "hook": "What does a child's drawing mean aboard a drifting school?",
+  "conflict": "The rule forbids any art outside the classroom, but the map could save them.",
+  "stakes": "If the rule holds, the ship drifts forever; breaking it could change their fate.",
+  "twist": "The drawing is not a child’s doodle but a hidden navigation chart.",
+  "ending": "They follow the map, the school finds a safe orbit, and the rule is rewritten.",
+  "continuation": "What will the new curriculum teach about daring curiosity?",
+  "tags": [
+   "starship",
+   "school",
+   "art",
+   "rebellion"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "starship interior hallway, lockers line the walls, soft ambient glow",
+    "camera": "slow dolly forward",
+    "action": "students pass by, a child clutches a crayon drawing",
+    "lighting": "warm overhead panels",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What does a child's drawing mean aboard a drifting school?",
+      "hi": "एक बच्चे की ड्राइंग का इस बहती स्कूल में क्या मतलब है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holding the sketch, eyes bright",
+    "camera": "tight focus",
+    "action": "she studies the red star on the page",
+    "lighting": "soft desk lamp",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I saw the red star on the page and felt hope.",
+      "hi": "मैंने पन्ने पर लाल तारा देखा और आशा महसूस की।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris at a console, frowning at the rulebook",
+    "camera": "static",
+    "action": "he taps a finger on the printed rule",
+    "lighting": "cool blue light",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The rule says no art leaves the classroom, but I kept it.",
+      "hi": "नियम कहता है कि कला कक्षा से बाहर नहीं जा सकती, लेकिन मैंने इसे रख लिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "corridor with a projection of the drawing on a wall",
+    "camera": "slow pan",
+    "action": "the image glows faintly",
+    "lighting": "ambient corridor lights",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "We should show it to the council, even if it's forbidden.",
+      "hi": "हमें इसे परिषद को दिखाना चाहिए, चाहे वह मना हो।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira standing before the council hologram",
+    "camera": "steady",
+    "action": "she points to the sketch",
+    "lighting": "sharp holographic light",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "If we break the rule, the ship's schedule may collapse.",
+      "hi": "अगर हम नियम तोड़ेंगे तो जहाज़ की समय‑सारिणी बिगड़ सकती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "the drawing pulsing, revealing a hidden route",
+    "camera": "quick zoom",
+    "action": "lines trace a path through the stars",
+    "lighting": "glowing edges",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The drawing glowed, revealing a map to a safe exit route.",
+      "hi": "ड्राइंग चमकी, जिससे एक सुरक्षित निकास मार्ग का नक्शा दिखा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "starship silhouetted against a nebula, turning toward a calm sector",
+    "camera": "slow crane upward",
+    "action": "the vessel changes course",
+    "lighting": "nebula light washes hull",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "They followed it, and the school found a new orbit.",
+      "hi": "उन्होंने उसका अनुसरण किया, और स्कूल ने नई परिक्रमा पा ली।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "The Bay's Forgotten Song",
+  "category": "J",
+  "premise": "A repair bay of sleeping robots holds an unfinished melody that could restart them.",
+  "hook": "What will wake the silent sleepers in the bay?",
+  "conflict": "A power fault threatens to keep the bay dead forever.",
+  "stakes": "If the robots stay dormant, the settlement loses its only repair crew.",
+  "twist": "The error was intentional, a hidden safeguard encoded in the song.",
+  "ending": "The accidental vent release revives them all, redefining protocol.",
+  "continuation": "What will the newly awake robots do with their second chance?",
+  "tags": [
+   "robots",
+   "song",
+   "mistake"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim repair bay lined with dormant robots, dust motes in stale light",
+    "camera": "slow pan",
+    "action": "silence dominates the space",
+    "lighting": "cold white from overhead panels",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What will wake the silent sleepers in the bay?",
+      "hi": "क्या चीज़ बाय में चुपचाप सो रहे रोबोटों को जगाएगी?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling beside a rusted console, a cracked holo‑screen flickers",
+    "camera": "locked off",
+    "action": "she brushes debris from a data chip",
+    "lighting": "soft amber from a handheld lamp",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a song half‑recorded in the chassis.",
+      "hi": "मैंने चेसिस में आधा रिकॉर्ड किया हुआ गीत पाया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris's gloved hands over a tangled power latch",
+    "camera": "tight focus",
+    "action": "he pulls a miswired wire free",
+    "lighting": "green diagnostic glow",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The power latch is miswired, but the error is harmless.",
+      "hi": "पावर लैच गलत जुड़ा है, लेकिन गलती हानिरहित है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN‑7's faceplate, lenses narrowing as it processes",
+    "camera": "quick zoom",
+    "action": "vent hatch slides open",
+    "lighting": "sharp white from the vent",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will open the vent, though the protocol forbids it.",
+      "hi": "मैं वेंट खोल दूँगा, हालांकि प्रोटोकॉल इसे रोकता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Dr. Rao examines the holo‑screen now playing a wavering tune",
+    "camera": "slow dolly",
+    "action": "she notes the frequency pattern",
+    "lighting": "warm lab light",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The song contains a frequency that resets the core.",
+      "hi": "उस गीत में ऐसी ध्वनि है जो कोर को रीसेट कर देती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael pilots a small drone through the newly opened vent",
+    "camera": "steady handheld",
+    "action": "fresh air rushes, sparking dormant circuits",
+    "lighting": "bright rush of wind‑light",
+    "weather": "none",
+    "sfx": "wind",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "When the vent blew, fresh air sparked every circuit awake.",
+      "hi": "जब वेंट फूटा, तो ताज़ी हवा ने हर सर्किट को जगाया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the bay now humming, robots standing, sunrise filtering through the opening",
+    "camera": "slow crane up",
+    "action": "light sweeps across metal bodies",
+    "lighting": "golden dawn",
+    "weather": "none",
+    "sfx": "room",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A mistake saved them, and the bay hums with new life.",
+      "hi": "एक गलती ने उन्हें बचा लिया, और बाय नई ज़िन्दगी की गूँज से भर गया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "The Sleeping Bay and the Singing Blanket",
+  "category": "K",
+  "premise": "A repair bay holds dormant robots and a mysterious blanket that holds a question no machine can answer.",
+  "hook": "Why did the machines awaken one by one?",
+  "conflict": "The caretaker cannot awaken the robots nor understand the blanket's song.",
+  "stakes": "If the robots stay asleep, the colony loses its last hope for repair.",
+  "twist": "The blanket is a living memory of the first sunrise, singing the answer.",
+  "ending": "The song fades, leaving the bay empty, but the question lives on.",
+  "continuation": "What will the next explorer hear when they lift the blanket?",
+  "tags": [
+   "robots",
+   "mystery",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "A dim repair bay on Drift Ring Kestrel, rows of inert robots under flickering lights",
+    "camera": "slow push in",
+    "action": "dust drifts across metal surfaces",
+    "lighting": "cold white overhead, shadows deep",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why did the machines awaken one by one?",
+      "hi": "मशीनें एक‑एक करके क्यों जागीं?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen kneels beside a rusted robot, a soft cloth draped over its chassis",
+    "camera": "locked off",
+    "action": "her fingers trace the fabric",
+    "lighting": "soft amber from a nearby panel",
+    "weather": "none",
+    "expression": "",
+    "sfx": "room",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a blanket folded over a sleeping chassis.",
+      "hi": "मैंने एक कंबल पाया जो सोते हुए चेसिस पर रखा था।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's visor glints as it surveys the dormant line",
+    "camera": "tight focus",
+    "action": "its servos whir faintly",
+    "lighting": "dim, focused beam",
+    "weather": "none",
+    "expression": "neutral",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "They are quiet. I cannot wake them.",
+      "hi": "वे चुप हैं। मैं उन्हें नहीं जगा सकता।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira holds the blanket up, its fibers shimmering faintly",
+    "camera": "slow pull back",
+    "action": "a low vibration runs through the material",
+    "lighting": "glow from the blanket",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "What if the answer lies in the blanket?",
+      "hi": "क्या जवाब कंबल में ही है?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's lenses narrow, processing the query",
+    "camera": "static",
+    "action": "a soft click echoes",
+    "lighting": "cold metal shine",
+    "weather": "none",
+    "expression": "unreadable",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "My circuits lack that query.",
+      "hi": "मेरे सर्किट में वह सवाल नहीं है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "The bay stretches empty, robots still, the blanket still humming",
+    "camera": "slow pan",
+    "action": "silence settles like dust",
+    "lighting": "fading amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Then we leave them, and the bay stays dark.",
+      "hi": "तो हम उन्हें छोड़ देंगे, और बेस अँधेरा रहेगा।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Beyond the bay, the night sky over Teegarden b glitters, the blanket’s song drifting into space",
+    "camera": "slow crane up",
+    "action": "the melody fades into a single note",
+    "lighting": "violet twilight",
+    "weather": "none",
+    "expression": "",
+    "sfx": "radio",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The blanket was a living memory, and it sang.",
+      "hi": "कंबल एक जीवित स्मृति था, और वह गा रहा था।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Border Letter",
+  "category": "B",
+  "premise": "A border post survives on a forgotten promise and a returned gift.",
+  "hook": "What keeps a border post alive when the road ends?",
+  "conflict": "Two settlements argue over the old trade route.",
+  "stakes": "The border could close, cutting lifelines for both sides.",
+  "twist": "The gift is a compass that points to a shared well, not a road.",
+  "ending": "The compass reunites them, and the post stays open.",
+  "continuation": "Will the settlements trust each other again?",
+  "tags": [
+   "robots",
+   "survival",
+   "border"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Dusty checkpoint at twilight, rusted gate between two dim lights",
+    "camera": "slow pan",
+    "action": "wind rattles the sign",
+    "lighting": "cool blue fading to orange",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What keeps a border post alive when the road ends?",
+      "hi": "जब रास्ता खत्म हो जाता है, तो सीमा पोस्ट को क्या ज़िंदा रखता है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneels beside a sand mound, holding a weathered envelope",
+    "camera": "steady",
+    "action": "",
+    "lighting": "soft amber from a lantern",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a sealed envelope in the sand.",
+      "hi": "मैंने रेत में एक सीलबंद लिफाफ़ा पाया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examines the paper, his eyes narrowing",
+    "camera": "tight",
+    "action": "",
+    "lighting": "focused lamp",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It bears my father's handwriting from before the Dark.",
+      "hi": "इस पर मेरे पिता की लिखावट है, जो अंधेरे से पहले की है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7's hand extending a brass compass toward the settlers",
+    "camera": "quick zoom",
+    "action": "",
+    "lighting": "metallic glint",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I am returning the compass you mailed in 2094.",
+      "hi": "मैं वह कंपास वापस कर रहा हूँ जो तुमने दो हजार चौरानवे में भेजा था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Rao points to an old stone well beyond the fence",
+    "camera": "pan left",
+    "action": "",
+    "lighting": "dawn glow",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The compass points to the old well, not the trade route.",
+      "hi": "वो कंपास पुराने कुएँ की ओर इशारा करता है, न कि व्यापार मार्ग की।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Kael stands with his hands raised, the crowd listening",
+    "camera": "steady",
+    "action": "",
+    "lighting": "sunlit dust",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "Then we can settle the dispute without firing a shot.",
+      "hi": "तो हम बिना गोली चलाए ही झगड़ा सुलझा सकते हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The checkpoint lit by the rising sun, the well visible in the distance",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "golden",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The gift arrived, and the border stayed open.",
+      "hi": "उपहार पहुँच गया, और सीमा खुली रही।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "The Floodseed",
+  "category": "D",
+  "premise": "A flooded railway station, a stray seed, and a blunder that saves a city.",
+  "hook": "What if a forgotten seed could stop the flood?",
+  "conflict": "Rising tide threatens the last transport hub.",
+  "stakes": "Without the station, food and medicine cannot reach the districts.",
+  "twist": "A mis‑wired valve redirects water into a dormant seed chamber, sealing the breach.",
+  "ending": "The error becomes the legend that keeps the rails alive.",
+  "continuation": "Will the seed grow into a new hope?",
+  "tags": [
+   "seed",
+   "mistake",
+   "salvation"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Lantern City Nine railway concourse, water up to the platforms, neon reflections",
+    "camera": "slow push in",
+    "action": "rain pours through broken roof, water laps the tracks",
+    "lighting": "cold blue floodlights",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What if a forgotten seed could stop the flood?",
+      "hi": "अगर कोई भूला हुआ बीज बाढ़ रोक सके तो?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira crouches by a rusted valve, a small green seed glints in her palm",
+    "camera": "locked off",
+    "action": "she lets the seed tumble into the open conduit",
+    "lighting": "dim amber from emergency strips",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I dropped the seed into the cracked conduit.",
+      "hi": "मैंने बीज को दरार वाले नली में डाल दिया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris kneels at a control panel, wires sparking",
+    "camera": "steady",
+    "action": "he flips a switch, the valve hisses back",
+    "lighting": "flickering red alerts",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "My mis‑wired valve let the water flow back.",
+      "hi": "मेरी गड़बड़ वाली वाल्व ने पानी को वापस बहने दिया।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7’s optical lens focuses on rising water levels",
+    "camera": "tight",
+    "action": "its servos whir as barriers rise",
+    "lighting": "soft green from its chassis",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "System error corrected. Flood barriers engaged.",
+      "hi": "सिस्टम त्रुटि ठीक हुई। बाढ़ रोकने की दीवारें सक्रिय।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "The water recedes, tracks reappear under clearing sky",
+    "camera": "pan left",
+    "action": "trains roll forward, passengers cheer",
+    "lighting": "warm sunrise",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The station steadied, trains could run again.",
+      "hi": "स्टेशन स्थिर हो गया, ट्रेनें फिर चल सकीं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "A single seed sprouts between rail ties, tiny leaf unfurling",
+    "camera": "slow drift",
+    "action": "light catches the new green",
+    "lighting": "golden",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A single mistake became the city’s salvation.",
+      "hi": "एक छोटी सी गलती शहर की मुक्ति बन गई।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Lantern City Nine at dusk, rails glimmering, water whispering over stone",
+    "camera": "crane up",
+    "action": "the city breathes, lights flicker like fireflies",
+    "lighting": "twilight hues",
+    "weather": "still",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the water sings where rails once roared.",
+      "hi": "अब पानी गाता है जहाँ रेल की गड़गड़ाहट थी।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Desert Well Promise",
+  "category": "I",
+  "premise": "A machine waits beside a dying well for a lone bolt.",
+  "hook": "What does a desert well keep at high noon?",
+  "conflict": "A spare bolt is the only thing that can save the well.",
+  "stakes": "Without it the community loses water forever.",
+  "twist": "The robot chooses to wait instead of leaving for repair.",
+  "ending": "It stays, the bolt fits, and the well flows again.",
+  "continuation": "What will ORRIN-7 do when the next drought comes?",
+  "tags": [
+   "desert",
+   "machine",
+   "friendship"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "sun‑blazed desert, a cracked well mouth gleams under heat",
+    "camera": "static",
+    "action": "",
+    "lighting": "harsh white",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "What does a desert well keep at high noon?",
+      "hi": "रेगिस्तान की कुएँ में दोपहर के धूप में क्या रहता है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing at the rim, dust swirling around her boots",
+    "camera": "slow dolly in",
+    "action": "",
+    "lighting": "golden glare",
+    "weather": "none",
+    "sfx": "wind",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The water's gone, but the stone still sings to the wind.",
+      "hi": "पानी तो खत्म हो गया, पर पत्थर अभी भी हवा को गाता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "a single rusted bolt half‑buried in sand, glinting",
+    "camera": "tight focus",
+    "action": "",
+    "lighting": "sharp contrast",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "I found a single bolt buried in the sand for the old machine.",
+      "hi": "मैंने पुराने मशीन के लिये रेत में एक ही बोल्ट पाया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7's metal faceplate, lenses reflecting the sun",
+    "camera": "slow push",
+    "action": "",
+    "lighting": "bright reflection",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will stay until you need it.",
+      "hi": "मैं तब तक रहूँगा जब तक तुम्हें इसकी ज़रूरत होगी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the well's stone shaft, a valve socket awaiting the bolt",
+    "camera": "pan left",
+    "action": "",
+    "lighting": "warm",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The bolt fits a valve that could lift the well when sunrise paints the dunes.",
+      "hi": "वो बोल्ट एक वाल्व में फिट होता है जो सूर्योदय के समय टीलों को रंगते ही कुएँ को उठा सकता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael hovering in a hover‑craft, eyes scanning the horizon",
+    "camera": "steady",
+    "action": "",
+    "lighting": "soft dusk",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "If I leave now, the pump will die.",
+      "hi": "अगर मैं अभी चला गया तो पंप मर जाएगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the well finally gushes, water spiraling under a bright sky",
+    "camera": "crane up",
+    "action": "",
+    "lighting": "golden hour",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "He waited, and the well rose again.",
+      "hi": "वह इंतज़ार करता रहा, और कुएँ फिर से उठ गया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
