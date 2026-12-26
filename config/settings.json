@@ -3,6 +3,7 @@
   "posts_per_24h": 13,
   "allowed_posts_per_24h": [5, 10, 13],
   "cloud_posts_per_24h": 24,
+  "facebook_page_id": "1618967657957793",
   "cloud_story_stock": 48,
   "cloud_backend": "photo",
   "kaggle": {"width": 480, "height": 832, "frames": 81, "steps": 20, "clip_limit_s": 2400, "budget_s": 9000},

@@ -20,19 +20,29 @@ def _version():
 
 
 def page():
-    """(page_id, page_token, name) of the Page linked to IG_USER_ID, or raises ApiError with a plain reason."""
+    """(page_id, page_token, name) of the Page linked to IG_USER_ID, or raises ApiError with a plain reason.
+
+    Tokens made with a chosen set of assets often get an empty /me/accounts list although the Page is granted, so the Page named in
+    settings (facebook_page_id) is asked for directly, and its Page token is taken from it."""
     ig, tok = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
     if not (ig and tok):
         raise ApiError("The Instagram token or account ID is not set", definite=True)
-    d = request("GET", f"{_base()}/me/accounts", headers={"Authorization": f"Bearer {tok}"}, action="facebook pages",
+    auth = {"Authorization": f"Bearer {tok}"}
+    d = request("GET", f"{_base()}/me/accounts", headers=auth, action="facebook pages",
                 params={"fields": "id,name,access_token,instagram_business_account", "limit": 50})[0]
-    pages = d.get("data") or []
-    for p in pages:
+    for p in d.get("data") or []:
         if str((p.get("instagram_business_account") or {}).get("id")) == str(ig) and p.get("access_token"):
             return p["id"], p["access_token"], p.get("name", "")
-    if not pages:
-        raise ApiError("The token cannot see any Facebook Page. Authorise again with pages_show_list, pages_read_engagement and pages_manage_posts", definite=True)
-    raise ApiError("None of the Pages this token can manage is linked to the Instagram account", definite=True)
+    pid = os.environ.get("FB_PAGE_ID") or settings().get("facebook_page_id")
+    if not pid:
+        raise ApiError("No Facebook Page is linked to this token. Authorise again and tick the Page", definite=True)
+    p = request("GET", f"{_base()}/{pid}", headers=auth, action="facebook page",
+                params={"fields": "id,name,access_token,instagram_business_account"})[0]
+    if str((p.get("instagram_business_account") or {}).get("id")) != str(ig):
+        raise ApiError("The Facebook Page in settings is not linked to this Instagram account", definite=True)
+    if not p.get("access_token"):
+        raise ApiError("Facebook gave no Page token. The token needs pages_manage_posts and full control of the Page", definite=True)
+    return p["id"], p["access_token"], p.get("name", "")
 
 
 def post(video, caption):
@@ -69,6 +79,7 @@ def check():
         need = [p for p in ("pages_show_list", "pages_read_engagement", "pages_manage_posts") if p not in have]
         print("Missing:", ", ".join(need) or "nothing")
         pid, _, name = page()
-        print(f"Page found: {name} ({pid}), linked to the Instagram account. Facebook posting is ready.")
+        print(f"Page found: {name} ({pid}), linked to the Instagram account and a Page token was granted.")
+        print("Facebook posting is ready." if not need else "Facebook posting is NOT ready: permissions are missing.")
     except (ApiError, KeyError) as e:
         print(mask(f"Facebook is NOT ready: {e}")[:600])

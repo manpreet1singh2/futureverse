@@ -627,3 +627,24 @@ def test_facebook_finds_the_linked_page_and_never_raises(monkeypatch, tmp_path):
         raise facebook.ApiError("no permission", definite=True)
     monkeypatch.setattr(facebook, "request", refuse)
     assert facebook.cross_post(video, "cap") is False
+
+
+def test_facebook_falls_back_to_the_page_in_settings_when_the_account_list_is_empty(monkeypatch):
+    from futureverse import facebook
+    monkeypatch.setenv("IG_USER_ID", "111"); monkeypatch.setenv("IG_ACCESS_TOKEN", "tok")
+
+    def fake(method, url, **kw):
+        if url.endswith("/me/accounts"):
+            return {"data": []}, 200, {}
+        return {"id": "1618967657957793", "name": "FV", "access_token": "ptok", "instagram_business_account": {"id": "111"}}, 200, {}
+    monkeypatch.setattr(facebook, "request", fake)
+    assert facebook.page() == ("1618967657957793", "ptok", "FV")
+
+    def other(method, url, **kw):
+        if url.endswith("/me/accounts"):
+            return {"data": []}, 200, {}
+        return {"id": "1", "name": "X", "access_token": "p", "instagram_business_account": {"id": "999"}}, 200, {}
+    monkeypatch.setattr(facebook, "request", other)
+    import pytest
+    with pytest.raises(facebook.ApiError):
+        facebook.page()
