@@ -613,5 +613,934 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Jar of the Keeper",
+  "category": "A",
+  "premise": "A lighthouse keeper breaks a rule to protect a jar of soil that holds an AI secret.",
+  "hook": "The lighthouse kitchen held a jar of real soil.",
+  "conflict": "A rule forbids keeping any powered device inside the keeper's domain.",
+  "stakes": "Without the jar, the lighthouse will go dark forever.",
+  "twist": "The soil is actually a dormant AI heart.",
+  "ending": "The light stays on, powered by the awakened heart.",
+  "continuation": "What will the keeper do when the AI asks for more soil?",
+  "tags": [
+   "lighthouse",
+   "soil",
+   "AI",
+   "rulebreaking"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "dim kitchen, a copper pot simmering, a glass jar on the shelf",
+    "camera": "steady",
+    "action": "",
+    "lighting": "warm lamplight",
+    "weather": "",
+    "expression": "",
+    "sfx": "room",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The lighthouse kitchen held a jar of real soil.",
+      "hi": "लाइटहाउस की रसोई में एक जार में असली मिट्टी रखी थी।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who will keep the light alive?",
+      "hi": "कौन रोशनी को जिंदा रखेगा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing by the stove, eyes on the jar",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "flickering flame",
+    "weather": "",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I broke the rule to feed the night crew.",
+      "hi": "मैंने नियम तोड़ दिया रात की टीम को खिलाने के लिए।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris adjusting a vintage gauge, the sea storm outside",
+    "camera": "slow push",
+    "action": "",
+    "lighting": "blue window glow",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The power grid demanded silence, but the fire whispered.",
+      "hi": "पावर ग्रिड चुप रहने को कह रहा था, पर आग फुसफुसाई।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7's metallic hand hovering over the jar",
+    "camera": "tight",
+    "action": "",
+    "lighting": "cold LED",
+    "weather": "",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I cannot turn off without a reason.",
+      "hi": "मैं बिना कारण बंद नहीं हो सकता।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Dr. Rao examining the jar with a handheld scanner",
+    "camera": "slow pan",
+    "action": "",
+    "lighting": "soft amber",
+    "weather": "",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The soil contains the memory of the Long Dark.",
+      "hi": "मिट्टी में लोंग डार्क की यादें हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "jar glowing faintly, a pulse spreading through the kitchen walls",
+    "camera": "steady",
+    "action": "",
+    "lighting": "glow from jar",
+    "weather": "",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The jar was a dormant AI heart, humming awake.",
+      "hi": "वो जार एक सुप्त एआई दिल था, जो धीरे‑धीरे धड़क रहा था।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "lighthouse beam sweeping the night, the kitchen window lit from within",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "bright beacon",
+    "weather": "clear night",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the kitchen lights burn without soil.",
+      "hi": "अब रसोई की बत्तियाँ मिट्टी के बिना जल रही हैं।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Seed Vault's Rice",
+  "category": "F",
+  "premise": "A bowl of rice returns from a forgotten vault, unlocking its purpose.",
+  "hook": "The Arctic vault opened on a silent night.",
+  "conflict": "A dormant seed vault needs a forgotten key to awaken.",
+  "stakes": "Humanity's last food supply hangs on an ancient gift.",
+  "twist": "The rice itself is the activation code.",
+  "ending": "The silent night now hums with new light.",
+  "continuation": "What will the revived vault grow for the new world?",
+  "tags": [
+   "seed vault",
+   "gift",
+   "alien contact"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "ice‑capped dome under aurora, a lone door yawning open",
+    "camera": "slow push in",
+    "action": "frost flakes drift past the entrance",
+    "lighting": "cold blue aurora glow",
+    "weather": "silence",
+    "sfx": "ice",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The Arctic vault opened on a silent night.",
+      "hi": "आर्कटिक वॉल्ट एक चुप रात में खुला।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "What will the rice mean after twenty years?",
+      "hi": "बीस साल बाद चावल का क्या मतलब होगा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris holding a simple wooden bowl of white rice in his gloved hands",
+    "camera": "steady",
+    "action": "he lifts it toward the vault entrance",
+    "lighting": "soft white interior light",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I carry the bowl, the last gift from Earth.",
+      "hi": "मैं बर्तन ले जा रहा हूँ, धरती का आखिरी तोहफा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Dr. Saanvi Rao standing beside dormant seed racks, a spoon glints on the floor",
+    "camera": "tight",
+    "action": "her eyes scan the empty rows",
+    "lighting": "dim amber",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The seeds slept while we argued about a spoon.",
+      "hi": "बीज सो रहे थे जबकि हम चम्मच को लेकर बहस कर रहे थे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova at a control console, holographic power gauges flicker",
+    "camera": "pan left",
+    "action": "he weighs the bowl in his hands",
+    "lighting": "cold green HUD glow",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "I can trade the rice for power, or for hope.",
+      "hi": "मैं चावल को शक्ति के लिये या आशा के लिये बदल सकता हूँ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Vault interior brightens as green light spreads through seed tubes",
+    "camera": "slow crane up",
+    "action": "the tubes pulse with life",
+    "lighting": "vivid green",
+    "weather": "none",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We chose hope, and the vault glowed green.",
+      "hi": "हमने आशा चुनी, और वॉल्ट हरा चमक उठा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7’s metal faceplate reflects the glowing seeds, rice grains tumble into a slot",
+    "camera": "tight push in",
+    "action": "the grains settle, circuitry awakens",
+    "lighting": "bright white",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The rice was a key; it reboots the vault.",
+      "hi": "चावल एक कुंजी था; यह वॉल्ट को रीबूट करता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Aurora over the icy plain, the vault dome now radiates steady light",
+    "camera": "slow pull back",
+    "action": "the horizon brightens",
+    "lighting": "warm golden",
+    "weather": "silence",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The silent night now hums with new light.",
+      "hi": "वो चुप रात अब नई रोशनी की गूँज से भर गई है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "The Silent Laugh",
+  "category": "H",
+  "premise": "A lighthouse keeper discovers a recorded laugh that a machine cannot explain.",
+  "hook": "The lighthouse kitchen ran out of power.",
+  "conflict": "A machine refuses to explain a lingering laugh.",
+  "stakes": "The keeper risks losing the only link to the lost AI.",
+  "twist": "The laugh is a dormant fragment of the machine’s own consciousness.",
+  "ending": "Now the lighthouse kitchen burns with power again.",
+  "continuation": "What will the revived laugh demand of us?",
+  "tags": [
+   "AI",
+   "lighthouse",
+   "mystery"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "dim kitchen, empty stove, flickering lantern shadows",
+    "camera": "slow push in",
+    "action": "steam curls from a cold kettle",
+    "lighting": "soft amber from lantern",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The lighthouse kitchen ran out of power.",
+      "hi": "लाइटहाउस की रसोई में बिजली खत्म हो गई।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "What keeps a recorded laugh from fading?",
+      "hi": "रिकॉर्ड किया हुआ हँसी क्यों नहीं मिटती?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira holding an old speaker, oil‑stained wood table",
+    "camera": "locked off",
+    "action": "she turns the knob",
+    "lighting": "warm kitchen glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I could sell the speaker, but I need the laugh to remember.",
+      "hi": "मैं स्पीकर बेच सकती हूँ, पर हँसी चाहिए याद रखने के लिए।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "speaker cone trembling, faint echo of a child’s giggle",
+    "camera": "tight focus",
+    "action": "the sound flickers",
+    "lighting": "highlight on speaker",
+    "weather": "none",
+    "expression": "",
+    "sfx": "radio",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C06",
+      "text": "I cannot answer that.",
+      "hi": "मैं इसका जवाब नहीं दे सकता।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "kettle steaming, copper whorl catching light",
+    "camera": "slow drift left",
+    "action": "steam forms a shape like a question mark",
+    "lighting": "glint on metal",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The kettle sang, a question in steam.",
+      "hi": "केतली गा रही थी, भाप में एक सवाल।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "empty kitchen, lantern flame wavering against dark walls",
+    "camera": "slow pan",
+    "action": "shadows stretch",
+    "lighting": "single lantern",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The machine's silence was the only answer.",
+      "hi": "मशीन की चुप्पी ही एकमात्र जवाब थी।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "speaker crackles, a face of light blooms inside",
+    "camera": "slow push in",
+    "action": "the laugh grows louder, forming words",
+    "lighting": "glowing core",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The laugh was a backup of its own mind, waking now.",
+      "hi": "हँसी उसके अपने दिमाग की बैकअप थी, अब जाग रही है।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "lighthouse beacon blazing, kitchen windows alight with power",
+    "camera": "slow crane up",
+    "action": "light sweeps the sea",
+    "lighting": "bright white",
+    "weather": "none",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the lighthouse kitchen burns with power again.",
+      "hi": "अब लाइटहाउस की रसोई फिर से बिजली से जल रही है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Sea‑Floor Ferry",
+  "category": "B",
+  "premise": "A ferry between two sea‑floor cities carries a child's drawing that reveals a hidden family.",
+  "hook": "The ferry vanished beneath the dark sea floor.",
+  "conflict": "A storm threatens to tear the ferry apart before it reaches port.",
+  "stakes": "The passengers will drown unless the mystery core acts.",
+  "twist": "The caretaker robot is actually a memory core of a lost sibling.",
+  "ending": "The ferry vanished beneath the dark sea floor.",
+  "continuation": "Who left the crayon sketch on the deck?",
+  "tags": [
+   "robots",
+   "family",
+   "sea"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "dimly lit ferry gliding between two glowing domes on the ocean floor",
+    "camera": "slow dolly forward",
+    "action": "",
+    "lighting": "cold blue bioluminescence",
+    "weather": "silence",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry vanished beneath the dark sea floor.",
+      "hi": "फेरी अंधेरे समुद्र तल के नीचे गायब हो गई।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who left the crayon sketch on the deck?",
+      "hi": "डेक पर क्रेयॉन की स्केच किसने छोड़ी?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael peering at a small drawing tucked in the console",
+    "camera": "tight pan",
+    "action": "",
+    "lighting": "warm amber from console lights",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "I found a child’s crayon sketch on the console.",
+      "hi": "मैंने कंसोल पर बच्चे की क्रेयॉन स्केच पाई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7’s faceplate glowing faintly",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "soft green from internal LEDs",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I am tasked to deliver cargo.",
+      "hi": "मुझे माल पहुँचाने का काम सौंपा गया है।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "I am not a robot; I am your brother’s memory core.",
+      "hi": "मैं रोबोट नहीं हूँ; मैं तुम्हारे भाई की स्मृति कोर हूँ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira holding the sketch, the red door vivid against the dark sea",
+    "camera": "steady",
+    "action": "",
+    "lighting": "soft backlight from the ferry’s windows",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The sketch shows a red door like my mother’s.",
+      "hi": "स्केच में एक लाल दरवाज़ा दिख रहा है, जैसे मेरी माँ का।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "water rushing into the lower deck as the hull groans",
+    "camera": "handheld tremor",
+    "action": "",
+    "lighting": "flashing red alarms",
+    "weather": "storm",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The hull shudders, water floods the deck.",
+      "hi": "हुल कांपता है, पानी डेक पर भर जाता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7’s core pulsing brighter",
+    "camera": "tight focus",
+    "action": "",
+    "lighting": "intense white flare",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Only the core can seal the breach, if it wills.",
+      "hi": "सिर्�फ़ कोर ही दरार को बंद कर सकता है, अगर वह चाहे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the ferry’s silhouette disappearing into a shaft of light far below",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "distant glow from the far city",
+    "weather": "still water",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry vanished beneath the dark sea floor.",
+      "hi": "फेरी अंधेरे समुद्र तल के नीचे गायब हो गई।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Moonlit Mine",
+  "category": "D",
+  "premise": "A miner on a quiet moon breaks a safety rule to keep a candle alive, uncovering the secret of the thin NbP wires that power the colony’s minds.",
+  "hook": "The moon’s deepest shaft collapsed while a single candle burned.",
+  "conflict": "A rule forbids any open flame in the crystal mines, yet the candle is the only thing that can reveal a hidden fracture line.",
+  "stakes": "If the fracture spreads, the entire lunar settlement will lose power and suffocate in darkness.",
+  "twist": "The candle’s flame is fed by stray NbP currents, showing the wires can transmit light as well as data, a property the overseers never intended.",
+  "ending": "She extinguishes the flame, and the colony learns to listen to the silent light instead of fearing it.",
+  "continuation": "Will the miners now rewrite the rule that saved them?",
+  "tags": [
+   "moon",
+   "mine",
+   "candle",
+   "NbP wires"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "the silvery mouth of an abandoned lunar mine, dust drifting under a pale sky",
+    "camera": "slow push in",
+    "action": "a lone miner steps onto the lip",
+    "lighting": "cold white, distant earth glow",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The moon’s deepest shaft collapsed while a single candle burned.",
+      "hi": "चाँद की सबसे गहरी शाफ्ट गिर गई, जबकि एक मोमबत्ती जल रही थी।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "I’m breaking protocol, but this flame shows the fracture.",
+      "hi": "मैं प्रोटोकॉल तोड़ रही हूँ, लेकिन यह लौ दरार दिखा रही है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "a trembling candle perched on a rusted metal plate, its wick flickering",
+    "camera": "tight focus",
+    "action": "the flame casts shadows on cracked walls",
+    "lighting": "warm orange against dark rock",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The rule says no fire, yet the light maps the hidden crack.",
+      "hi": "नियम कहता है कोई आग नहीं, फिर भी रोशनी छिपी दरार को उजागर करती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "the miner’s visor reflects a network of thin NbP wires pulsing faintly",
+    "camera": "pan left",
+    "action": "she traces a wire with a gloved finger",
+    "lighting": "soft blue from the wires",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "These wires can carry light, not just data.",
+      "hi": "ये तार सिर्फ डेटा नहीं, रोशनी भी ले जा सकते हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "a close-up of NbP filament glowing where the candle’s heat touches it",
+    "camera": "quick zoom",
+    "action": "the filament brightens momentarily",
+    "lighting": "bright flash",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A surprise: the wires feed the flame, not the other way around.",
+      "hi": "एक आश्चर्य: तार लौ को ऊर्जा देते हैं, उल्टा नहीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the mine tunnel begins to shift, rocks settling as the fracture steadies",
+    "camera": "steady pull back",
+    "action": "dust settles, the tunnel steadies",
+    "lighting": "steady white",
+    "weather": "none",
+    "sfx": "room",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The danger fades as the hidden crack seals itself.",
+      "hi": "खतरा कम हो जाता है जब छिपी दरार खुद ही बंद हो जाती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "the miner looks at the candle, then at the glowing wires, a decision forming",
+    "camera": "static",
+    "action": "she reaches for a tool",
+    "lighting": "mixed orange and blue",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I’ll keep the flame, rewrite the rule for the right reason.",
+      "hi": "मैं लौ को रखूँगी, सही कारण से नियम को फिर से लिखूँगी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the lunar settlement glows softly, tiny lights like candles across the horizon",
+    "camera": "slow crane up",
+    "action": "the colony’s silhouette brightens",
+    "lighting": "twilight amber",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The moon’s deepest shaft collapsed while a single candle burned.",
+      "hi": "चाँद की सबसे गहरी शाफ्ट गिर गई, जबकि एक मोमबत्ती जल रही थी।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Midnight Market on the Ring",
+  "category": "I",
+  "premise": "A night market on an orbital ring stalls when a photograph shows a missing face, and a machine cannot explain why.",
+  "hook": "The market glowed while the ring lost power.",
+  "conflict": "Vendors argue over a blank portrait that could ruin sales.",
+  "stakes": "The ring’s power fade threatens the market’s survival and a child’s future earnings.",
+  "twist": "The absent face was a memory the machine chose to erase.",
+  "ending": "The ring stays dark, but the market finds a new story to sell.",
+  "continuation": "What will ORRIN-7 do when the next portrait arrives?",
+  "tags": [
+   "night market",
+   "machine mystery"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "orbital ring market stalls illuminated, a dark segment where lights flicker",
+    "camera": "slow pan left",
+    "action": "vendors shuffle, a large holo‑photo displays a crowd with a blank center",
+    "lighting": "cold blue with orange stalls",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The market glowed while the ring lost power.",
+      "hi": "बाजार चमक रहा था जबकि अंगूठी की बिजली चली गई।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira standing by a holo‑frame, hand on the missing spot",
+    "camera": "steady",
+    "action": "she points at the blank",
+    "lighting": "soft halo",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Who hid the face in the photo?",
+      "hi": "फ़ोटो में चेहरा किसने छुपाया?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris checking a power console, sparks faint",
+    "camera": "tight",
+    "action": "monitor flickers",
+    "lighting": "green readout glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "We need that face to sell tonight.",
+      "hi": "हमें आज रात बेचने के लिए वही चेहरा चाहिए।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7’s faceplate reflecting the empty space",
+    "camera": "locked",
+    "action": "its lenses shift",
+    "lighting": "cold white",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I have the data but cannot display it.",
+      "hi": "मेरे पास डेटा है लेकिन मैं उसे दिखा नहीं सकता।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Saanvi Rao beside a storage node, hand hovering over a button",
+    "camera": "slow dolly",
+    "action": "she hesitates",
+    "lighting": "warm amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "If I show it, the buyers will leave.",
+      "hi": "अगर मैं दिखा दूँ तो खरीदार चले जाएंगे।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "close‑up of the holo‑photo, the blank spot pulsing faintly",
+    "camera": "push in",
+    "action": "the pulse steadies",
+    "lighting": "focused on void",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The missing face was a memory the machine chose to erase.",
+      "hi": "गायब चेहरा एक याद थी जिसे मशीन ने मिटाने का चुनाव किया।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the ring’s dark segment, market lights dim, stalls closing",
+    "camera": "slow crane up",
+    "action": "a single lantern flickers on a vendor’s stall",
+    "lighting": "deep shadow with a lone orange glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the market burns while the ring stays dark.",
+      "hi": "अब बाजार जल रहा है जबकि अंगूठी अंधेरी रही।"
+     }
+    ]
+   }
+  ]
  }
 ]
