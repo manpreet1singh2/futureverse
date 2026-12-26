@@ -6,7 +6,7 @@ Nobody reads a story before it is posted. These services are free only while bil
 """
 import json, os, random, re, sys, time
 from collections import Counter
-from . import stories
+from . import stories, trends
 from .config import ROOT, settings
 from .net import request
 from .security import mask
@@ -89,7 +89,7 @@ def spark():
     return f"Build it around: {random.choice(PLACES)}; {random.choice(THINGS)}; {random.choice(TURNS)}."
 
 
-def story_prompt(category, problems, existing):
+def story_prompt(category, problems, existing, trend=None):
     """English only. The Hindi is a separate, careful step: asking for both at once gave broken Hindi."""
     u, cast = stories.universe(), stories.characters()
     example = json.loads(json.dumps(existing[0]))
@@ -101,7 +101,12 @@ def story_prompt(category, problems, existing):
         f"World: {u['history']}", "Places: " + "; ".join(u["locations"]),
         "Cast (use these IDs; characters without a look can only speak): " + json.dumps({k: [c["name"], c["role"], c["personality"], "has a look" if c["face_lock"] else "voice only"] for k, c in cast.items()}),
         f"Write one new episode in category {category} ({stories.CATEGORIES[category]}). {spark()}",
-        "Rules: 7 scenes, one or two lines each. 60 to 95 spoken words in total. First line at most 12 words and it raises a question. One clear conflict, one real surprise, an ending that stands alone.",
+        (f"Today's trending idea, to use only as a spark: \"{trend}\". Invent a fictional future consequence of it. Never name real people, brands or products, and never state it as fact.") if trend else "",
+        "Rules: 7 scenes, one or two lines each. 55 to 80 spoken words in total (short films are watched to the end more often). One clear conflict, one real surprise, an ending that stands alone.",
+        "Make it impossible to scroll past. Line 1 is the hook: at most 9 words, a shocking concrete fact, a danger, or a direct question about something specific. "
+        "Strong: 'The last human just stopped answering.' Weak and forbidden: vague poetic questions such as 'What keeps a border post alive?' or openings that start 'What if', 'What does', 'Imagine'. "
+        "Open one question in scene 1 that is answered only in the last scene. Every scene raises the stakes. The twist lands in scene 6. "
+        "The very last line must echo or flip the first line, so the film loops and people watch it again. Include one dilemma or one line a viewer would want to send to a friend.",
         "The narrator (FV-C00) describes; every other character speaks in the first person, as real dialogue, never describing their own actions. Short spoken sentences. No jargon.",
         "Fiction only: never state an invented fact as real science. No real people, brands, films or existing characters. At most 3 scenes list a character in 'characters'.",
         "Most episodes are small human stories that do NOT mention LATTICE, relics or the Mirror. Do not use these words in the title: " + ", ".join(w for w, _ in common) + ".",
@@ -168,6 +173,8 @@ def problems_with(story, existing):
     if errs:
         return errs
     story["hook"] = story["scenes"][0]["lines"][0]["text"]
+    if stories.weak_hook(story["hook"]):
+        return [f"weak opening line (a hook must be short, about 9 words, and must not start 'What if', 'What does', 'Why do', 'How do', 'Have you ever' or 'Imagine'): {story['hook']}"]
     if any(story["title"].lower() == e["title"].lower() for e in existing):
         return ["title already used"]
     if any(story["hook"] in e["hook"] or e["hook"] in story["hook"] for e in existing):
@@ -211,14 +218,16 @@ def write(count):
     for _ in range(count):
         seen = Counter(e["category"] for e in existing[-15:])
         category = min(stories.CATEGORIES, key=lambda c: (seen[c], sum(e["category"] == c for e in existing)))
-        errs = []
+        errs, trend = [], trends.pick()
+        if trend:
+            print(f"Trending idea for this story: {trend}")
         for attempt in range(4):
             live = [r for r in routes if r not in dead]
             if not live:
                 break
             provider, model = live[0] if attempt < 3 or len(live) == 1 else live[1]   # three tries on the best model, then the next one
             try:
-                story = tidy(ask(provider, model, story_prompt(category, [e for e in errs if "did not answer" not in e], existing)))
+                story = tidy(ask(provider, model, story_prompt(category, [e for e in errs if "did not answer" not in e], existing, trend)))
                 PAUSE(GAP[provider])
                 if isinstance(story, dict):
                     story["category"] = category

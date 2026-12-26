@@ -71,7 +71,7 @@ def plan(now=None):
     used, total = instagram.limit()
     if used >= total:
         return None, "Instagram's own publishing limit is reached"
-    for e in all_episodes():
+    for e in reversed(all_episodes()):                      # newest first: stories written from today's trend go out while it is still trending
         if not any(e["hook"] in c for _, c in posts):
             return e, None
     return None, "Every written episode is already on the account"

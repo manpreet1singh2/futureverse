@@ -199,9 +199,9 @@ def cloud_env(mp, posts, limit=(0, 50)):
 def test_cloud_posts_the_next_unposted_episode_and_never_repeats(monkeypatch):
     now = time.time()
     c = cloud_env(monkeypatch, [])
-    assert c.plan(now)[0]["title"] == SEEDS[0]["title"]
-    c = cloud_env(monkeypatch, [(now - 9000, stories.caption(SEEDS[0])), (now - 20000, stories.caption(SEEDS[2]))])
-    assert c.plan(now)[0]["title"] == SEEDS[1]["title"]
+    assert c.plan(now)[0]["title"] == SEEDS[-1]["title"]                       # newest first
+    c = cloud_env(monkeypatch, [(now - 9000, stories.caption(SEEDS[-1])), (now - 20000, stories.caption(SEEDS[-3]))])
+    assert c.plan(now)[0]["title"] == SEEDS[-2]["title"]
     c = cloud_env(monkeypatch, [(now - 9000 - i * 7200, stories.caption(s)) for i, s in enumerate(SEEDS)])
     assert c.plan(now) == (None, "Every written episode is already on the account")
 
@@ -218,10 +218,10 @@ def test_cloud_respects_switch_spacing_and_limits(monkeypatch):
 
 def test_cloud_hourly_pace_and_when_the_chain_stops(monkeypatch):
     now = time.time()
-    c = cloud_env(monkeypatch, [(now - 1200, stories.caption(SEEDS[0]))])
+    c = cloud_env(monkeypatch, [(now - 1200, stories.caption(SEEDS[-1]))])
     assert 2000 < c.wait_seconds(now) < 2200 and "Too soon" in c.plan(now)[1]      # an hour apart, started five minutes early
-    c = cloud_env(monkeypatch, [(now - 3350, stories.caption(SEEDS[0]))])
-    assert c.wait_seconds(now) == 60 and c.plan(now)[0]["title"] == SEEDS[1]["title"]
+    c = cloud_env(monkeypatch, [(now - 3350, stories.caption(SEEDS[-1]))])
+    assert c.wait_seconds(now) == 60 and c.plan(now)[0]["title"] == SEEDS[-2]["title"]
     c = cloud_env(monkeypatch, [(now - 99999 - i, stories.caption(s)) for i, s in enumerate(SEEDS)])
     assert c.wait_seconds(now) == 0                                                # nothing left: the chain ends
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "off"); assert c.wait_seconds(now) == 0
@@ -234,8 +234,10 @@ def test_cloud_planning_needs_no_installed_packages():
             "from futureverse import cloud, instagram\n"
             "cloud.account_posts = lambda: []; instagram.limit = lambda: (0, 50)\n"
             "print(cloud.plan()[0]['title'], cloud.wait_seconds())")
+    auto = ROOT / "content/episodes_auto.json"
+    newest = (json.loads(auto.read_text()) if auto.exists() else SEEDS)[-1]          # the subprocess reads the real files, newest first
     out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, cwd=ROOT)
-    assert out.returncode == 0 and SEEDS[0]["title"] in out.stdout, out.stderr[-400:]
+    assert out.returncode == 0 and newest["title"] in out.stdout, out.stderr[-400:]
 
 
 # ---- cloud story writer (free AI services, only with a key in the repository secrets)
@@ -544,3 +546,42 @@ def test_a_real_refusal_is_not_tried_again(monkeypatch, private_home):
     with pytest.raises(ApiError):
         instagram.deliver(f, "c")
     assert made == ["box1"] and slept == []
+
+
+def test_trends_keep_safe_tech_ideas_and_survive_a_dead_source(monkeypatch):
+    from futureverse import trends
+    from futureverse.net import ApiError
+    hn = {"hits": [{"title": "Show HN: A solar-powered robot that waters the desert"}, {"title": "Court sues company over crash"},
+                   {"title": "New battery lasts ten years - Example Site"}, {"title": "My cat photos"}]}
+    rss = b"<rss><channel><item><title>IPL final score</title></item><item><title>ISRO moon rocket launch</title></item></channel></rss>"
+
+    def fake(method, url, **kw):
+        if "algolia" in url:
+            return hn, 200, {}
+        return rss, 200, {}
+    monkeypatch.setattr(trends, "request", fake)
+    got = trends.topics()
+    assert "A solar-powered robot that waters the desert" in got and "New battery lasts ten years" in got
+    assert "ISRO moon rocket launch" in got
+    assert not any("sues" in t or "crash" in t.lower() or "IPL" in t for t in got)
+
+    def dead(method, url, **kw):
+        raise ApiError("down")
+    monkeypatch.setattr(trends, "request", dead)
+    assert trends.topics() == [] and trends.pick() is None
+
+
+def test_weak_hooks_are_refused_and_the_caption_asks_for_a_send():
+    from futureverse import stories
+    assert stories.weak_hook("What keeps a border post alive when the road ends?")
+    assert stories.weak_hook("Imagine a ship that never lands")
+    assert stories.weak_hook("one two three four five six seven eight nine ten eleven twelve thirteen")
+    assert not stories.weak_hook("The last human just stopped answering.")
+    cap = stories.caption({"title": "T", "hook": "The last human just stopped answering.", "premise": "P", "tags": ["a b", "c", "d"]})
+    assert cap.startswith("The last human just stopped answering.") and "Send this" in cap or "Tell me below" in cap
+    assert cap.count("#") <= 5 and "made with AI" in cap
+
+
+def test_trend_hosts_are_on_the_free_list():
+    from futureverse import costguard
+    assert "hn.algolia.com" in costguard.FREE_HOSTS and "trends.google.com" in costguard.FREE_HOSTS

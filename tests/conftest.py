@@ -18,3 +18,10 @@ def only_the_hand_written_episodes(monkeypatch):
     base = lambda: json.loads((ROOT / "content/episodes.json").read_text())
     monkeypatch.setattr(cloud, "all_episodes", base)
     monkeypatch.setattr(stories, "all_episodes", base)
+
+
+@pytest.fixture(autouse=True)
+def no_live_trends(monkeypatch):
+    """Tests never reach the network for trending topics."""
+    from futureverse import trends
+    monkeypatch.setattr(trends, "pick", lambda: None)

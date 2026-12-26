@@ -131,9 +131,20 @@ def llm_prompt(category, problems=(), made=None):
         ("Your last attempt was rejected: " + "; ".join(problems)) if problems else ""])
 
 
+WEAK_HOOK = re.compile(r"^\W*(what (if|does|keeps|is|would)|why do|how do|have you ever|imagine)\b", re.I)
+SEND = ["Send this to someone who still believes in the future.", "Would you have made the same choice? Tell me below.", "Send this to a friend who loves sci-fi."]
+
+
+def weak_hook(hook):
+    """A hook must stop the scroll in three seconds: short, and not one of the vague openers that lose viewers."""
+    return len(hook.split()) > 12 or bool(WEAK_HOOK.search(hook))
+
+
 def caption(story):
-    tags = ["#FUTUREVERSE", "#SciFi", "#ShortFilm"] + ["#" + "".join(w.capitalize() for w in re.findall(r"\w+", t)) for t in story["tags"][:3]]
-    return f"{story['hook']}\n\n{story['premise']}\n\nA fictional story made with AI.\n\n{' '.join(tags)}"
+    """The hook stays first (the account is checked for it). Instagram's ranking rewards sends most, so the caption asks for one. Five tags at most."""
+    tags = ["#FUTUREVERSE", "#SciFi", "#ShortFilm"] + ["#" + "".join(w.capitalize() for w in re.findall(r"\w+", t)) for t in story["tags"][:2]]
+    ask = SEND[sum(map(ord, story["title"])) % len(SEND)]
+    return f"{story['hook']}\n\n{story['premise']}\n\n{ask}\n\nA fictional story made with AI.\n\n{' '.join(tags)}"
 
 
 def create(category=None, weights=None, is_test=False, min_novelty=0.45):
