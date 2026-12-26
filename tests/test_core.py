@@ -574,6 +574,7 @@ def test_trends_keep_safe_tech_ideas_and_survive_a_dead_source(monkeypatch):
 def test_weak_hooks_are_refused_and_the_caption_asks_for_a_send():
     from futureverse import stories
     assert stories.weak_hook("What keeps a border post alive when the road ends?")
+    assert stories.weak_hook("Why did the mountain radio shut down?") and stories.weak_hook("Who kept the mine's secret for a century?")
     assert stories.weak_hook("Imagine a ship that never lands")
     assert stories.weak_hook("one two three four five six seven eight nine ten eleven twelve thirteen")
     assert not stories.weak_hook("The last human just stopped answering.")
@@ -585,3 +586,19 @@ def test_weak_hooks_are_refused_and_the_caption_asks_for_a_send():
 def test_trend_hosts_are_on_the_free_list():
     from futureverse import costguard
     assert "hn.algolia.com" in costguard.FREE_HOSTS and "trends.google.com" in costguard.FREE_HOSTS
+
+
+def test_writer_removes_waiting_episodes_with_a_weak_hook_but_never_a_posted_one(monkeypatch):
+    from futureverse import writer, cloud
+    weak_posted = {"hook": "Why did the bay wake?"}
+    weak_waiting = {"hook": "Who kept the secret?"}
+    strong = {"hook": "The last human just stopped answering."}
+    monkeypatch.setattr(cloud, "account_posts", lambda: [(1.0, "Why did the bay wake?\n\nx")])
+    keep, n = writer.prune_weak([weak_posted, weak_waiting, strong])
+    assert keep == [weak_posted, strong] and n == 1
+
+    def down():
+        raise RuntimeError("no token")
+    monkeypatch.setattr(cloud, "account_posts", down)
+    keep, n = writer.prune_weak([weak_posted, weak_waiting, strong])
+    assert n == 0 and len(keep) == 3

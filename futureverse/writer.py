@@ -19,6 +19,7 @@ PROVIDERS = {  # name: (secret, base URL of its OpenAI-style API, model names to
 }
 AGENT = "futureverse-writer/1.0 (+https://github.com/manpreet1singh2/futureverse)"  # the default Python agent is refused (error 1010)
 PAUSE = time.sleep
+BUDGET_S = 17 * 60      # the workflow stops at 25 minutes and would lose everything written; stop starting new stories well before that
 GAP = {"groq": 62, "gemini": 8, "openrouter": 5}   # seconds between requests, to stay inside the free per-minute allowances
 SKIP = re.compile(r"image|tts|audio|live|embed|vision|guard|whisper|native|computer|robot", re.I)
 
@@ -103,8 +104,9 @@ def story_prompt(category, problems, existing, trend=None):
         f"Write one new episode in category {category} ({stories.CATEGORIES[category]}). {spark()}",
         (f"Today's trending idea, to use only as a spark: \"{trend}\". Invent a fictional future consequence of it. Never name real people, brands or products, and never state it as fact.") if trend else "",
         "Rules: 7 scenes, one or two lines each. 55 to 80 spoken words in total (short films are watched to the end more often). One clear conflict, one real surprise, an ending that stands alone.",
-        "Make it impossible to scroll past. Line 1 is the hook: at most 9 words, a shocking concrete fact, a danger, or a direct question about something specific. "
-        "Strong: 'The last human just stopped answering.' Weak and forbidden: vague poetic questions such as 'What keeps a border post alive?' or openings that start 'What if', 'What does', 'Imagine'. "
+        "Make it impossible to scroll past. Line 1 is the hook: at most 9 words, a STATEMENT (never a question) that gives a shocking concrete fact or a danger. "
+        "Strong: 'The last human just stopped answering.' 'Forty minutes of air left. Four people aboard.' 'The robot refused its first order.' "
+        "Forbidden: any opening line that is a question or starts with Who, What, Why, How, When, Where, Did, Is, Imagine. "
         "Open one question in scene 1 that is answered only in the last scene. Every scene raises the stakes. The twist lands in scene 6. "
         "The very last line must echo or flip the first line, so the film loops and people watch it again. Include one dilemma or one line a viewer would want to send to a friend.",
         "The narrator (FV-C00) describes; every other character speaks in the first person, as real dialogue, never describing their own actions. Short spoken sentences. No jargon.",
@@ -174,7 +176,7 @@ def problems_with(story, existing):
         return errs
     story["hook"] = story["scenes"][0]["lines"][0]["text"]
     if stories.weak_hook(story["hook"]):
-        return [f"weak opening line (a hook must be short, about 9 words, and must not start 'What if', 'What does', 'Why do', 'How do', 'Have you ever' or 'Imagine'): {story['hook']}"]
+        return [f"weak opening line (a hook must be a short statement of about 9 words, not a question: no Who/What/Why/How/When/Where/Did/Is/Imagine): {story['hook']}"]
     if any(story["title"].lower() == e["title"].lower() for e in existing):
         return ["title already used"]
     if any(story["hook"] in e["hook"] or e["hook"] in story["hook"] for e in existing):
@@ -196,6 +198,18 @@ def unposted(existing):
     return sum(1 for e in existing if not any(e["hook"] in c for _, c in posts))
 
 
+def prune_weak(auto):
+    """Drop written episodes that are not on the account yet and whose opening line is a vague question. They were written before the hook rules.
+    Returns (episodes to keep, how many were dropped). Nothing is dropped when the account cannot be read, so a posted episode can never be mistaken for an unposted one."""
+    try:
+        from .cloud import account_posts
+        posts = account_posts()
+    except Exception:
+        return auto, 0
+    keep = [e for e in auto if not stories.weak_hook(e["hook"]) or any(e["hook"] in c for _, c in posts)]
+    return keep, len(auto) - len(keep)
+
+
 def write(count):
     from .config import git_identity
     git_identity()
@@ -209,13 +223,19 @@ def write(count):
     if not routes:
         print("No story service is usable. Put GEMINI_API_KEY, GROQ_API_KEY or OPENROUTER_API_KEY in the repository secrets."); return 0
     print("Models:", ", ".join(f"{p} {m}" for p, m in routes))
+    auto = json.loads(AUTO.read_text()) if AUTO.exists() else []
+    auto, pruned = prune_weak(auto)
+    if pruned:
+        print(f"Removed {pruned} waiting episodes with a weak opening line; the new rules write better ones.")
+        AUTO.write_text(json.dumps(auto, ensure_ascii=False, indent=1) + "\n")
     existing = stories.all_episodes()
     stock = unposted(existing)
     if stock is not None and stock >= s["cloud_story_stock"]:
         print(f"{stock} episodes are waiting. Nothing to write."); return 0
-    auto = json.loads(AUTO.read_text()) if AUTO.exists() else []
-    added, dead = 0, set()
+    added, dead, deadline = 0, set(), time.time() + BUDGET_S
     for _ in range(count):
+        if time.time() > deadline:
+            print("The time budget for this run is used up; keeping what was written."); break
         seen = Counter(e["category"] for e in existing[-15:])
         category = min(stories.CATEGORIES, key=lambda c: (seen[c], sum(e["category"] == c for e in existing)))
         errs, trend = [], trends.pick()

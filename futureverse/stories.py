@@ -131,12 +131,12 @@ def llm_prompt(category, problems=(), made=None):
         ("Your last attempt was rejected: " + "; ".join(problems)) if problems else ""])
 
 
-WEAK_HOOK = re.compile(r"^\W*(what (if|does|keeps|is|would)|why do|how do|have you ever|imagine)\b", re.I)
+WEAK_HOOK = re.compile(r"^\W*(who|whom|whose|what|why|how|when|where|which|did|do|does|is|are|was|were|can|could|would|will|have|has|should|imagine)\b", re.I)
 SEND = ["Send this to someone who still believes in the future.", "Would you have made the same choice? Tell me below.", "Send this to a friend who loves sci-fi."]
 
 
 def weak_hook(hook):
-    """A hook must stop the scroll in three seconds: short, and not one of the vague openers that lose viewers."""
+    """A hook must stop the scroll in three seconds: a short statement, not a vague question. Our own stories that opened with 'Why did…?' or 'Who kept…?' read as filler."""
     return len(hook.split()) > 12 or bool(WEAK_HOOK.search(hook))
 
 
