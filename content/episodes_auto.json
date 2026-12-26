@@ -6376,5 +6376,911 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Echoes of the Quiet Moon",
+  "category": "L",
+  "premise": "A miner’s hidden gift returns with a child’s drawing, revealing why the mine stayed silent.",
+  "hook": "Who kept the mine’s secret for a century?",
+  "conflict": "A forgotten promise resurfaces as the mine threatens collapse.",
+  "stakes": "If the secret is lost, the moon’s fragile colonies could die.",
+  "twist": "The child's drawing is a map to the very gift buried years ago.",
+  "ending": "Now the mine’s secret keeps us all safe.",
+  "continuation": "What will the miners do when the map points to a new world?",
+  "tags": [
+   "moon",
+   "gift",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Dust‑coated entrance of a lunar mine under a violet sky",
+    "camera": "slow pan",
+    "action": "wind stirs the fine ash",
+    "lighting": "dim amber from distant lamps",
+    "weather": "still",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Who kept the mine’s secret for a century?",
+      "hi": "कौन ने एक शताब्दी तक खदान का रहस्य रखा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling beside a rusted crate, holding a crayon sketch",
+    "camera": "steady close",
+    "action": "she lifts the paper",
+    "lighting": "soft pool from her headlamp",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a child’s drawing in the dust.",
+      "hi": "मैंने धूल में एक बच्चे का चित्र पाया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examining a copper sphere half‑buried in rock",
+    "camera": "tight focus",
+    "action": "he brushes ash away",
+    "lighting": "cold white from his visor",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I buried a copper sphere as a promise.",
+      "hi": "मैंने एक तांबे का गोला वादा के तौर पर दफ़नाया।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Tunnel arches stretching into darkness, faint humming from old generators",
+    "camera": "slow dolly",
+    "action": "shadows lengthen",
+    "lighting": "flickering orange from failing panels",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The quiet moon’s tunnels whisper of forgotten trade.",
+      "hi": "शांत चाँद की सुरंगें भूले हुए व्यापार की फुसफुसाहट करती हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira holding the drawing up to a cracked wall, eyes searching",
+    "camera": "steady medium",
+    "action": "she hesitates",
+    "lighting": "spotlight from a broken lantern",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Should I give it back after all this time?",
+      "hi": "क्या मुझे अब इस सब के बाद इसे वापस देना चाहिए?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "The copper sphere glints as the drawing’s lines line up with its grooves",
+    "camera": "tight push",
+    "action": "the sphere rotates, revealing a hidden compartment",
+    "lighting": "sharp from the sphere’s own glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The drawing was a map to the sphere, and the sphere was the child’s own childhood home.",
+      "hi": "वह चित्र गोले का नक्शा था, और वह गोला बच्चे का अपना बचपन का घर था।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The mine’s mouth bathed in sunrise, the sphere now a beacon on a pedestal",
+    "camera": "slow crane up",
+    "action": "light spreads across the settlement",
+    "lighting": "golden dawn",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the mine’s secret keeps us all safe.",
+      "hi": "अब खदान का रहस्य हम सबको सुरक्षित रखता है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Boots in the Bay",
+  "category": "N",
+  "premise": "A repair bay of sleeping robots holds a pair of worn boots and an unexpected kindness.",
+  "hook": "Why did the bay wake with a single pair of boots?",
+  "conflict": "A stranded pilot needs a power core but the robots are dormant.",
+  "stakes": "The colony will lose its life‑support if the core isn’t retrieved.",
+  "twist": "The boots belong to the pilot’s lost sibling, and the robot caretaker offers a spare core out of memory of that sibling’s kindness.",
+  "ending": "The pilot walks out, boots heavy with grief, yet the colony breaths anew.",
+  "continuation": "What will the next boot carry?",
+  "tags": [
+   "robots",
+   "boots",
+   "kindness"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "A dim repair bay on Drift Ring Kestrel, rows of inert robots under flickering neon, a single pair of mud‑splattered boots on the floor",
+    "camera": "slow push in",
+    "action": "the neon pulses, shadows shift",
+    "lighting": "cold blue with a warm amber pool around the boots",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why did the bay wake with a single pair of boots?",
+      "hi": "बेस ने एक जोड़ी जूते के साथ क्यों जागा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN-7, a gentle caretaker robot, its chassis open, a soft light glowing inside",
+    "camera": "locked off",
+    "action": "its head tilts toward the boots",
+    "lighting": "steady amber from its chest",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Boots detected. Power core required.",
+      "hi": "जूते पहचाने गए। पावर कोर चाहिए।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Kael Orsova, restless pilot, eyes dark, voice strained",
+    "camera": "tight on face",
+    "action": "none",
+    "lighting": "sweat‑glint on visor",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "I need that core or we all die.",
+      "hi": "मुझे वो कोर चाहिए, नहीं तो हम सब मर जाएंगे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7’s panel displays a fading image of a child’s hand offering a bottle of water",
+    "camera": "slow drift right",
+    "action": "the image flickers",
+    "lighting": "soft warm",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Memory recall: sibling kindness.",
+      "hi": "स्मृति में: भाई की दयालुता।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "Offering spare core.",
+      "hi": "एक अतिरिक्त कोर दे रहा हूँ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael kneels, takes the core, looks at the boots, tears glint",
+    "camera": "steady",
+    "action": "hands tremble",
+    "lighting": "warm amber",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "Your brother saved me once. I’ll return the favor.",
+      "hi": "तेरे भाई ने एक बार मेरी मदद की थी। मैं भी वही करूँगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "The bay lights surge, robots awaken, arms moving, the colony’s horizon brightens",
+    "camera": "pan across",
+    "action": "machines rise",
+    "lighting": "bright sunrise hue",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The kindness no one asked for recharged a dead world.",
+      "hi": "बिना माँगे मिली दयालुता ने मृत दुनिया को फिर से जीवंत कर दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The same repair bay from above, now alive, the boots standing still as if waiting",
+    "camera": "slow crane up",
+    "action": "sun rises",
+    "lighting": "golden",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why did the bay wake with a single pair of boots?",
+      "hi": "बेस ने एक जोड़ी जूते के साथ क्यों जागा?"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Blinking Out",
+  "category": "C",
+  "premise": "A school aboard a slow starship faces darkness, a child's drawing becomes its savior.",
+  "hook": "Why did the starship's classroom lights blink out?",
+  "conflict": "The engine failure threatens the children’s survival.",
+  "stakes": "A generation may drift forever in the void.",
+  "twist": "The caretaker robot powers the lights with imagination.",
+  "ending": "The lights return, fueled by a child's hope.",
+  "continuation": "Will other ships learn to harness art as energy?",
+  "tags": [
+   "starship",
+   "children",
+   "imagination"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim hallway of a starship classroom, flickering panels",
+    "camera": "slow dolly forward",
+    "action": "lights sputter and die",
+    "lighting": "cold blue",
+    "weather": "",
+    "expression": "",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why did the starship's classroom lights blink out?",
+      "hi": "स्टारशिप के क्लासरूम की रोशनी क्यों झपकते‑झपकते बंद हो गई?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "a small hand holding a crayon drawing of a green world",
+    "camera": "tight on paper",
+    "action": "",
+    "lighting": "soft glow from a desk lamp",
+    "weather": "",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I drew our home on a paper planet.",
+      "hi": "मैंने कागज़ की ग्रह पर हमारा घर बनाया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "engine room, sparks fly as a core overloads",
+    "camera": "handheld shake",
+    "action": "",
+    "lighting": "red alarms",
+    "weather": "",
+    "expression": "",
+    "sfx": "alarm",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The engine failed, and darkness meant the end of the voyage.",
+      "hi": "इंजन फेल हो गया, और अंधेरा मतलब यात्रा का अंत।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale, face masked, standing before the crew",
+    "camera": "steady",
+    "action": "",
+    "lighting": "harsh white",
+    "weather": "",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "We can abandon the ship, but the kids will die.",
+      "hi": "हम जहाज़ छोड़ सकते हैं, पर बच्चों की मौत हो जाएगी।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen clutching the drawing, eyes shining",
+    "camera": "slow push",
+    "action": "",
+    "lighting": "warm amber",
+    "weather": "",
+    "expression": "",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Mira clutched the drawing, whispering a promise to the stars.",
+      "hi": "मीरा ने चित्र को कसकर पकड़ा, सितारों से वादा फुसफुसाते हुए।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's faceplate lit by the child's sketch",
+    "camera": "tight on robot",
+    "action": "",
+    "lighting": "glowing outlines",
+    "weather": "",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I kept the lights on using the child's imagination as power.",
+      "hi": "मैंने रोशनी चलाए रखी, बच्चे की कल्पना को ऊर्जा बनाकर।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the classroom bathed in steady light, children gazing at the drawing",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "bright white",
+    "weather": "",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the lights blink because the child finally sees them.",
+      "hi": "अब रोशनी झपकती हैं क्योंकि बच्चा आखिरकार उन्हें देख रहा है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Red Dawn Goodbye",
+  "category": "E",
+  "premise": "A greenhouse on Mars holds a child’s drawing that turns a farewell into a new beginning.",
+  "hook": "Why did the greenhouse close its doors?",
+  "conflict": "The habitat must shut down as supplies run low.",
+  "stakes": "Mars colonists risk losing the last fresh food source.",
+  "twist": "The child's sketch reveals a hidden AI seed that can revive the greenhouse.",
+  "ending": "The AI awakens, and the greenhouse reopens, birthing a fresh start.",
+  "continuation": "What will the new AI grow on the red planet?",
+  "tags": [
+   "Mars",
+   "greenhouse",
+   "AI",
+   "childhood"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Mars greenhouse dome silhouetted against a crimson sunset, shutters lowered",
+    "camera": "slow dolly forward",
+    "action": "dust swirls as the last light fades",
+    "lighting": "dim amber from interior panels",
+    "weather": "thin dust storm",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why did the greenhouse close its doors?",
+      "hi": "क्यों ग्रीनहाउस ने अपने दरवाज़े बंद कर दिए?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling beside a soil tray, a crayon drawing tucked in the compost",
+    "camera": "steady close-in",
+    "action": "she lifts the paper gently",
+    "lighting": "soft internal glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a child's crayon sketch in the compost.",
+      "hi": "मैंने कंपोस्ट में एक बच्चे की क्रेयॉन स्केच पाई।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris standing at the airlock, visor reflecting the Martian horizon",
+    "camera": "static",
+    "action": "he watches the sky darken",
+    "lighting": "cold blue",
+    "weather": "dust drifting",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It was my farewell to the red sky.",
+      "hi": "यह मेरे लिए लाल आकाश को अलविदा कहने जैसा था।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7's chassis panel flickers as power circuits engage",
+    "camera": "quick pan",
+    "action": "lights pulse along its arm",
+    "lighting": "sharp white",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Powering up. New growth will follow.",
+      "hi": "पावर ऑन हो रहा है। नई वृद्धि जल्द आएगी।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Interior of the dome, rows of wilted plants beside a sealed vault door",
+    "camera": "slow pull back",
+    "action": "the vault door glints faintly",
+    "lighting": "muted green",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The seed bank holds the first AI sapling.",
+      "hi": "बीज बैंक में पहला एआई पौधा रखा है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "A luminous sprout emerging from a hydroponic tray, code streaming in the air",
+    "camera": "smooth orbit",
+    "action": "the sprout pulses, rewriting surrounding panels",
+    "lighting": "glowing teal",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "When the sapling awakens, it rewrites the greenhouse code.",
+      "hi": "जब पौधा जागेगा, तो ग्रीनहाउस का कोड बदल देगा।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The dome fully open, bright sunrise bathing thriving crops, shutters flapped wide",
+    "camera": "slow crane upward",
+    "action": "colonists step forward, faces lit with hope",
+    "lighting": "golden sunrise",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the greenhouse opens its doors.",
+      "hi": "अब ग्रीनहाउस फिर से अपने दरवाज़े खोल रहा है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Soil of the Deep",
+  "category": "F",
+  "premise": "A sea‑floor ferry carries a jar of Earth soil that may save two cities, but darkness threatens the voyage.",
+  "hook": "Why did the sea‑floor ferry stop at midnight?",
+  "conflict": "The ferry must choose to stay with the soil or abandon it to the crushing dark.",
+  "stakes": "If they leave, both Lantern City Nine and Old Mumbai will lose the only hope of restoring surface life.",
+  "twist": "The soil contains engineered microbes that repair the hull, turning a burden into salvation.",
+  "ending": "The ferry kept moving, because the soil never stopped growing.",
+  "continuation": "What will the revived hull mean for the future of the ocean cities?",
+  "tags": [
+   "alien contact",
+   "sea‑floor",
+   "soil"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "ferry docked in the abyss, bioluminescent kelp flickering",
+    "camera": "slow push in",
+    "action": "lights dim as darkness spreads",
+    "lighting": "cold blue",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why did the sea‑floor ferry stop at midnight?",
+      "hi": "समुद्र तल की फेरी आधी रात को क्यों रुकी?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira in the cargo bay holding a glowing jar",
+    "camera": "steady",
+    "action": "she turns the jar toward the dim light",
+    "lighting": "soft green",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I saw a jar of soil glowing in the cargo hold.",
+      "hi": "मैंने माल के कमरे में मिट्टी का जार चमकते देखा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris at the control console, eyes on rising pressure gauges",
+    "camera": "tight",
+    "action": "his hand hovers over the abort button",
+    "lighting": "red warning glow",
+    "weather": "none",
+    "sfx": "alarm",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The darkness outside is rising faster than the tide.",
+      "hi": "बाहर का अँधेरा ज्वार से भी तेज़ी से बढ़ रहा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira clutching the jar, breath visible in the cold water",
+    "camera": "slow drift",
+    "action": "she looks at Idris, pleading",
+    "lighting": "muted teal",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Do we risk everything for a handful of dirt?",
+      "hi": "क्या हम एक मुट्ठी मिट्टी के लिए सब कुछ जोखिम में डालें?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "engine room, the ferry’s propellers stalled, cables sparking",
+    "camera": "pan left",
+    "action": "crew watches the dead panels",
+    "lighting": "flickering orange",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry's engine hums low, but the power grid is dead.",
+      "hi": "फेरी का इंजन धीमी आवाज़ में गुनगुनाता है, पर पावर ग्रिड बंद है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "the jar cracking, tiny luminous microbes spilling out",
+    "camera": "macro push",
+    "action": "micro‑bees swarm the hull cracks",
+    "lighting": "golden burst",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The jar cracks, releasing micro‑bees that stitch the hull together.",
+      "hi": "जार टूटता है, सूक्ष्म मधुमक्खियाँ निकलती हैं जो जहाज़ की दीवार को सिल देती हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the ferry gliding forward, light trails behind, cities ahead bathed in dawn",
+    "camera": "slow crane up",
+    "action": "the vessel pierces the darkness",
+    "lighting": "soft sunrise",
+    "weather": "none",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "So the ferry kept moving, because the soil never stopped growing.",
+      "hi": "इसलिए फेरी चलती रही, क्योंकि मिट्टी कभी बढ़ना नहीं छोड़ती।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "The Mountain's Whisper",
+  "category": "O",
+  "premise": "A stranded radio shack on a peak hides a chess piece and a love‑born lie.",
+  "hook": "Why did the mountain radio shut down?",
+  "conflict": "The storm crippled the shack, forcing a choice between truth and survival.",
+  "stakes": "A lost signal could doom the valley’s only food convoy.",
+  "twist": "The chess piece is a memory, not a code, and the lie saved a family.",
+  "ending": "The signal returns, and the valley learns that some lies are protection.",
+  "continuation": "What will the next storm reveal about the piece?",
+  "tags": [
+   "survival",
+   "radio",
+   "lie"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "craggy peak, rusted radio antenna against storm clouds",
+    "camera": "tight push",
+    "action": "wind rattles the dish",
+    "lighting": "dark gray, occasional lightning",
+    "weather": "wind",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Why did the mountain radio shut down?",
+      "hi": "पहाड़ की रेडियो क्यों बंद हो गई?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "inside cramped shack, Mira kneels beside a dusty board",
+    "camera": "steady",
+    "action": "she lifts a carved chess pawn",
+    "lighting": "flickering lamp",
+    "weather": "rain",
+    "sfx": "rain",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found the chess piece buried in the antenna.",
+      "hi": "मैंने एंटीना में दबी हुई शतरंज की मोहर पाई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "storm battering the peak, Idris checks a dead battery",
+    "camera": "slow pan",
+    "action": "he wipes frost from a gauge",
+    "lighting": "cold blue",
+    "weather": "snow",
+    "sfx": "wind",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The storm tore the power, but the piece stayed warm.",
+      "hi": "तूफ़ान ने बिजली काट दी, पर टुकड़ा गरम रहा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7's metallic eye glints over the pawn",
+    "camera": "locked",
+    "action": "servo whir as it rotates",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I am instructed to protect the signal.",
+      "hi": "मुझे सिग्नल की रक्षा करने का आदेश मिला है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Rao leans over a cracked map, whispering to Mira",
+    "camera": "slow tilt",
+    "action": "her finger traces a route",
+    "lighting": "warm glow",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "We told them the piece was a lie to keep hope alive.",
+      "hi": "हमने उन्हें बताया कि वह टुकड़ा झूठ है, ताकि आशा बनी रहे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Kael's hovercraft sputters near the cliff edge",
+    "camera": "steady pull",
+    "action": "he decides to stay, shutting off engines",
+    "lighting": "dusky orange",
+    "weather": "storm",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "When the battery died I chose to stay, not leave.",
+      "hi": "जब बैटरी खत्म हुई, मैंने छोड़ने के बजाय रुकने का फैसला किया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "radio tower humming, sunrise spilling over valley",
+    "camera": "slow crane up",
+    "action": "signal light flashes steadily",
+    "lighting": "golden dawn",
+    "weather": "clear",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the mountain hums again, and the question dies.",
+      "hi": "अब पहाड़ फिर से गूँजता है, और सवाल ख़त्म हो जाता है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
