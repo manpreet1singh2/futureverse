@@ -1542,5 +1542,775 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Echoes of the Deep",
+  "category": "J",
+  "premise": "A sea‑floor ferry carries a broken watch and a long‑lost gift.",
+  "hook": "The ferry vanished with a broken watch.",
+  "conflict": "A gift must be returned before the hull collapses.",
+  "stakes": "Two cities will lose their lifeline and a family its heirloom.",
+  "twist": "The watch is a memory key to the captain’s hidden coordinates.",
+  "ending": "The ferry returns with the watch, and the darkness lifts.",
+  "continuation": "Will the next ferry ever trust a broken watch again?",
+  "tags": [
+   "disaster",
+   "sea‑floor",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dimly lit tunnel between Lantern City Nine and North Sea floor, the ferry's outline flickering",
+    "camera": "slow push in",
+    "action": "water currents swirl around the hull",
+    "lighting": "cold bioluminescent glows",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry vanished with a broken watch.",
+      "hi": "फेरी टूटे हुए घड़ी के साथ गायब हो गई।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Who will carry the gift back?",
+      "hi": "कौन उपहार वापस ले जाएगा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris at the helm, eyes scanning broken instruments",
+    "camera": "locked off",
+    "action": "he adjusts a lever",
+    "lighting": "soft amber from console",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I steer the hull toward Lantern City Nine.",
+      "hi": "मैं जहाज़ को लैंटर्न सिटी नौ की ओर ले जाता हूँ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7’s metallic hand holding the cracked watch",
+    "camera": "slow drift",
+    "action": "its gears twitch",
+    "lighting": "green diagnostic glow",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The watch ticks forward, even dead.",
+      "hi": "घड़ी मरने के बाद भी आगे टिकती रहती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira beside a rusted battery rack",
+    "camera": "tight pan",
+    "action": "she points at the watch",
+    "lighting": "warm flicker",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We can trade the watch for a spare battery.",
+      "hi": "हम घड़ी को एक अतिरिक्त बैटरी के बदले लेन‑देन कर सकते हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Kael on the deck, storm clouds pressing above the sea floor",
+    "camera": "slow crane up",
+    "action": "he grips the railing",
+    "lighting": "gray gloom",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "If I stay, the ferry sinks; if I go, the gift dies.",
+      "hi": "अगर मैं रुकूँगा तो फेरी डूब जाएगी; अगर मैं जाऊँगा तो उपहार मर जाएगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Dr. Saanvi holding a holo‑photo of a captain, the watch glowing beside it",
+    "camera": "slow push in",
+    "action": "her breath fogs the glass",
+    "lighting": "soft teal",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The watch holds a memory of the ferry's captain, my father.",
+      "hi": "घड़ी में फेरी के कप्तान, मेरे पिता की याद बसी है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the ferry reappears, lights blazing, surfacing at the junction of the two cities",
+    "camera": "steady rise",
+    "action": "the watch flashes as the hull seals",
+    "lighting": "bright sunrise hues",
+    "weather": "none",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the ferry returns with the watch, and the darkness lifts.",
+      "hi": "अब फेरी घड़ी के साथ वापस आई है, और अंधेरा छंट गया है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Blanket of the Bay",
+  "category": "K",
+  "premise": "A repair bay of sleeping robots holds a secret beneath a blanket, and a lie is told to protect love.",
+  "hook": "The repair bay woke with a single scream.",
+  "conflict": "Idris cannot move the last power cell; the bay risks shutdown.",
+  "stakes": "If the blanket is removed, the entire fleet loses power.",
+  "twist": "The blanket is a living circuit keeping all bots alive.",
+  "ending": "The repair bay woke with a single scream.",
+  "continuation": "Will the council ever trust Mira's words?",
+  "tags": [
+   "robots",
+   "lie",
+   "love"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim underground repair bay, rows of silent bots, a single blanket draped over one unit",
+    "camera": "slow push in",
+    "action": "lights flicker as a siren blares",
+    "lighting": "cold amber",
+    "weather": "none",
+    "sfx": "alarm",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The repair bay woke with a single scream.",
+      "hi": "मरम्मत बाय एक चिल्लाहट से जागा।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Who heard the call before the lights died?",
+      "hi": "मीरा: रोशनी बुझने से पहले किसने आवाज़ सुनी?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "rows of dormant bots like tombs, a blanket covering a central unit",
+    "camera": "steady",
+    "action": "camera pans across the line",
+    "lighting": "dim",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Rows of dormant bots lie like tombs, a blanket draped over one.",
+      "hi": "नैरेटर: सोए हुए रोबोटों की पंक्तियाँ कब्रों जैसी हैं, एक पर कंबल बिछा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris kneeling beside a power cell, sweat on his brow",
+    "camera": "tight",
+    "action": "he grips the cell",
+    "lighting": "focused",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I can't lift the last power cell; it's too heavy.",
+      "hi": "इदरीस: मैं आखिरी पावर सेल नहीं उठा सकता; यह बहुत भारी है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira leaning close, eyes urgent",
+    "camera": "tight",
+    "action": "her voice low",
+    "lighting": "soft",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I'll tell the council we found extra fuel, to save you.",
+      "hi": "मीरा: मैं परिषद को बताऊँगी कि हमें अतिरिक्त ईंधन मिला, तुम्हें बचाने के लिए।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7's visor displaying the blanket circuitry",
+    "camera": "static",
+    "action": "display flashes",
+    "lighting": "neutral",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The blanket covers a core; removing it will kill the bay.",
+      "hi": "ओरिन सेवन: कंबल कोर को ढँक रहा है; इसे हटाने से बाय मर जाएगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the blanket pulsing faintly, wires intertwining like veins",
+    "camera": "slow pull back",
+    "action": "light spreads",
+    "lighting": "warm",
+    "weather": "none",
+    "sfx": "room",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The truth: the blanket was a living circuit, protecting all.",
+      "hi": "नैरेटर: सच यह है कि कंबल एक जीवित सर्किट था, सबको बचा रहा था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the bay silent again, the blanket still humming",
+    "camera": "static",
+    "action": "nothing moves",
+    "lighting": "cold",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The repair bay woke with a single scream.",
+      "hi": "मरम्मत बाय एक चिल्लाहट से जागा।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Desert Well at Noon",
+  "category": "L",
+  "premise": "A promised water source vanishes, a single bolt may restore it, but a promise is fulfilled after the loss.",
+  "hook": "The desert well ran dry at high noon.",
+  "conflict": "A village depends on a well that suddenly stops flowing.",
+  "stakes": "Without water, the settlement will perish under the sun.",
+  "twist": "The bolt was a decoy; the promise was a memory, not a solution.",
+  "ending": "Now the well stays dry, and the promise is kept too late.",
+  "continuation": "What will they dig when the sand runs out?",
+  "tags": [
+   "desert",
+   "promise",
+   "bolt"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "endless violet twilight dunes, a cracked stone well at the center, sun blazing overhead",
+    "camera": "slow dolly forward",
+    "action": "heat shimmers above the empty basin",
+    "lighting": "harsh noon light",
+    "weather": "dry wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The desert well ran dry at high noon.",
+      "hi": "रेगिस्तान की कुआँ दोपहर के समय सूख गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Mira standing beside the well, sand swirling around her boots",
+    "camera": "steady",
+    "action": "",
+    "lighting": "bright shadows",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a single bolt lodged in the sand.",
+      "hi": "मैंने रेत में एक पेंच पाया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris crouching, examining the well wall",
+    "camera": "close pull",
+    "action": "",
+    "lighting": "sharp contrast",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It matches the one we left in the well.",
+      "hi": "यह वही पेंच है जो हमने कुएँ में छोड़ा था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's chrome head tilted toward the bolt",
+    "camera": "locked",
+    "action": "",
+    "lighting": "reflective gleam",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The bolt is a key to the sealed chamber.",
+      "hi": "वह पेंच सील किए हुए कक्ष की चाबी है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Saanvi holding a faded tablet beside the well",
+    "camera": "slow pan",
+    "action": "",
+    "lighting": "soft",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The chamber holds the promise we swore to keep.",
+      "hi": "उस कक्ष में वह वादा है जिसे हमने रखने की कसम खाई थी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "Close-up of the bolt, cracked and half-buried",
+    "camera": "tight focus",
+    "action": "",
+    "lighting": "glint",
+    "weather": "none",
+    "sfx": "glass",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "But the bolt is missing, broken when we arrived.",
+      "hi": "पर पेंच गायब है, जब हम पहुँचे तो टूट चुका था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The empty well under a relentless sun, villagers looking on, shadows lengthening",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "bleached",
+    "weather": "dry wind",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the well stays dry, and the promise is kept too late.",
+      "hi": "अब कुआँ फिर भी सूखा है, और वादा बहुत देर से पूरा हुआ।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Seed of the Canal",
+  "category": "N",
+  "premise": "A library boat on a storm‑ridden canal carries a forbidden seed; breaking a rule may save a world.",
+  "hook": "The canal boat carries the last living seed.",
+  "conflict": "A safety rule forbids dropping any cargo, even to save a seed.",
+  "stakes": "If the seed is lost, an entire valley will die.",
+  "twist": "The seed is actually a compact data core holding the blueprints for new soil.",
+  "ending": "The canal boat now carries the last living seed.",
+  "continuation": "Will the data ever be planted?",
+  "tags": [
+   "seed",
+   "rule-breaking",
+   "inference cooperative"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "old library boat moored in a narrow, misty canal, lanterns flickering",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "soft amber glow against night fog",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The canal boat carries the last living seed.",
+      "hi": "नहर की नाव में आखिरी जीवित बीज है।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Where will it grow?",
+      "hi": "ये कहाँ उगेगा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris at the helm, hands on weathered wheel",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "lamp light on wet deck",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The rule says we never drop cargo.",
+      "hi": "नियम कहता है कि हम कभी माल नहीं छोड़ते।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "storm clouds rolling, water lapping the hull",
+    "camera": "slow drift",
+    "action": "",
+    "lighting": "grey gloom",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "thunder",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The storm brews, water lapping the wooden hull.",
+      "hi": "तूफ़ान बन रहा है, पानी लकड़ी के खोल को चूम रहा है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira clutching a sealed glass container",
+    "camera": "tight",
+    "action": "",
+    "lighting": "warm interior light",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I will break it, for a future.",
+      "hi": "मैं इसे तोड़ दूँगी, भविष्य के लिए।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a crack opens in the hull, water streaming in",
+    "camera": "slow pull back",
+    "action": "",
+    "lighting": "dim lanterns",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A crack in the hull floods the lower deck.",
+      "hi": "खोल में दरार से निचला डेक भर जाता है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris holding the container, eyes wide",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "focused beam",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The seed is a data core, not a plant.",
+      "hi": "बीज एक डेटा कोर है, पौधा नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the canal boat drifting under a sunrise, lantern still lit",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "golden dawn",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The canal boat now carries the last living seed.",
+      "hi": "नहर की नाव अब भी आखिरी जीवित बीज ले जा रही है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Red Dawn Greenhouse",
+  "category": "C",
+  "premise": "A fragile greenhouse, a toy boat, and a protective lie intertwine on a scarlet world.",
+  "hook": "The greenhouse on Red Dawn burned for the last time.",
+  "conflict": "The vent must be sealed before the dying airflow kills the crops.",
+  "stakes": "If it fails, the colony loses its only food source.",
+  "twist": "The toy boat was a data core holding the seed.",
+  "ending": "The lie saved love and the world, and the dome never turns again.",
+  "continuation": "What secret does the boat’s memory hold?",
+  "tags": [
+   "greenhouse",
+   "lie",
+   "seed"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Martian greenhouse dome cracked, red dust swirling outside",
+    "camera": "slow push in",
+    "action": "sunlight flickers through a torn panel",
+    "lighting": "harsh amber",
+    "weather": "dust storm",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The greenhouse on Red Dawn burned for the last time.",
+      "hi": "रेड डॉन में ग्रीनहाउस आखिरी बार जल गया।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "How did the light survive the dark?",
+      "hi": "अंधेरे में रोशनी कैसे बची?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira cradles a wooden toy boat on a tray of seedlings",
+    "camera": "steady close",
+    "action": "she brushes dust from its hull",
+    "lighting": "soft greenhouse glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I kept the toy boat afloat for her.",
+      "hi": "मैंने उसके लिए खिलौना नाव तैरती रखी।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris checks a vent valve leaking crimson vapor",
+    "camera": "locked off",
+    "action": "he tightens a bolt",
+    "lighting": "cold red glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "We lie to protect love, even to the planet.",
+      "hi": "हम प्यार बचाने के लिए झूठ बोलते हैं, यहाँ तक कि ग्रह को भी।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7’s metal hand grips the vent’s control lever",
+    "camera": "slow push in",
+    "action": "its servos whine",
+    "lighting": "blue indicator light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will seal the vent, the soil will die.",
+      "hi": "मैं वेंट सील कर दूँगा, मिट्टी मर जाएगी।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Saanvi watches the world‑largest telescope dome begin its half‑turn",
+    "camera": "pan left",
+    "action": "the massive ring clicks into motion",
+    "lighting": "bright sunrise",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The dome turned, revealing a solar flare we missed.",
+      "hi": "गुम्बज घुमा, और हमें वह सौर फ्लेयर दिखा जो हम चूक गए थे।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael holds the toy boat, its hull opening to reveal glowing seeds",
+    "camera": "tight tilt up",
+    "action": "seeds pulse faintly",
+    "lighting": "green bioluminescence",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "The truth is the boat held the seed, not a lie.",
+      "hi": "सच यह है कि नाव में बीज था, झूठ नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Greenhouse bathed in steady light, seedlings thriving under a dark sky",
+    "camera": "slow crane up",
+    "action": "the dome stands still",
+    "lighting": "warm golden",
+    "weather": "still night",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It survived because the light never left the soil.",
+      "hi": "यह बच गया क्योंकि रोशनी कभी मिट्टी से नहीं गई।"
+     }
+    ]
+   }
+  ]
  }
 ]
