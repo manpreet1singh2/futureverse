@@ -4373,5 +4373,311 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Canal Library's Broken Time",
+  "category": "N",
+  "premise": "A drifting library boat holds a broken watch and a stranger who is family.",
+  "hook": "The canal library boat drifted with a ticking heart.",
+  "conflict": "A stranger demands a book that could reveal a hidden cure.",
+  "stakes": "If the watch's secret is lost, the cure's origin dies with the boat.",
+  "twist": "The stranger is a relative saved by the very cure he seeks.",
+  "ending": "The boat returns to shore, its heart finally still.",
+  "continuation": "What will Mira do with the watch now?",
+  "tags": [
+   "library",
+   "watch",
+   "family",
+   "cure"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "foggy canal at dusk, a lone library boat bobbing",
+    "camera": "slow pan",
+    "action": "water laps the hull",
+    "lighting": "dim orange lanterns",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The canal library boat drifted with a ticking heart.",
+      "hi": "नहर की लाइब्रेरी नाव धड़कते दिल की तरह बह रही थी।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "inside the dim cabin, shelves half-submerged",
+    "camera": "steady",
+    "action": "Mira lifts a cracked watch",
+    "lighting": "soft amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a cracked watch among the waterlogged shelves.",
+      "hi": "मैंने जलमग्न शेल्फ़ों में एक टूटी हुई घड़ी पाई।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "a rusted watch face frozen at a specific hour",
+    "camera": "tight focus",
+    "action": "the hand of the watch stops moving",
+    "lighting": "cold blue",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The watch stopped at the hour the pills were released.",
+      "hi": "घड़ी उस घंटे रुक गई जब गोलियां रिलीज़ हुईं।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a figure steps onto the boat, silhouette against lantern light",
+    "camera": "slow zoom",
+    "action": "the stranger approaches Mira",
+    "lighting": "warm glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "A stranger boarded, eyes like my mother’s, and asked for the book.",
+      "hi": "एक अजनबी चढ़ा, उसकी आँखें मेरी माँ जैसी थीं, और उसने किताब माँगी।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira hands the watch to the stranger",
+    "camera": "steady",
+    "action": "the watch changes hands briefly",
+    "lighting": "soft",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "He handed me the watch, saying it belonged to my father.",
+      "hi": "उसने मुझे घड़ी दी और कहा कि यह मेरे पिता की है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examines the watch, his eyes narrow",
+    "camera": "tight on face",
+    "action": "he whispers to the stranger",
+    "lighting": "focused",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "He is my brother, saved by the same pill that erased our metals.",
+      "hi": "वह मेरा भाई है, वही गोली जिसने हमारे धातु को मिटा दिया, उससे बचा।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the boat anchored at sunrise, lanterns dimming",
+    "camera": "slow pull back",
+    "action": "the water reflects the quiet sky",
+    "lighting": "golden dawn",
+    "weather": "calm",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the canal boat is silent, its heart finally still.",
+      "hi": "अब नहर की नाव चुप है, उसका दिल आखिरकार ठहर गया।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Boots in the Dark Kitchen",
+  "category": "C",
+  "premise": "A lighthouse keeper's kitchen, a pair of worn boots, and a machine that decides to wait.",
+  "hook": "The lighthouse kitchen ran out of fire.",
+  "conflict": "The generator is shut down while the sea rises.",
+  "stakes": "A child’s boots will freeze forever unless heat returns.",
+  "twist": "The caretaker robot chose to wait, not because it failed, but to protect the boots.",
+  "ending": "The fire returns, and the machine’s pause becomes a new law of care.",
+  "continuation": "What will ORRIN-7 do when the next storm hits?",
+  "tags": [
+   "lighthouse",
+   "boots",
+   "machine choice"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim lighthouse kitchen, empty stove, rain lashing the windows",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "cold gray",
+    "weather": "rain",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The lighthouse kitchen ran out of fire.",
+      "hi": "लाइटहाउस की रसोई में आग खत्म हो गई।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "How can a pair of boots wait for warmth?",
+      "hi": "कैसे दो जूते गर्मी का इंतजार कर सकते हैं?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira kneeling by a rusted stove, hands cupped around a coal ember",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "flickering orange",
+    "weather": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I keep the stove alive with scraps.",
+      "hi": "मैं कचरे से चूल्हा जलाता हूँ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris standing in the doorway, boots planted on the wet floor",
+    "camera": "slow drift left",
+    "action": "",
+    "lighting": "dim",
+    "weather": "",
+    "sfx": "footsteps",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "My hands are frozen, but the boots still stand.",
+      "hi": "मेरे हाथ जम गए हैं, फिर भी जूते खड़े हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7’s control panel blinking red, a hand hovering over the shut switch",
+    "camera": "tight push",
+    "action": "",
+    "lighting": "harsh white",
+    "weather": "",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C06",
+      "text": "I have chosen to pause the generator.",
+      "hi": "मैंने जनरेटर को रोकना चुना है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Sea water creeping up the stone floor, darkening the kitchen walls",
+    "camera": "slow pull back",
+    "action": "",
+    "lighting": "blue gloom",
+    "weather": "rain",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The machine’s silence lets the tide creep higher.",
+      "hi": "मशीन की ख़ामोशी से ज्वार धीरे‑धीरे ऊपर उठती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holding the boots, eyes wet with resolve",
+    "camera": "steady close",
+    "action": "",
+    "lighting": "soft glow",
+    "weather": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We could leave, but the boots belong to a child.",
+      "hi": "हम जा सकते हैं, पर जूते एक बच्चे के हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Lighthouse lantern blazing again, fire dancing in the kitchen window",
+    "camera": "crane up",
+    "action": "",
+    "lighting": "warm gold",
+    "weather": "clear",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the kitchen burns, and the fire never left.",
+      "hi": "अब रसोई जल रही है, और आग कभी नहीं गई।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
