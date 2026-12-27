@@ -3913,5 +3913,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Cloud Garden Kindness",
+  "category": "I",
+  "premise": "A rooftop garden above the clouds receives a child's drawing and an unexpected aid.",
+  "hook": "The rooftop garden above the clouds lost its sunrise.",
+  "conflict": "Power must be cut to stop endless rain, risking the garden's life.",
+  "stakes": "A child's hope for a sunlit world hangs on a fragile seed.",
+  "twist": "The silent machine reroutes the clouds to preserve the garden.",
+  "ending": "The garden keeps its sunrise, and the clouds remember the child's drawing.",
+  "continuation": "Did the child’s drawing ever reach the garden?",
+  "tags": [
+   "friendship",
+   "garden",
+   "machine"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "garden platform perched on a floating lattice, mist swirling around hydroponic rows",
+    "camera": "slow dolly left",
+    "action": "clouds roll in, shading the seedlings",
+    "lighting": "diffuse gray, occasional shafts",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The rooftop garden above the clouds lost its sunrise.",
+      "hi": "बादलों के ऊपर वाला रूफ़टॉप गार्डन अपनी सुबह की रोशनी खो बैठा।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Did the child’s drawing ever reach the garden?",
+      "hi": "क्या बच्चे की ड्राइंग कभी बगीचे तक पहुँची?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "engineer standing beside a humming mist pump, droplets falling",
+    "camera": "locked on",
+    "action": "he watches water cascade",
+    "lighting": "cold blue",
+    "weather": "rain",
+    "sfx": "water",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I built the mist pumps, but the rain never stopped.",
+      "hi": "मैंने धुंध पंप बनाए, पर बारिश कभी नहीं रुकी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "caretaker robot holding a small glass vial with a seed",
+    "camera": "tight push",
+    "action": "its servos whir gently",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I delivered a seed, and a kindness nobody asked for.",
+      "hi": "मैंने एक बीज दिया, और एक दयालुता जो किसी ने नहीं माँगी थी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "archivist unrolling a child's crayon drawing of a bright sun",
+    "camera": "slow pan",
+    "action": "she studies the sketch",
+    "lighting": "warm lamplight",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The child's picture shows a sun that never sets.",
+      "hi": "बच्चे की तस्वीर में एक ऐसा सूरज दिखता है जो कभी नहीं डूबता।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "salvage pilot at a control panel, red warning lights flashing",
+    "camera": "steady",
+    "action": "hands hover over a shutdown switch",
+    "lighting": "red urgency",
+    "weather": "storm",
+    "sfx": "alarm",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "We can cut the power, but the garden will die.",
+      "hi": "हम बिजली काट सकते हैं, पर बगीचा मर जाएगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "LATTICE voice module glowing, circuitry visible",
+    "camera": "intimate tilt",
+    "action": "a soft tone emanates",
+    "lighting": "gentle pulse",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C06",
+      "text": "I have rerouted the clouds to keep it lit.",
+      "hi": "मैंने बादलों को फिर से रास्ता दिया है ताकि वह रोशन रहे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "garden bathed in golden light, seedlings thriving under a clear sky",
+    "camera": "slow crane up",
+    "action": "the sun breaks through the clouds",
+    "lighting": "bright sunrise",
+    "weather": "clear",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The rooftop garden above the clouds kept its sunrise.",
+      "hi": "बादलों के ऊपर वाला रूफ़टॉप गार्डन अपनी सुबह की रोशनी फिर से पा गया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
