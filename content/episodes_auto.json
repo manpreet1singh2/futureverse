@@ -4834,5 +4834,160 @@
     ]
    }
   ]
+ },
+ {
+  "title": "The Border Promise",
+  "category": "O",
+  "premise": "A border post between two settlements faces ruin until a key with no lock and a long‑delayed promise decide who survives.",
+  "hook": "The border post lost its power at midnight.",
+  "conflict": "A failing gate threatens both settlements while the promised aid is missing.",
+  "stakes": "If the gate stays open, flood kills everyone; if it closes, the promised water never arrives.",
+  "twist": "The key is a data chip that can reroute power, and the promise was a hidden code.",
+  "ending": "The gate seals, the water flows, and the promise finally keeps its word.",
+  "continuation": "Who will turn the key that has no lock?",
+  "tags": [
+   "survival",
+   "promise",
+   "key"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "snow‑drifted border post, generators dead, night sky",
+    "camera": "slow pan",
+    "action": "wind howls over broken fences",
+    "lighting": "dim starlight",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The border post lost its power at midnight.",
+      "hi": "[वाचक] सीमा पोस्ट ने आधी रात को बिजली खो दी।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who will turn the key that has no lock?",
+      "hi": "[वाचक] कौन घुमा देगा वह चाबी जो कोई ताला नहीं रखती?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing beside the rusted gate, holding a smooth metal slab",
+    "camera": "locked off",
+    "action": "she looks at the slab",
+    "lighting": "cold blue",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We keep the promise; the water still seeps through.",
+      "hi": "[मीरा] हम वादा निभाते हैं; पानी अभी भी रिस रहा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examining the slab, frowning",
+    "camera": "tight focus",
+    "action": "his fingers trace the edges",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The key fits nothing, but the gate won’t close without it.",
+      "hi": "[इदरीस] चाबी से कुछ नहीं जुड़ता, पर बिना उसके दरवाज़ा बंद नहीं होगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira holding the slab up to the gate’s lock",
+    "camera": "steady",
+    "action": "she hesitates",
+    "lighting": "flickering lantern",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I can give it to settlers, but they’ll starve if we stay.",
+      "hi": "[मीरा] मैं इसे बसने वालों को दे सकती हूँ, पर अगर हम रहे तो वो भूखे मरेंगे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "empty post, floodwater rising behind the gate",
+    "camera": "slow pull back",
+    "action": "water laps the base",
+    "lighting": "gray dawn",
+    "weather": "mist",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "If we leave, the promise dies; if we stay, we die.",
+      "hi": "[वाचक] अगर हम चले जाएँ तो वादा मर जाएगा; अगर हम रुकें तो हम मरेंगे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "the slab glowing, data streams flowing into the gate’s circuitry",
+    "camera": "push in",
+    "action": "the gate clicks shut",
+    "lighting": "bright green",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The key was a data chip; the promise a power reroute.",
+      "hi": "[वाचक] चाबी एक डेटा चिप थी; वादा एक पावर रीरूट था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the sealed gate bathed in flowing water, settlers cheering beyond",
+    "camera": "slow crane up",
+    "action": "sunrise crowns the horizon",
+    "lighting": "warm gold",
+    "weather": "clear",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The border post lost its power at midnight.",
+      "hi": "[वाचक] सीमा पोस्ट ने आधी रात को बिजली खो दी।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
