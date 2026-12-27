@@ -4679,5 +4679,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Spare Light",
+  "category": "E",
+  "premise": "A sea‑floor ferry between Lantern City Nine and Old Mumbai seawall stalls over a missing bolt, and a kindness nobody asked for saves the voyage.",
+  "hook": "The ferry’s engine stopped with a single bolt missing.",
+  "conflict": "The ferry cannot cross the trench without the bolt.",
+  "stakes": "Thousands will starve if the supply run fails.",
+  "twist": "The bolt was a child's promise to return home.",
+  "ending": "Now the ferry moves, and the lights stay.",
+  "continuation": "What will the next ferry carry?",
+  "tags": [
+   "sea‑floor",
+   "bolt",
+   "kindness"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dimly lit ferry dock, water swirling around rusted pylons",
+    "camera": "slow push in",
+    "action": "engine hisses, then dies",
+    "lighting": "cold blue glow from bioluminescent algae",
+    "weather": "still",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry’s engine stopped with a single bolt missing.",
+      "hi": "फेरी का इंजन एक पेंच की कमी से रुक गया।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who will keep the lights?",
+      "hi": "रोशनी कौन रखेगा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling among tangled cables, a glint of metal",
+    "camera": "locked off",
+    "action": "she lifts a small bolt",
+    "lighting": "soft amber from her headlamp",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a spare bolt in storage.",
+      "hi": "मैंने भंडार में एक अतिरिक्त पेंच पाया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris at the control panel, fingers hovering over switches",
+    "camera": "slow drift",
+    "action": "he sighs",
+    "lighting": "focused white",
+    "weather": "none",
+    "expression": "",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "Without it the ferry can't cross.",
+      "hi": "बिना इसके फेरी पार नहीं कर पाएगी।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN-7 extending a mechanical arm toward the engine room",
+    "camera": "steady",
+    "action": "the bolt slides into place",
+    "lighting": "cold green HUD glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will fit the bolt and seal the hatch.",
+      "hi": "मैं पेंच लगाकर दरवाज़ा बंद कर दूँगा।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Dr. Rao handing a warm blanket to a trembling crew member",
+    "camera": "tight",
+    "action": "the fabric drapes over the hull",
+    "lighting": "warm orange",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "A kindness nobody asked for steadies the hull.",
+      "hi": "एक ऐसी दया, जिसकी कोई माँग नहीं थी, जहाज़ को स्थिर करती है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "the ferry gliding through a dark trench, lights flickering alive",
+    "camera": "slow pull back",
+    "action": "water rushes past",
+    "lighting": "bright white shafts from the hull",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The bolt was a child's promise to return home.",
+      "hi": "वह पेंच एक बच्चे का वादा था कि वह घर वापस आएगा।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "ferry silhouetted against a violet twilight, lanterns blazing",
+    "camera": "slow crane up",
+    "action": "the vessel disappears into the glow",
+    "lighting": "soft violet horizon",
+    "weather": "calm",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the ferry moves, and the lights stay.",
+      "hi": "अब फेरी चल रही है, और रोशनी बनी रहती हैं।"
+     }
+    ]
+   }
+  ]
  }
 ]
