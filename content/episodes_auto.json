@@ -5925,5 +5925,160 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Rice at the Border",
+  "category": "K",
+  "premise": "A border post between two settlements faces collapse until a bowl of rice triggers an unexpected salvation.",
+  "hook": "The border post burned at sunrise.",
+  "conflict": "The gate sealing the settlements is about to close forever.",
+  "stakes": "Both communities will be cut off and starve.",
+  "twist": "A simple spill of rice triggers the ancient machines to lift the wall.",
+  "ending": "The border post burned at sunrise, and the rice saved us.",
+  "continuation": "What will the survivors do with the awakened machines?",
+  "tags": [
+   "border",
+   "rice",
+   "mistake"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "border post on a jagged ridge, flames licking the sunrise, a metal gate half open",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "golden dawn against ash",
+    "weather": "dry wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The border post burned at sunrise.",
+      "hi": "सीमा चौकी सूर्योदय पर जल गई।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who will carry the rice?",
+      "hi": "चावल कौन ले जाएगा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing on the gate, a ceramic bowl cradled in her arms",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I hold a bowl, empty now.",
+      "hi": "मेरे पास एक कटोरा है, अब खाली है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examining the gate's control panel, red lights flashing",
+    "camera": "tight",
+    "action": "",
+    "lighting": "cold blue",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The gate won’t open.",
+      "hi": "दरवाज़ा नहीं खुल रहा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN-7’s chassis humming beside the gate, servos whirring",
+    "camera": "slow tilt",
+    "action": "",
+    "lighting": "metallic gleam",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I can shift the wall, but it will seal the sky.",
+      "hi": "मैं दीवार को हिला सकता हूँ, लेकिन इससे आकाश सील हो जाएगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Dr. Rao at a portable console, storm clouds gathering beyond the ridge",
+    "camera": "pan left",
+    "action": "",
+    "lighting": "grey overcast",
+    "weather": "storm",
+    "sfx": "thunder",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "Breaking it lets the storm flood us.",
+      "hi": "इसे तोड़ने से तूफ़ान हम पर बरस जाएगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael tossing the bowl; rice spills onto the gate's ancient mechanisms",
+    "camera": "slow pull back",
+    "action": "",
+    "lighting": "flickering firelight",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "I spill the rice; the wall cracks and lifts.",
+      "hi": "मैं चावल गिरा देता हूँ; दीवार फटती है और उठती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the gate rising, sunrise reborn, both settlements visible across the ridge",
+    "camera": "crane up",
+    "action": "",
+    "lighting": "bright dawn",
+    "weather": "clear",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The border post burned at sunrise, and the rice saved us.",
+      "hi": "सीमा चौकी सूर्योदय पर जल गई, और चावल ने हमारी बचाव किया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
