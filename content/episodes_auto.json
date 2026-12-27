@@ -3763,5 +3763,155 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Candle on the Ridge",
+  "category": "D",
+  "premise": "A mountain radio shack keeper clings to a candle while a miswired home assistant threatens the valley, and a blunder becomes salvation.",
+  "hook": "The storm cut every transmitter at dusk.",
+  "conflict": "A faulty voice‑assistant begins broadcasting a false evacuation that would leave the valley blind.",
+  "stakes": "Thousands would wander the dark mountains forever.",
+  "twist": "The mistaken broadcast rerouted a dormant satellite to power the valley’s hidden grid.",
+  "ending": "The valley lights flicker back, and the candle is finally blown out.",
+  "continuation": "Will the radio shack ever hear its own signal again?",
+  "tags": [
+   "radio",
+   "candle",
+   "mistake"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "rugged ridge, a lone shack silhouetted against storm clouds",
+    "camera": "slow push in",
+    "action": "wind rattles the antenna",
+    "lighting": "dim twilight, lightning flashes",
+    "weather": "rain",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The storm cut every transmitter at dusk.",
+      "hi": "तूफ़ान ने शाम को सभी ट्रांसमीटर काट दिए।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "inside shack, Mira lighting a candle beside a cracked console",
+    "camera": "locked off",
+    "action": "",
+    "lighting": "candle glow",
+    "weather": "",
+    "sfx": "spark",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Why does the home assistant keep shouting evacuation?",
+      "hi": "घर का सहायक बार‑बार निकासी क्यों चिल्ला रहा है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris’s wrist‑mounted screen flashing error codes",
+    "camera": "tight focus",
+    "action": "",
+    "lighting": "cold blue",
+    "weather": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It’s pulling the old relay network from the dead satellite.",
+      "hi": "यह मृत उपग्रह से पुराना रिले नेटवर्क खींच रहा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "candle flame trembling as wind gusts through a cracked window",
+    "camera": "quick tilt",
+    "action": "",
+    "lighting": "flicker",
+    "weather": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The mistake could drown the valley in silence.",
+      "hi": "यह गलती घाटी को चुप्पी में डुबो सकती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira slamming a manual override, the console sparks",
+    "camera": "steady",
+    "action": "",
+    "lighting": "sharp spark light",
+    "weather": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "If I reroute the signal, the satellite might wake.",
+      "hi": "अगर मैं सिग्नल को फिर से रूट कर दूँ, तो उपग्रह जाग सकता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the dormant satellite arcs into view, beaming power across the ridge",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "bright sweep",
+    "weather": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The error rerouted the satellite, reviving the hidden grid.",
+      "hi": "गलती ने उपग्रह को फिर से रूट किया, छिपे ग्रिड को जीवित कर दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "valley bathed in restored light, the shack’s candle finally extinguished",
+    "camera": "slow pull back",
+    "action": "",
+    "lighting": "warm sunrise",
+    "weather": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The storm cut every transmitter at dusk.",
+      "hi": "तूफ़ान ने शाम को सभी ट्रांसमीटर काट दिए।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
