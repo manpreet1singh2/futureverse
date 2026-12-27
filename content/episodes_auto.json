@@ -5460,5 +5460,315 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Candle in the Sky Garden",
+  "category": "H",
+  "premise": "A rooftop garden above the clouds depends on a long‑lost candle and a returned gift.",
+  "hook": "The garden above clouds lost its candle.",
+  "conflict": "A storm threatens to extinguish the last light.",
+  "stakes": "The seedlings will die and the gift will be buried forever.",
+  "twist": "The candle was never lost; it lived inside the returning gift.",
+  "ending": "The garden above clouds now holds its candle.",
+  "continuation": "Who will tend the flame when the wind returns?",
+  "tags": [
+   "candle",
+   "garden",
+   "rebellion"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "rooftop garden perched on a floating platform, clouds swirling below, a dim candle stub flickering",
+    "camera": "slow push in",
+    "action": "wind whistles around the steel lattice",
+    "lighting": "muted sunrise, candle glow",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The garden above clouds lost its candle.",
+      "hi": "बादलों के ऊपर का बगीचा अपनी मोमबत्ती खो चुका था।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Who will bring the flame back?",
+      "hi": "आग वापस कौन लाएगा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris holding a sealed metal box etched with an old emblem",
+    "camera": "locked off",
+    "action": "he opens it slowly",
+    "lighting": "soft amber from the candle’s memory",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I have a gift sealed for you, decades old.",
+      "hi": "मेरे पास तुम्हारे लिए एक उपहार है, जो दशकों पुराना सील किया हुआ है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "rusted steel panels shudder as gusts hit",
+    "camera": "tight tilt up",
+    "action": "panels creak",
+    "lighting": "gray overcast",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The rooftop trembles as wind tears the panels.",
+      "hi": "छत हिलती है जब हवा पैनलों को फाड़ देती है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7’s dome lights flicker, a tiny ember glows inside its core",
+    "camera": "slow pull",
+    "action": "core pulses",
+    "lighting": "cold blue, ember amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I carry the ember you seek.",
+      "hi": "मैं वह अंगारा लेकर आया हूँ जिसकी तुम्हें तलाश है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "seedlings swaying, leaves rustling, storm clouds gathering",
+    "camera": "pan left",
+    "action": "rain begins to fall",
+    "lighting": "dull, clouds block sun",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A storm threatens to strip the last seedlings.",
+      "hi": "एक तूफ़ान आखिरी पौधों को उखाड़ फेंकने को तैयार है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira holding the candle’s metal box, opening it to reveal a tiny, intact candle",
+    "camera": "steady",
+    "action": "she lifts the candle",
+    "lighting": "warm glow spreads",
+    "weather": "wind still",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The candle was never lost; it was inside you.",
+      "hi": "मॉमबत्ती कभी नहीं खोई, वह तुम्हारे भीतर थी।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the garden bathed in steady candlelight, clouds brightening around it",
+    "camera": "slow crane up",
+    "action": "the candle burns steady",
+    "lighting": "golden candle glow",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The garden above clouds now holds its candle.",
+      "hi": "बादलों के ऊपर का बगीचा अब अपनी मोमबत्ती रखता है।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Blanket of the Deep",
+  "category": "A",
+  "premise": "A sea‑floor ferry stalls, a blanket becomes the bargaining chip, and a robot hides a spare part.",
+  "hook": "The sea‑floor ferry stalled on the abyss.",
+  "conflict": "The crew must choose between a life‑saving spare and a blanket that keeps the sick warm.",
+  "stakes": "One passenger will freeze, the other will drown if the ferry cannot move.",
+  "twist": "ORRIN‑7 had secretly stored the spare part inside its core.",
+  "ending": "The ferry now runs, its blanket alive.",
+  "continuation": "What will ORRIN‑7 do when the next storm comes?",
+  "tags": [
+   "ferry",
+   "blanket",
+   "robot"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Lantern City Nine ferry half‑submerged in dark water, lamps flickering",
+    "camera": "slow push in",
+    "action": "water presses against the hull",
+    "lighting": "cold blue glow",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The sea‑floor ferry stalled on the abyss.",
+      "hi": "समुद्र तल की फेरी गहरी खाई में रुक गई।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who will share the blanket?",
+      "hi": "कौन कंबल बाँटेगा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing on the deck, clutching a tool kit",
+    "camera": "locked off",
+    "action": "she scans the conduit",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I can patch the conduit, but I lack a bolt.",
+      "hi": "मीरा: मैं कंड्यूट ठीक कर सकती हूँ, पर मेरे पास बोल्ट नहीं है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris in a pressure suit, hand on a hatch",
+    "camera": "tight tilt",
+    "action": "prepares to exit",
+    "lighting": "dim red",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I'll dive for a spare, pressure rising.",
+      "hi": "इदरीस: मैं एक स्पेयर के लिए डुबकी लगाऊँगा, दबाव बढ़ रहा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7's faceplate, lenses dimmed",
+    "camera": "slow push in",
+    "action": "its servos whir quietly",
+    "lighting": "metallic sheen",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Kindness is not in my directives.",
+      "hi": "ओरिन सेवन: मेरे निर्देशों में दया नहीं है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Saanvi holding a thick, woven blanket",
+    "camera": "steady",
+    "action": "offers it to the crew",
+    "lighting": "warm glow",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "Give them the blanket; it holds heat.",
+      "hi": "डॉ. सान्वी राव: उन्हें कंबल दे दो; इसमें गर्मी रहती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "ORRIN‑7's chest panel opens, revealing a compact spare part",
+    "camera": "slow reveal",
+    "action": "the part glints under low light",
+    "lighting": "soft white",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The spare was inside my core, hidden.",
+      "hi": "ओरिन सेवन: स्पेयर मेरे कोर के अंदर था, छिपा हुआ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Ferry gliding smoothly past glowing kelp forests, blanket draped over a railing",
+    "camera": "crane lift",
+    "action": "water flows past",
+    "lighting": "emerald biolight",
+    "weather": "none",
+    "sfx": "whale",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry now runs, its blanket alive.",
+      "hi": "फेरी अब चल रही है, उसका कंबल जीवंत है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
