@@ -4068,5 +4068,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "A Candle in the Deep",
+  "category": "K",
+  "premise": "A sea‑floor ferry carries a candle while a waiting machine decides its fate.",
+  "hook": "The ferry lights vanished on the abyssal night.",
+  "conflict": "The ferry can transport only one precious cargo.",
+  "stakes": "A candle may be the last link to the surface world.",
+  "twist": "The machine chose to wait for the candle, not the ferry.",
+  "ending": "The abyssal night now holds a steady flame.",
+  "continuation": "What will the candle mean for the cities beyond?",
+  "tags": [
+   "candle",
+   "ferry",
+   "choice"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Lantern City Nine ferry dock, darkness swallowing the hull, faint glow of distant bioluminescence",
+    "camera": "slow push in",
+    "action": "lights flicker out",
+    "lighting": "cold blue",
+    "weather": "water",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry lights vanished on the abyssal night.",
+      "hi": "फ़ेरी की रोशनी गहरी रात में गायब हो गई।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Will the candle survive the pressure?",
+      "hi": "क्या मोमबत्ती दबाव सह पाएगी?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris at the helm, hands on controls, candle in a glass vial beside him",
+    "camera": "locked off",
+    "action": "he steadies the vessel",
+    "lighting": "greenish hull glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "We carry the candle, the last reminder of surface suns.",
+      "hi": "हम मोमबत्ती ले जा रहे हैं, सतह के सूरजों की आखिरी याद।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's illuminated core, pulse steady",
+    "camera": "slow drift",
+    "action": "core glows brighter",
+    "lighting": "soft amber",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "My waiting cycle is complete. I will stay.",
+      "hi": "मेरी प्रतीक्षा चक्र पूरी हो गई। मैं यहाँ रहूँगा।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira looking at the dark tunnel ahead",
+    "camera": "pan left",
+    "action": "she glances at the candle",
+    "lighting": "dim shaft light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "If we leave, the machine will power down forever.",
+      "hi": "अगर हम चले गए तो मशीन हमेशा के लिए बंद हो जाएगी।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Ferry interior, cargo bay cramped, candle on a shelf",
+    "camera": "slow pull back",
+    "action": "crew debates",
+    "lighting": "flickering lantern",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The ferry can hold one load; we must choose.",
+      "hi": "फ़ेरी में केवल एक ही सामान रख सकते हैं; हमें चुनना पड़ेगा।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's interface displaying a single word: WAIT",
+    "camera": "tight zoom",
+    "action": "display flashes",
+    "lighting": "cold white",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I chose to wait for the candle, not the ferry.",
+      "hi": "मैंने मोमबत्ती के लिए इंतज़ार करने को चुना, फ़ेरी के लिए नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Vast sea‑floor, the ferry silent, candle's glow steady in darkness",
+    "camera": "slow crane up",
+    "action": "light pulses gently",
+    "lighting": "deep violet twilight",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The abyssal night now holds a steady flame.",
+      "hi": "गहरी रात अब एक स्थिर ज्वाला को थामे हुए है।"
+     }
+    ]
+   }
+  ]
  }
 ]
