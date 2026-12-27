@@ -5144,5 +5144,321 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Vanishing Frame",
+  "category": "G",
+  "premise": "A flooded railway station hides a photograph missing a face and a lie told to protect love.",
+  "hook": "The flooded station held a photo without a face.",
+  "conflict": "Researchers must decide whether to expose the truth that caused the flood.",
+  "stakes": "If the truth spreads, the cure that saved millions could be revoked.",
+  "twist": "The missing face is the creator of the cure, erased by its own drug.",
+  "ending": "The station empties, but the hidden face returns to the picture, sealing the secret.",
+  "continuation": "How did the photograph survive the flood?",
+  "tags": [
+   "time travel",
+   "photo",
+   "lie"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "rain‑soaked railway platform, water up to the rails, a torn poster fluttering",
+    "camera": "slow push in",
+    "action": "water laps at a glass frame on the floor",
+    "lighting": "dim amber from broken bulbs",
+    "weather": "rain",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The flooded station held a photo without a face.",
+      "hi": "बाढ़ से डूबा स्टेशन एक ऐसी फोटो रखता था जिसमें चेहरा नहीं था।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who erased the smile?",
+      "hi": "हँसी किसने मिटा दी?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling beside the frame, water dripping from her coat",
+    "camera": "steady",
+    "action": "she lifts the frame gently",
+    "lighting": "cold streetlamp glow",
+    "weather": "rain",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found the glass slab, water seeping in.",
+      "hi": "मैंने काँच की स्लैब ढूँढ ली, पानी अंदर सरक रहा था।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "We can't leave until we know why.",
+      "hi": "जब तक हमें कारण नहीं पता चलता, हम नहीं जा सकते।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris staring at the photograph, his reflection in the water",
+    "camera": "tight",
+    "action": "his fingers trace the empty outline",
+    "lighting": "soft glow from a lantern",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The picture shows my sister, but her eyes are blank.",
+      "hi": "उस फोटो में मेरी बहन है, पर उसकी आँखें खाली हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "Mira whispering into a sealed canister, tears mixing with rain",
+    "camera": "static",
+    "action": "she seals the canister",
+    "lighting": "focused lamp",
+    "weather": "rain",
+    "sfx": "glass",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I told her I loved her, to keep her safe.",
+      "hi": "मैंने उसे कहा कि मैं उससे प्यार करता हूँ, ताकि वह सुरक्षित रहे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Abandoned lab sign reading “Radiometal Cure”, flooded interior",
+    "camera": "slow pan",
+    "action": "rusted vials float past",
+    "lighting": "greenish murk",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A relic pill, meant to cleanse metal, sparked the flood.",
+      "hi": "एक प्राचीन गोली, जो धातु साफ़ करती थी, ने बाढ़ को भड़का दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris holding a shattered pill bottle, the label readable",
+    "camera": "tight",
+    "action": "the bottle cracks further",
+    "lighting": "sharp contrast",
+    "weather": "none",
+    "sfx": "glass",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The missing face was the pill's maker, erased by its cure.",
+      "hi": "गायब चेहरा उस गोली के निर्माता का था, जिसे उसकी दवा ने मिटा दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The platform empty, water receding, the photograph now showing a faint face",
+    "camera": "slow crane up",
+    "action": "the faint image glows briefly",
+    "lighting": "dawn light breaking through clouds",
+    "weather": "mist",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The flooded station now holds the missing face.",
+      "hi": "अब बाढ़ वाला स्टेशन वही गायब चेहरा रखता है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "Cloud Garden Chess",
+  "category": "M",
+  "premise": "A rooftop garden above the clouds depends on a stubborn chess piece and a long‑delayed promise.",
+  "hook": "The garden above the clouds lost its sun.",
+  "conflict": "A promise to protect the garden clashes with a deadlocked chess piece.",
+  "stakes": "The rooftop's life‑support fails unless the piece is moved.",
+  "twist": "The robot bears the weight, not the piece itself.",
+  "ending": "The garden thrives because the piece never needed moving.",
+  "continuation": "Did the promise ever really bind anyone?",
+  "tags": [
+   "garden",
+   "chess",
+   "promise",
+   "robot"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Rooftop garden suspended in mist, wilted vines and a lone chess board on a metal table",
+    "camera": "slow push in",
+    "action": "wind brushes the leaves",
+    "lighting": "dim ambient, pale sky",
+    "weather": "light wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The garden above the clouds lost its sun.",
+      "hi": "बादलों के ऊपर का बगीचा अपनी धूप खो बैठा।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Who will move the chess piece?",
+      "hi": "शतरंज का टुकड़ा कौन चलाएगा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris standing beside a cracked solar mirror, hands on its frame",
+    "camera": "steady",
+    "action": "he scans the damaged surface",
+    "lighting": "soft gray",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I built the solar mirror, but the promise fell silent.",
+      "hi": "मैंने सौर दर्पण बनाया था, पर वादा चुप हो गया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7's metal torso beside the chess board, its arm hovering over a pawn",
+    "camera": "tight focus",
+    "action": "its servos whir softly",
+    "lighting": "cold white",
+    "weather": "none",
+    "expression": "neutral",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The piece sits on the board, waiting.",
+      "hi": "टुकड़ा बोर्ड पर बैठा है, इंतज़ार कर रहा है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira reaching toward the pawn, vines curling around her wrist",
+    "camera": "slow drift",
+    "action": "she hesitates",
+    "lighting": "emerald glow from plants",
+    "weather": "none",
+    "expression": "",
+    "sfx": "leaves",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "If I lift it, the garden will breathe again.",
+      "hi": "अगर मैं इसे उठाऊँ, तो बगीचा फिर से सांस लेगा।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris looking at a holographic promise inscription hovering above the garden",
+    "camera": "pan left",
+    "action": "the holo flickers",
+    "lighting": "blue hologram light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "But the promise was to keep it for you, Kael.",
+      "hi": "पर वादा था कि मैं इसे तुम्हारे लिए रखूँगा, केल।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN‑7's chassis creaking as it shifts weight, the board trembling",
+    "camera": "steady",
+    "action": "its core glows faintly",
+    "lighting": "red warning light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I cannot move it; the weight is my own.",
+      "hi": "मैं इसे नहीं हिला सकता; इसका वजन मेरा ही है।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The garden bathed in golden light, vines thriving, the chess board untouched",
+    "camera": "slow crane up",
+    "action": "sunlight pours down",
+    "lighting": "bright sunrise",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The garden's light returns, because the piece never moved.",
+      "hi": "बगीचे की रोशनी लौट आई, क्योंकि टुकड़ा कभी नहीं हिला।"
+     }
+    ]
+   }
+  ]
  }
 ]
