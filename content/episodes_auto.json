@@ -5770,5 +5770,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Sleeping Chess",
+  "category": "J",
+  "premise": "In a dormant repair bay, a chess piece holds the key to a long‑delayed promise.",
+  "hook": "The repair bay stirred, thirty robots breathing steel.",
+  "conflict": "A promise to restore power before darkness clashes with a forbidden move on the board.",
+  "stakes": "If the wrong piece moves, the bay floods and the promise dies.",
+  "twist": "The chess piece is a micro‑core containing the promise itself.",
+  "ending": "The bay stayed dark, and the promise finally woke.",
+  "continuation": "Will the revived core power the city beyond the bay?",
+  "tags": [
+   "robots",
+   "chess",
+   "promise"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dimly lit repair bay, rows of sleeping robots, a lone chessboard on a metal table",
+    "camera": "slow push in",
+    "action": "dust motes drift as a faint hum rises",
+    "lighting": "cold amber from overhead panels",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The repair bay stirred, thirty robots breathing steel.",
+      "hi": "मरम्मत बाय में हलचल हुई, तीस रोबोट स्टील की साँस ले रहे थे।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Who will lift the queen from the rusted board?",
+      "hi": "कौन रस्टेड बोर्ड से रानी को उठाएगा?"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7’s faceplate glints, a rook-shaped gear beside it",
+    "camera": "locked off",
+    "action": "the robot’s servos click softly",
+    "lighting": "focused teal spotlight",
+    "weather": "none",
+    "expression": "still",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I am the caretaker, I keep the pieces.",
+      "hi": "मैं देखभाल करने वाला हूँ, मैं टुकड़े रखता हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira stands beside a cracked power conduit, hands on a soldering iron",
+    "camera": "slow drift left",
+    "action": "she peers at a flickering indicator",
+    "lighting": "warm orange from the tool",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The promise was to reboot the power before nightfall.",
+      "hi": "वादा था कि रात ढलने से पहले पावर रीबूट करूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "the chess rook glints beside a rusted valve",
+    "camera": "tight push",
+    "action": "water seeps from a cracked pipe",
+    "lighting": "blue underglow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "If I move the rook, the bay will flood.",
+      "hi": "अगर मैं रूख को हिलाऊँगा, तो बाय में पानी भर जाएगा।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7 lifts the rook, revealing a small glowing core inside",
+    "camera": "slow zoom",
+    "action": "the core pulses faintly",
+    "lighting": "green pulse from the core",
+    "weather": "none",
+    "expression": "still",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The chess piece is a key, not a game.",
+      "hi": "शतरंज का टुकड़ा कुंजी है, खेल नहीं।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Saanvi Rao examines the core, a faint smile crossing her face",
+    "camera": "steady pan",
+    "action": "she places it into a dormant power node",
+    "lighting": "soft white from the node",
+    "weather": "none",
+    "expression": "",
+    "sfx": "power up",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "The piece is a micro‑core, the promise hidden inside.",
+      "hi": "टुकड़ा एक माइक्रो‑कोर है, वादा अंदर छुपा है।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the bay in darkness, a single light flickers from the revived core",
+    "camera": "slow crane up",
+    "action": "silence settles over the silent robots",
+    "lighting": "cold blue from the core",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The bay stayed dark, and the promise finally woke.",
+      "hi": "बाय अंधेरी ही रही, और वादा आखिरकार जागा।"
+     }
+    ]
+   }
+  ]
  }
 ]
