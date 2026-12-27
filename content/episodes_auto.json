@@ -4989,5 +4989,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Soil of the Silent Ring",
+  "category": "F",
+  "premise": "At an orbital night market a jar of Earth soil sparks a mystery a machine cannot solve.",
+  "hook": "The orbital market sold a jar of real Earth soil.",
+  "conflict": "The market stalls when the soil hums and no answer comes.",
+  "stakes": "Children crave the taste of home while the ring's AI threatens a shutdown.",
+  "twist": "The soil is an alien seed that answers the question itself.",
+  "ending": "The market now trades silence, no soil needed.",
+  "continuation": "What will the ring whisper when the soil finally sings?",
+  "tags": [
+   "alien contact",
+   "night market",
+   "soil"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "crowded orbital ring market under neon arches, a stall glowing with a glass jar",
+    "camera": "slow pan",
+    "action": "vendors shuffle, lights flicker",
+    "lighting": "cold blue with amber stalls",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The orbital market sold a jar of real Earth soil.",
+      "hi": "परिक्रामी बाजार ने असली धरती की मिट्टी का एक जार बेचा।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Why does the soil hum when the lights flicker?",
+      "hi": "जब रोशनी झपकती है तो मिट्टी क्यों गुनगुनाती है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira Solen holding the jar, market lights reflecting in her eyes",
+    "camera": "tight focus",
+    "action": "she turns the jar toward the crowd",
+    "lighting": "warm amber from stall lamps",
+    "weather": "none",
+    "sfx": "voices",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I bought it for the children, to taste home.",
+      "hi": "मीरा सोलेन: मैंने इसे बच्चों के लिए खरीदा, घर की याद दिलाने के लिये।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "empty market walkway, the ring’s AI display flickering above",
+    "camera": "static",
+    "action": "the holo‑screen scrolls data",
+    "lighting": "cold white",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ring's AI scanned it, then said it cannot compute.",
+      "hi": "छल्ले की कृत्रिम बुद्धिमत्ता ने इसे स्कैन किया, फिर कहा कि वह समझ नहीं सकती।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7 caretaker robot beside the jar, lenses dimmed",
+    "camera": "slow push in",
+    "action": "its arm hovers over the soil",
+    "lighting": "soft teal glow",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I am a caretaker. I cannot answer why.",
+      "hi": "ओरिन सेवन: मैं एक देखभाल करने वाला हूँ। मैं क्यों, इसका जवाब नहीं दे सकता।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the market stalls emptying, a hush falling over the crowd",
+    "camera": "slow pull back",
+    "action": "people glance at the jar, then away",
+    "lighting": "fading neon",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The soil holds a micro‑signal, a message from outside.",
+      "hi": "मिट्टी में एक सूक्ष्म संकेत है, बाहर से आया एक संदेश।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova gripping the jar, a faint glow emanating from the soil",
+    "camera": "steady close‑medium",
+    "action": "the glow pulses in time with his breath",
+    "lighting": "glowing violet",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "It sings the answer: it remembers the stars we left.",
+      "hi": "केल ओरसोवा: यह जवाब गाती है: यह उन तारों को याद करती है जिन्हें हम छोड़ आए।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the orbital ring stretching into darkness, the market lights dimmed to a single point",
+    "camera": "slow crane upward",
+    "action": "the glowing point fades",
+    "lighting": "deep black with a lone amber glint",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The market now trades silence, no soil needed.",
+      "hi": "अब बाजार में सिर्फ़ ख़ामोशी ही बेची जाती है, मिट्टी की अब ज़रूरत नहीं।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
