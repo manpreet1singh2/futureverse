@@ -6080,5 +6080,166 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Bolt Above the Clouds",
+  "category": "B",
+  "premise": "A caretaker robot guards a rooftop garden and a single spare bolt becomes the key to a long‑lost gift.",
+  "hook": "The garden floated while the storm cracked the sky.",
+  "conflict": "A rusted bolt threatens the garden's life‑support, and the robot must decide whether to leave to fetch a replacement.",
+  "stakes": "If the bolt fails, the garden—and the child who tends it—will die.",
+  "twist": "The bolt was the child's forgotten necklace, a gift the robot had once returned to the child’s mother decades ago.",
+  "ending": "The robot places the necklace back, sealing the garden, and the child whispers the same warning that started it all.",
+  "continuation": "What will the robot do when the next storm comes?",
+  "tags": [
+   "robot",
+   "survival",
+   "garden"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Rooftop garden above the clouds, turbines turning, vines trembling",
+    "camera": "slow dolly in",
+    "action": "wind whistles through leaves",
+    "lighting": "soft sunrise",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The garden floated while the storm cracked the sky.",
+      "hi": "बगीचा हवा में तैर रहा था जब तूफ़ान ने आकाश को फाड़ दिया।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Why does the bolt sing when the wind blows?",
+      "hi": "हवा चलने पर वो बोल्ट क्यों गाता है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7's metal hand gripping a single bolt",
+    "camera": "tight focus",
+    "action": "bolt glints",
+    "lighting": "golden edge light",
+    "weather": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I hold the last spare bolt.",
+      "hi": "मेरे पास आख़िरी बचा हुआ बोल्ट है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing among seedlings, eyes on the wilted vine",
+    "camera": "steady",
+    "action": "she watches the drooping leaf",
+    "lighting": "dappled light",
+    "weather": "",
+    "sfx": "leaves",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "If this fails, we all fall.",
+      "hi": "अगर ये फेल हो गया तो हम सब गिरेंगे।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "A tiny necklace hidden inside the bolt's head",
+    "camera": "quick pull",
+    "action": "spark of recognition",
+    "lighting": "blink",
+    "weather": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The bolt is more than metal.",
+      "hi": "वो बोल्ट सिर्फ धातु नहीं है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7 speaking to Mira, voice calm",
+    "camera": "locked",
+    "action": "",
+    "lighting": "soft",
+    "weather": "",
+    "sfx": "hum",
+    "characters": [
+     "FV-C03",
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I can leave, but the garden will die.",
+      "hi": "मैं जा सकता हूँ, पर बगीचा मर जाएगा।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Take the bolt, bring it back.",
+      "hi": "बोल्ट ले लो, वापस ले आओ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira handing the bolt to a child who smiles, recognizing the necklace",
+    "camera": "slow pan",
+    "action": "",
+    "lighting": "warm",
+    "weather": "",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "You returned my mother's gift.",
+      "hi": "तुमने मेरी माँ का तोहफ़ा वापस लाया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Garden thriving, bolt reinstalled, child laughing as wind lifts leaves",
+    "camera": "slow rise",
+    "action": "",
+    "lighting": "golden noon",
+    "weather": "clear",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The garden floated while the storm cracked the sky.",
+      "hi": "बगीचा हवा में तैर रहा था जब तूफ़ान ने आकाश को फाड़ दिया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
