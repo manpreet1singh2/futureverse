@@ -4223,5 +4223,155 @@
     ]
    }
   ]
+ },
+ {
+  "title": "The Return of the Wrapped Song",
+  "category": "L",
+  "premise": "A drifting library boat carries a blanket that hides a long‑lost gift, and the gift finally reaches its maker on a violet twilight world.",
+  "hook": "The canal’s library boat vanished with a sealed blanket.",
+  "conflict": "A storm forces the boat to dock on Teegarden b, where the crew must decide whether to open the blanket and risk the secret inside.",
+  "stakes": "If opened, the gift could heal a dying colony or spark a war over its technology.",
+  "twist": "The blanket contains a simple lullaby encoded in fiber, the very code that can restart the planet’s failing atmosphere.",
+  "ending": "The lullaby is sung, the sky clears, and the boat sails away, its cargo forever empty.",
+  "continuation": "What will the next traveler leave behind on the silent waters?",
+  "tags": [
+   "gift",
+   "blanket",
+   "planetary rescue"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "library boat bobbing on a misty canal under twin moons, lanterns flickering",
+    "camera": "slow dolly left",
+    "action": "the boat drifts toward a rocky shore",
+    "lighting": "soft moonlight, pale blue glow",
+    "weather": "light mist",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The canal’s library boat vanished with a sealed blanket.",
+      "hi": "नहर की लाइब्रेरी नाव एक सील किए हुए कंबल के साथ गायब हो गई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen at the helm, eyes on the horizon",
+    "camera": "steady close",
+    "action": "she grips the wheel",
+    "lighting": "cold lantern light",
+    "weather": "mist",
+    "sfx": "wind",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I promised to deliver this to the child who sent it years ago.",
+      "hi": "मैंने वादा किया था कि इसे उस बच्चे को पहुँचाऊँगी जिसने सालों पहले भेजा था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Kael Orsova’s hands hovering over the blanket, fibers shimmering",
+    "camera": "tight focus",
+    "action": "his fingers tremble",
+    "lighting": "warm amber from a nearby fire",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "If we open it now, we might give them our salvation—or our ruin.",
+      "hi": "अगर हम इसे अभी खोलें, तो शायद हम उन्हें हमारी मुक्ति दे दें—या हमारी तबाही।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "the blanket’s seam slowly parting, revealing woven patterns",
+    "camera": "quick cut",
+    "action": "light leaks from within",
+    "lighting": "bright white",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Inside, a lullaby woven in fiber pulses like a heartbeat.",
+      "hi": "अंदर, रेशे में बुनी हुई लोरी धड़कते दिल की तरह धड़कती है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira sings the lullaby, her voice echoing over the water",
+    "camera": "slow pull back",
+    "action": "waves rise and fall with the rhythm",
+    "lighting": "glowing fibers illuminate the deck",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We may never know the song’s origin, but it feels like home.",
+      "hi": "हमें शायद लोरी की उत्पत्ति कभी न पता चले, पर यह घर जैसा महसूस होता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "the violet twilight sky over Teegarden b brightens as clouds part",
+    "camera": "slow crane up",
+    "action": "the colony’s domes glow brighter",
+    "lighting": "golden sunrise",
+    "weather": "clearing",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The lullaby re‑ignited the atmosphere, breathing life into the world.",
+      "hi": "लोरी ने फिर से वातावरण को जगाया, दुनिया में जीवन भर दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the library boat sails away, its deck empty, the blanket now a blank piece of cloth fluttering in the wind",
+    "camera": "steady pan to horizon",
+    "action": "the twin moons rise again",
+    "lighting": "dusky twilight",
+    "weather": "calm",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The canal’s library boat vanished with a sealed blanket.",
+      "hi": "नहर की लाइब्रेरी नाव एक सील किए हुए कंबल के साथ गायब हो गई।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
