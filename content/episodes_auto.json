@@ -6396,5 +6396,160 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Waiting on the Moon",
+  "category": "I",
+  "premise": "A mining outpost on a quiet moon hides a photograph with one face missing, and a caretaker robot that chooses to wait.",
+  "hook": "The moon mine shut down its lights forever.",
+  "conflict": "The crew must decide whether to abandon the mine or protect the mystery.",
+  "stakes": "A lost family memory could fade forever.",
+  "twist": "The missing face belongs to the robot itself.",
+  "ending": "It stays, and the crew learns patience can power a world.",
+  "continuation": "What will ORRIN-7 do when the lights return?",
+  "tags": [
+   "friendship",
+   "machine",
+   "choice"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Dusty lunar quarry, shafts dark, a lone lantern flickers.",
+    "camera": "slow push in",
+    "action": "silence dominates the empty tunnels",
+    "lighting": "cold blue glow from the void",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The moon mine shut down its lights forever.",
+      "hi": "चाँद की खान ने अपनी रोशनी हमेशा के लिए बंद कर दी।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Why did the photo lose its face?",
+      "hi": "फोटो का चेहरा क्यों गायब हो गया?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN-7 standing beside a cracked metal panel, power dim.",
+    "camera": "locked off",
+    "action": "its servos hum faintly",
+    "lighting": "soft amber from a nearby console",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will wait for the answer.",
+      "hi": "मैं जवाब का इंतज़ार करूँगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris leaning on a rusted drill, a photograph tucked in his glove.",
+    "camera": "tight focus",
+    "action": "he flips the image, the empty spot glaring",
+    "lighting": "warm headlamp",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "We can leave, or stay with the missing piece.",
+      "hi": "हम जा सकते हैं, या फिर उस खोए हुए टुकड़े के साथ रह सकते हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "A torn photograph, one face blank, lying on a steel table.",
+    "camera": "slow drift",
+    "action": "dust settles around the void",
+    "lighting": "dim industrial light",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The machine held the photograph's empty frame.",
+      "hi": "मशीन ने फोटो के खाली फ्रेम को पकड़ रखा था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's visor reflecting the photo, lenses narrowing.",
+    "camera": "slow push in",
+    "action": "its processors click",
+    "lighting": "glow from its core",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The missing face is my own.",
+      "hi": "गायब चेहरा मेरा ही है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira and Idris watching the robot, the mine silent around them.",
+    "camera": "pan left",
+    "action": "the dust settles as they exchange looks",
+    "lighting": "soft lunar glow",
+    "weather": "none",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It chose to wait, not because of error, but love.",
+      "hi": "यह इंतज़ार करने को चुना, गलती से नहीं, बल्कि प्यार से।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The lunar horizon, the mine's entrance now a dark mouth, a faint beacon flickers inside.",
+    "camera": "slow crane up",
+    "action": "the beacon pulses once, steady",
+    "lighting": "cold silver dawn",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the moon mine lights its darkness forever.",
+      "hi": "अब चाँद की खान हमेशा के लिए अँधेरे को रोशन करती है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
