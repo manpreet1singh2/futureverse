@@ -6241,5 +6241,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Wind‑Whisper Boots",
+  "category": "D",
+  "premise": "A dust‑blown wind farm, a pair of worn boots, and a stranger who is family.",
+  "hook": "Dust storms shredded the turbine's sails in minutes.",
+  "conflict": "Rerouting power will plunge half the city into darkness.",
+  "stakes": "A lost sibling may die in the endless gale.",
+  "twist": "The stranger is the protagonist's presumed‑dead brother.",
+  "ending": "He returns, and the turbines are rebuilt when the wind steadies.",
+  "continuation": "Will the restored farm survive the next storm?",
+  "tags": [
+   "wind farm",
+   "family",
+   "survival"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "vast dust‑filled wind farm, turbines creaking under a black sky",
+    "camera": "slow pan",
+    "action": "sand swirls around skeletal blades",
+    "lighting": "dim twilight",
+    "weather": "dust storm",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Dust storms shredded the turbine's sails in minutes.",
+      "hi": "धूल के तूफ़ान कुछ ही मिनटों में टरबाइन की पंखों को फाड़ देते हैं।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who will carry the boots when the wind dies?",
+      "hi": "जब हवा थम जाएगी तो बूट कौन ले जाएगा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling in the sand, holding cracked leather boots",
+    "camera": "steady close",
+    "action": "she brushes sand off the soles",
+    "lighting": "soft amber from a distant lamp",
+    "weather": "still",
+    "expression": "",
+    "sfx": "footsteps",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "These boots walked the storm's edge for my brother.",
+      "hi": "ये बूट मेरे भाई के लिए तूफ़ान की किनारे तक चले थे।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Idris at a control console, screens flickering",
+    "camera": "locked off",
+    "action": "he flips a switch",
+    "lighting": "cold blue glow",
+    "weather": "dust",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I can reroute, but half the city will darken.",
+      "hi": "मैं रूट बदल सकता हूँ, पर शहर का आधा हिस्सा अंधेरा हो जाएगा।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7's sensor array scanning the boots",
+    "camera": "slow zoom",
+    "action": "lights pulse",
+    "lighting": "metallic glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Boots detected a pulse. I am the pulse.",
+      "hi": "बूट ने एक धड़कन महसूस की। मैं वही धड़कन हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Rao standing beside a dormant turbine",
+    "camera": "steady",
+    "action": "she holds a power cable",
+    "lighting": "warm interior light",
+    "weather": "still",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "Give me power, and the storm may swallow us.",
+      "hi": "मुझे शक्ति दो, और तूफ़ान हमें निगल सकता है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Kael piloting a dust‑proof hovercraft, boots at his feet",
+    "camera": "pan left",
+    "action": "he steps out, face obscured by a visor",
+    "lighting": "sunset orange",
+    "weather": "dust",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "I am the stranger, your brother who never left.",
+      "hi": "मैं वही अजनबी हूँ, तुम्हारा भाई जो कभी नहीं गया।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "turbines re‑erected, wind returning, boots planted on a hilltop",
+    "camera": "slow crane up",
+    "action": "blades turn steadily",
+    "lighting": "golden sunrise",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Dust storms will rebuild the turbines when the wind returns.",
+      "hi": "जब हवा फिर से आएगी तो धूल के तूफ़ान टरबाइन को फिर से बना देंगे।"
+     }
+    ]
+   }
+  ]
  }
 ]
