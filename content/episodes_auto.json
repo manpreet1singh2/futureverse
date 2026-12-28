@@ -6551,5 +6551,170 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Echoes of the Sleeping Forge",
+  "category": "L",
+  "premise": "A repair bay of dormant robots on Teegarden b holds an unfinished song and a forbidden rule.",
+  "hook": "The violet sky of Teegarden b cracked at sunrise.",
+  "conflict": "A broken rule forbids powering a robot before the final note is sung.",
+  "stakes": "Without the note, the bay’s power will drain, sealing the robots forever.",
+  "twist": "The missing note is a child's lullaby, not a command.",
+  "ending": "The song finishes, the robots wake, and the rule rewrites itself.",
+  "continuation": "What did Mira hear when the last chord faded?",
+  "tags": [
+   "robots",
+   "song",
+   "rulebreak"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dusty repair bay on Teegarden b, rows of sleeping robots under a cracked dome",
+    "camera": "slow push in",
+    "action": "light filters through fissures",
+    "lighting": "soft violet dawn",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The violet sky of Teegarden b cracked at sunrise.",
+      "hi": "टीगार्डन बी के बैंगनी आसमान ने सूर्योदय पर फट गया।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who left the repair bay humming in silence?",
+      "hi": "कौन ने मरम्मत शेड को चुपचाप गुनगुनाते छोड़ दिया?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen kneeling beside a dormant robot, a cracked panel beside her",
+    "camera": "locked off",
+    "action": "she lifts a rusted switch",
+    "lighting": "warm amber from her headlamp",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I can’t power it until the final note is sung.",
+      "hi": "मैं इसे तब तक पावर नहीं दे सकती जब तक आखिरी स्वर नहीं गाया जाता।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale holding an old holo‑record, static flickering",
+    "camera": "slow drift left",
+    "action": "the holo plays a fragment of a melody",
+    "lighting": "blue glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It’s just a lullaby my mother sang.",
+      "hi": "ये बस वह लोरी है जो मेरी माँ गाती थीं।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "robot’s chest cavity, a dormant power core pulsing faintly",
+    "camera": "tight cut",
+    "action": "core remains dark",
+    "lighting": "dim red indicator",
+    "weather": "none",
+    "expression": "",
+    "sfx": "power down",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Rule 7: No activation before the song ends.",
+      "hi": "नियम सात: गीत खत्म होने से पहले सक्रिय नहीं करना।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira and Idris standing before the dormant line, the holo fading",
+    "camera": "slow pan right",
+    "action": "Mira lifts a small music box",
+    "lighting": "soft violet again",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "If I break the rule, the bots die.",
+      "hi": "अगर मैं नियम तोड़ूँगी तो रोबोट मर जाएंगे।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "If we stay silent, we lose them all.",
+      "hi": "अगर हम चुप रहें तो हम सबको खो देंगे।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira winding the music box, a single note rings clear",
+    "camera": "slow push in",
+    "action": "the note reverberates through the bay",
+    "lighting": "glow spreads across robot faces",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I’ll break the rule for the right reason.",
+      "hi": "मैं सही कारण से नियम तोड़ूँगी।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Listen, children, to the song that wakes steel.",
+      "hi": "सुनो बच्चों, वह गीत जो लोहे को जगाता है।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the bay alight, robots stirring, the violet sky now whole",
+    "camera": "slow crane up",
+    "action": "the music box closes, the humming rises",
+    "lighting": "bright dawn over Teegarden b",
+    "weather": "none",
+    "expression": "",
+    "sfx": "room",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "And the answer to who hummed was the lullaby itself.",
+      "hi": "और जो गुनगुनाया था, वह खुद लोरी थी।"
+     }
+    ]
+   }
+  ]
  }
 ]
