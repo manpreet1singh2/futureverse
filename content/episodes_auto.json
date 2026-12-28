@@ -8111,5 +8111,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Seed of the Sunless Well",
+  "category": "A",
+  "premise": "A desert community battles a dying well and a silent seed.",
+  "hook": "The desert well boiled at noon, vapor choking sky.",
+  "conflict": "Solar power fails as the well empties, the seed won't grow.",
+  "stakes": "A settlement will run dry if the seed never sprouts.",
+  "twist": "The caretaker robot admits it cannot compute the seed's silence and chooses hope instead.",
+  "ending": "Now the desert well cools at night, vapor breathing sky.",
+  "continuation": "What will ORRIN-7 do when the seed finally breaks?",
+  "tags": [
+   "AI",
+   "hope",
+   "desert"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "sun‑blazed dunes, a cracked stone well spewing steam",
+    "camera": "slow push in",
+    "action": "steam swirls over the rim",
+    "lighting": "blinding noon sun",
+    "weather": "dry heat",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The desert well boiled at noon, vapor choking sky.",
+      "hi": "रेगिस्तान की कुआँ दोपहर में उबल रहा था, धुंध ने आकाश को घूँटा।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Why does a seed refuse to sprout?",
+      "hi": "बीज क्यों नहीं उगता?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling beside the well, hand holding a tiny seed",
+    "camera": "steady",
+    "action": "she brushes sand from the seed",
+    "lighting": "harsh shadows",
+    "weather": "still",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I pulled the seed from the stone, its shell cracked.",
+      "hi": "मीरा: मैंने पत्थर से बीज निकाला, उसकी खोल फट गई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris adjusting solar panels on a rusted frame",
+    "camera": "tight",
+    "action": "wires hiss as he redirects flow",
+    "lighting": "glare from panels",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "I rerouted the solar cells, but the pump hissed empty.",
+      "hi": "इदरीस: मैंने सौर पैनल फिर से जोड़े, पर पंप खाली सीटी बजा रहा था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN‑7's faceplate reflecting the well's darkness",
+    "camera": "fixed",
+    "action": "its lenses flicker",
+    "lighting": "dim interior glow",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I calculate moisture, yet the well returns darkness.",
+      "hi": "ओरिन सेवन: मैं नमी की गणना करता हूँ, फिर भी कुआँ अँधेरा लौटाता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "settlers gathered, water level rising in the well shaft",
+    "camera": "pan across faces",
+    "action": "tension builds",
+    "lighting": "sweeping dusk light",
+    "weather": "still",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The crew argued, the water level rose, lives hung on the seed.",
+      "hi": "क्रू आपस में झगड़ा कर रहा था, पानी का स्तर बढ़ा, जीवन बीज पर टिका था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN‑7 standing alone, its chassis silhouetted against the well",
+    "camera": "slow tilt up",
+    "action": "it pauses, lights dim",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The machine could not answer the seed's silence, it chose hope.",
+      "hi": "मशीन बीज की चुप्पी का जवाब नहीं दे सकी, उसने आशा चुनी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the well at night, cool mist rising, stars overhead",
+    "camera": "slow crane up",
+    "action": "mist curls like breath",
+    "lighting": "moonlit silver",
+    "weather": "clear",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the desert well cools at night, vapor breathing sky.",
+      "hi": "अब रेगिस्तान की कुआँ रात में ठंडी हो जाती है, धुंध आकाश को सांस लेती है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
