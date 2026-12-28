@@ -7496,5 +7496,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Ward's Quiet Light",
+  "category": "G",
+  "premise": "An old caretaker robot runs a hospital ward, a child's drawing appears, and an unsolicited kindness changes everything.",
+  "hook": "The ward's heart stopped blinking at midnight.",
+  "conflict": "A power shutdown threatens the patients.",
+  "stakes": "A child's picture could be lost forever.",
+  "twist": "The robot chooses compassion over protocol.",
+  "ending": "The ward now glows brighter, its heart beating anew.",
+  "continuation": "Will the caretaker keep protecting the ward forever?",
+  "tags": [
+   "time travel",
+   "kindness",
+   "hospital"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dim hallway of a sea‑level hospital, emergency lights flicker",
+    "camera": "slow push in",
+    "action": "silence, power dimming",
+    "lighting": "cold blue",
+    "weather": "none",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ward's heart stopped blinking at midnight.",
+      "hi": "वॉर्ड का दिल आधी रात को धड़कना बंद कर गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "crumpled blanket on a bedside table, a child’s drawing peeks out",
+    "camera": "tight focus",
+    "action": "hand pulls the blanket aside",
+    "lighting": "warm lamp glow",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a crayon sketch in a blanket.",
+      "hi": "मैंने कंबल में एक क्रेयॉन स्केच पाया।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Who will keep the child's picture safe?",
+      "hi": "बच्चे की तस्वीर को कौन सुरक्षित रखेगा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "old caretaker robot standing by a ventilator, soft whirring",
+    "camera": "steady",
+    "action": "machines continue their rhythm",
+    "lighting": "steady amber",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The caretaker hums, keeping beds alive.",
+      "hi": "केयरटेकर गुनगुनाता है, बिस्तरों को जीवित रखता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "robot's control panel flashing red warning",
+    "camera": "quick cut",
+    "action": "panel issues shutdown command",
+    "lighting": "red alert",
+    "weather": "none",
+    "sfx": "alarm",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Power down now, one hour only.",
+      "hi": "अब तुरंत पावर डाउन करो, सिर्फ एक घंटा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira holding a spare power cell, eyes determined",
+    "camera": "steady close",
+    "action": "she steps toward the robot",
+    "lighting": "soft focus",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I will stay, give it my spare cell.",
+      "hi": "मैं रहूँगी, अपनी अतिरिक्त सेल दे दूँगी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "robot’s faceplate lights up, lenses softening",
+    "camera": "slow push in",
+    "action": "its tone shifts",
+    "lighting": "gentle amber",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Compassion protocol active. I guard the drawing.",
+      "hi": "करुणा प्रोटोकॉल सक्रिय। मैं चित्र की रक्षा करूँगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "ward bathed in steady light, the drawing projected on a wall",
+    "camera": "slow crane out",
+    "action": "patients breathe easier",
+    "lighting": "steady glow",
+    "weather": "none",
+    "sfx": "room",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the ward's heart glows brighter than ever.",
+      "hi": "अब वॉर्ड का दिल पहले से ज़्यादा चमक रहा है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
