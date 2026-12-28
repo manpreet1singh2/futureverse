@@ -7026,5 +7026,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Blanket Ferry",
+  "category": "E",
+  "premise": "A sea‑floor ferry must cross a shattered trench with only a lost blanket and a mistaken decision.",
+  "hook": "The ferry's hull cracked as darkness fell.",
+  "conflict": "The navigation blanket is missing and the hull is failing.",
+  "stakes": "The crew will be swept into the abyss.",
+  "twist": "A mistaken release of ballast lifts the deck and catches a drifting blanket.",
+  "ending": "It did— the blanket guided us, and darkness lifted.",
+  "continuation": "How will the crew remember the blanket’s sacrifice?",
+  "tags": [
+   "ferry",
+   "blanket",
+   "mistake"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Lantern City Nine ferry trembling over a black trench, faint bioluminescent glow.",
+    "camera": "steady pan",
+    "action": "hull groans, water pressure spikes",
+    "lighting": "cold blue",
+    "weather": "still",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry's hull cracked as darkness fell.",
+      "hi": "फेरी का खोल अंधेरा छा जाने पर फट गया।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Can a blanket become our compass?",
+      "hi": "क्या एक कंबल हमारा दिशा‑निर्देश बन सकता है?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira clutching an empty storage locker, eyes narrowed.",
+    "camera": "locked on",
+    "action": "she searches the deck",
+    "lighting": "soft amber",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We lost the navigation blanket; we can't plot depth.",
+      "hi": "हमने नेविगेशन कंबल खो दिया; अब गहराई नहीं पता चल रही।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7's faceplate reflecting the trench.",
+    "camera": "slow tilt",
+    "action": "its servos hum",
+    "lighting": "dim red",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will steer by the storm's echo.",
+      "hi": "मैं तूफ़ान की गूँज से चलूँगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira looking at the rising tide on the port side.",
+    "camera": "steady",
+    "action": "waves surge",
+    "lighting": "gray",
+    "weather": "heavy water",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "If we turn back, the tide will crush the docks.",
+      "hi": "अगर हम वापस मुड़ेंगे तो ज्वार डॉक को कुचल देगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7's arm releasing ballast valves.",
+    "camera": "quick cut",
+    "action": "the deck rises",
+    "lighting": "flickering",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Mistake: I released the ballast, raising the deck.",
+      "hi": "गलती: मैंने बैलास्ट छोड़ दिया, जिससे डेक ऊपर उठ गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "A drifting blanket catches on the lifted deck, sealing a breach.",
+    "camera": "slow pull back",
+    "action": "water rushes away",
+    "lighting": "soft green",
+    "weather": "calm",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The lifted deck caught a drifting blanket, sealing the breach.",
+      "hi": "ऊँचा हुआ डेक एक तैरते कंबल को पकड़ गया, दरार को बंद कर दिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The ferry gliding under a dim sunrise, darkness receding.",
+    "camera": "steady crane up",
+    "action": "the vessel steadies",
+    "lighting": "warm gold",
+    "weather": "clear",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It did— the blanket guided us, and darkness lifted.",
+      "hi": "ऐसा ही हुआ— कंबल ने हमारा मार्ग दिखाया, और अंधेरा छंट गया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
