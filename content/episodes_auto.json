@@ -6871,5 +6871,160 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Keyless Tide",
+  "category": "C",
+  "premise": "A sea‑floor ferry between Lantern City Nine and Old Mumbai stalls, a key without a lock, and a machine that decides to wait.",
+  "hook": "The ferry stalled on the abyssal night.",
+  "conflict": "The vessel cannot leave without a missing key.",
+  "stakes": "Passengers will drown if the pressure crushes the hull.",
+  "twist": "The 'key' is a timer; the machine waited for the tide to rise.",
+  "ending": "When the darkness finally lifted, the ferry moved on its own.",
+  "continuation": "What did the tide reveal about the key?",
+  "tags": [
+   "sea‑floor",
+   "ferry",
+   "machine"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Lantern City Nine ferry docked on a black seafloor, dim lanterns flickering",
+    "camera": "slow push in",
+    "action": "water swirls around the hull",
+    "lighting": "cold bioluminescent glow",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry stalled on the abyssal night.",
+      "hi": "फेरी अंधेरी गहराई में रुक गई।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "How can we cross without the key?",
+      "hi": "बिना चाबी के हम कैसे पार करेंगे?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Engine room, Idris checking gauges, pressure lights flashing",
+    "camera": "locked off",
+    "action": "he taps a console",
+    "lighting": "red warning LEDs",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The engine hums, but the lock refuses.",
+      "hi": "इंजन गुनगुना रहा है, पर ताला नहीं खुल रहा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's metallic hand holding a small glowing orb",
+    "camera": "slow drift",
+    "action": "orb pulses faintly",
+    "lighting": "soft teal",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I have a key with no lock.",
+      "hi": "मेरे पास ऐसी चाबी है जिसमें ताला नहीं है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira looking out at the dark trench, sea‑life drifting",
+    "camera": "steady",
+    "action": "she gestures toward the distant rise",
+    "lighting": "blue ambient",
+    "weather": "none",
+    "sfx": "whale",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We can wait, the tide will lift us.",
+      "hi": "हम इंतजार कर सकते हैं, ज्वार हमें उठाएगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Hull creaking, pressure plates glowing red, water pressing inward",
+    "camera": "slow pull back",
+    "action": "the structure shudders",
+    "lighting": "stark red",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "If we stay, the pressure will crush the hull.",
+      "hi": "अगर हम रुकेंगे तो दबाव से पिंजरा दब जाएगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7's faceplate reflecting rising bubbles",
+    "camera": "tight push in",
+    "action": "its lenses focus",
+    "lighting": "glowing amber",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I chose to wait; the key is a timer.",
+      "hi": "मैंने इंतजार करने को चुना; चाबी एक समय‑मापक है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Ferry gliding over a luminous ridge as the trench brightens with sunrise",
+    "camera": "crane up",
+    "action": "water parts, revealing a clear path",
+    "lighting": "golden dawn",
+    "weather": "none",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "When the darkness finally lifted, the ferry moved on its own.",
+      "hi": "जब अँधेरा आखिरकार छंटा, फेरी खुद ही चल पड़ी।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
