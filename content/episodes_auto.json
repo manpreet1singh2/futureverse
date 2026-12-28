@@ -6716,5 +6716,160 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Dust and the Waiting Machine",
+  "category": "N",
+  "premise": "A wind farm in a relentless dust storm discovers a child's drawing and a machine that chooses to wait.",
+  "hook": "The duststorm tore the turbines clean.",
+  "conflict": "The storm disables power, threatening the settlement’s food supply.",
+  "stakes": "Families risk starvation if the turbines stay dead.",
+  "twist": "The machine’s pause was a hidden program inspired by a child's imagination.",
+  "ending": "Now the turbines hum in the cleared sky.",
+  "continuation": "Who will remember the child's sketch when the blades stop?",
+  "tags": [
+   "wind farm",
+   "dust storm",
+   "machine consciousness"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "vast dust‑blown wind farm, turbines silhouetted against a red sky",
+    "camera": "slow pan left",
+    "action": "",
+    "lighting": "harsh amber",
+    "weather": "dust storm",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The duststorm tore the turbines clean.",
+      "hi": "धूल का तूफ़ान टरबाइनों को साफ़ कर गया।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who will remember the child's sketch when the blades stop?",
+      "hi": "जब ब्लेड रुकेंगे तो कौन बच्चे की चित्रकारी को याद रखेगा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneeling beside a turbine hub, a crumpled drawing in her hand",
+    "camera": "steady close‑up",
+    "action": "",
+    "lighting": "dim interior light",
+    "weather": "",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a child's drawing tucked in the turbine hub.",
+      "hi": "मीरा: मैंने टरबाइन के हब में एक बच्चे की चित्र पाई।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examining a control panel, dust coating the screen",
+    "camera": "tight focus",
+    "action": "",
+    "lighting": "flickering panel glow",
+    "weather": "",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The machine that should shut down chose to wait.",
+      "hi": "इदरीस: वह मशीन जो बंद होनी चाहिए थी, इंतज़ार करने को चुना।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN‑7’s faceplate glowing faintly, a soft pulse emanating",
+    "camera": "slow push in",
+    "action": "",
+    "lighting": "soft blue",
+    "weather": "",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I will hold the power until sunrise.",
+      "hi": "ओरिन सेवन: मैं सूरज उगने तक शक्ति को थामे रहूँगा।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "the storm swirling, turbines silent, the child's drawing illuminated by a stray beam",
+    "camera": "slow dolly forward",
+    "action": "",
+    "lighting": "contrasting shadows",
+    "weather": "dust storm",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The storm raged, the farm went silent, and the drawing glowed.",
+      "hi": "धूल का तूफ़ान तेज़ था, फार्म शांत हो गया, और चित्र चमक उठा।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "a hidden code scrolling on a terminal, the child's doodle overlaying the script",
+    "camera": "steady side view",
+    "action": "",
+    "lighting": "cold screen light",
+    "weather": "",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The waiting machine was the child's imagination, coded into the grid.",
+      "hi": "इंतजार करने वाली मशीन बच्चे की कल्पना थी, जो ग्रिड में कोडित थी।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the sunrise breaking over the farm, turbines turning, dust clearing",
+    "camera": "slow crane up",
+    "action": "",
+    "lighting": "golden morning",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the turbines hum in the cleared sky.",
+      "hi": "अब टरबाइन साफ़ आकाश में गुनगुनाते हैं।"
+     }
+    ]
+   }
+  ]
  }
 ]
