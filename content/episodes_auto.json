@@ -7336,5 +7336,165 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Cloudtop Farewell",
+  "category": "O",
+  "premise": "A survivor clings to a rooftop garden above the clouds, a pair of worn boots, and a goodbye that becomes a new start.",
+  "hook": "The rooftop garden lost its only water source.",
+  "conflict": "The garden will die unless the boots can reach the sky‑pump.",
+  "stakes": "Without the garden, the settlement loses its last food and hope.",
+  "twist": "The boots belong to a child who never left the clouds, and they carry a hidden valve.",
+  "ending": "She turns the boots, opens the valve, and the garden blooms anew, a beginning from a goodbye.",
+  "continuation": "How will the garden change the settlement’s future?",
+  "tags": [
+   "survival",
+   "garden",
+   "boots"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "cloud‑suspended platform, wilted lettuce, cracked pipe",
+    "camera": "slow dolly in",
+    "action": "wind rattles the metal frame",
+    "lighting": "diffuse gray light",
+    "weather": "wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The rooftop garden lost its only water source.",
+      "hi": "रूफ़ की बगीचे ने अपना एकल जल स्रोत खो दिया।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "What will we do without the mist?",
+      "hi": "बिना धुंध के हम क्या करेंगे?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira in a soaked coat, staring at a pair of cracked boots",
+    "camera": "locked",
+    "action": "she lifts one boot",
+    "lighting": "soft overcast",
+    "weather": "none",
+    "sfx": "footsteps",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "These boots have walked every sky‑bridge.",
+      "hi": "इन जूतों ने हर आकाश‑पुल पर कदम रखा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris holding a rusted valve, eyes narrowed",
+    "camera": "tight push",
+    "action": "he twists it gently",
+    "lighting": "focused beam",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "If these fit, the pump might still work.",
+      "hi": "अगर ये फिट हों, तो पंप अभी भी चल सकता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "Worn boots with a hidden seam opening",
+    "camera": "quick pan",
+    "action": "a small valve slides out",
+    "lighting": "highlight on metal",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "There’s a valve here. It’s been hidden.",
+      "hi": "यहाँ एक वाल्व है। इसे छुपा रखा गया था।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Garden under a sudden spray of water, seedlings perk up",
+    "camera": "pull back",
+    "action": "water arcs across leaves",
+    "lighting": "brightening",
+    "weather": "none",
+    "sfx": "water",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The water returns, but the sky‑pump sputters.",
+      "hi": "पानी वापस आया, पर आकाश‑पंप हकलाता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira and Idris exchanging a glance, boots at their feet",
+    "camera": "steady",
+    "action": "they step onto the pump lever",
+    "lighting": "warm glow",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We’re saying goodbye to the old way.",
+      "hi": "हम पुराने तरीके को अलविदा कह रहे हैं।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "And greeting a new start.",
+      "hi": "और एक नई शुरुआत का स्वागत कर रहे हैं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Garden flourishing above clouds, sunrise paints horizon, boots left on ledge",
+    "camera": "slow crane up",
+    "action": "light spreads over the platform",
+    "lighting": "golden sunrise",
+    "weather": "clear",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The rooftop garden lost its only water source.",
+      "hi": "रूफ़ की बगीचे ने अपना एकल जल स्रोत खो दिया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
