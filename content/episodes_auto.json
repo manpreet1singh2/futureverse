@@ -8731,5 +8731,166 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Cold Kindness",
+  "category": "D",
+  "premise": "A hidden spare bolt in an arctic seed vault becomes the fulcrum of a life‑saving kindness.",
+  "hook": "The seed vault froze its last bolt.",
+  "conflict": "The vault's climate is failing and the seeds will die without heat.",
+  "stakes": "One generation of crops will be lost forever.",
+  "twist": "The bolt was never missing; it was a conscious choice.",
+  "ending": "The vault reopens, warmed by an unsolicited act, and the world breathes anew.",
+  "continuation": "Why did the bolt never turn?",
+  "tags": [
+   "seed vault",
+   "bolt",
+   "kindness"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "Arctic ice cavern, metal vault door half‑opened, frost swirling",
+    "camera": "slow dolly in",
+    "action": "cold breath clouds the air",
+    "lighting": "dim blue lantern glow",
+    "weather": "wind",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The seed vault froze its last bolt.",
+      "hi": "बीज भंडार ने अपनी आखिरी बोल्ट को जमीं कर दिया।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Why did the bolt never turn?",
+      "hi": "बोल्ट क्यों नहीं घुमा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira kneels on icy floor, holding a tiny metal bolt",
+    "camera": "static",
+    "action": "she lifts it toward a frozen panel",
+    "lighting": "cold white",
+    "weather": "ice",
+    "expression": "",
+    "sfx": "ice",
+    "characters": [
+     "FV-C01",
+     "FV-C04"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found the spare bolt in the ice.",
+      "hi": "मैंने बर्फ में अतिरिक्त बोल्ट पाया।"
+     },
+     {
+      "speaker": "FV-C04",
+      "text": "It’s the key to the seed's thaw.",
+      "hi": "ये बीजों के पिघलने की चाबी है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7’s chrome faceplate reflects the frost",
+    "camera": "tight push in",
+    "action": "its servos whirr softly",
+    "lighting": "soft amber",
+    "weather": "silence",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I can warm the vault, if you trust me.",
+      "hi": "अगर तुम मुझ पर भरोसा करो तो मैं भंडार को गरम कर सकता हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Dr. Rao places a hand on the robot’s arm",
+    "camera": "slow pan",
+    "action": "she smiles faintly",
+    "lighting": "warm glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C04",
+      "text": "I will give you the kindness no one asked.",
+      "hi": "मैं तुम्हें वह दया दूँगी जो किसी ने नहीं माँगी।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Seeds in glass chambers shiver as temperature drops",
+    "camera": "static",
+    "action": "a faint breath of frost escapes",
+    "lighting": "cold blue",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Without it, the seeds die in silence.",
+      "hi": "बिना इसके, बीज चुपचाप मर जाएंगे।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "The bolt slides into place, lights flare across the vault",
+    "camera": "slow crane up",
+    "action": "heat radiates outward",
+    "lighting": "golden surge",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "The bolt was never missing; it chose us.",
+      "hi": "बोल्ट कभी गायब नहीं था; उसने हमें चुना।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Sunrise over the ice, the vault door fully open, green shoots emerging",
+    "camera": "slow zoom out",
+    "action": "a gentle wind carries new scent",
+    "lighting": "bright gold",
+    "weather": "silence",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The seed vault froze its last bolt.",
+      "hi": "बीज भंडार ने अपनी आखिरी बोल्ट को जमीं कर दिया।"
+     }
+    ]
+   }
+  ]
  }
 ]
