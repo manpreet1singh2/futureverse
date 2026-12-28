@@ -8266,5 +8266,316 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Missing Face Ferry",
+  "category": "K",
+  "premise": "A sea‑floor ferry carries a photograph missing a face; a lie told to protect love changes the voyage.",
+  "hook": "The ferry left Lantern City with a dead passenger.",
+  "conflict": "The ferry stalls at the trench, crew need the missing bolt to cross.",
+  "stakes": "If they turn back, Old Mumbai will lose its last supply run.",
+  "twist": "The missing bolt is the photograph’s hidden face, a memory kept alive by a lie.",
+  "ending": "The captain drops the photo, the bolt slides in, and the ferry sails on, love unmasked.",
+  "continuation": "Will the truth behind the missing face ever surface again?",
+  "tags": [
+   "sea‑floor",
+   "photo",
+   "lie",
+   "love"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "Lantern City Nine’s glowing dock, the ferry gliding into darkness of the trench",
+    "camera": "slow dolly forward",
+    "action": "water swirls around the hull",
+    "lighting": "cold bioluminescent glows",
+    "weather": "silent",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry left Lantern City with a dead passenger.",
+      "hi": "फेरी लैन्टर्न सिटी से एक मृत यात्री के साथ निकली।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Inside the ferry, Mira holds a cracked photograph, one face blank",
+    "camera": "pan left to right",
+    "action": "she lifts the photo",
+    "lighting": "soft amber from control panels",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I keep this picture because the truth would break them.",
+      "hi": "मैं यह तस्वीर रखती हूँ क्योंकि सच्चाई उन्हें तोड़ देगी।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Idris at the engine console, gauges flashing red",
+    "camera": "tight on his hands",
+    "action": "he taps a warning",
+    "lighting": "blue diagnostic glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "We’re missing the bolt that locks the thrust vents.",
+      "hi": "हम थ्रस्ट वेंट्स को लॉक करने वाला बोल्ट खो रहे हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN-7’s metal hand holding the photograph’s edge",
+    "camera": "slow push in",
+    "action": "the hand trembles slightly",
+    "lighting": "cold metal shine",
+    "weather": "none",
+    "expression": "",
+    "sfx": "metal",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Bolt located. Identity unknown.",
+      "hi": "बोल्ट मिल गया। पहचान अज्ञात।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael glances at the photo, eyes widening",
+    "camera": "steady",
+    "action": "he whispers",
+    "lighting": "flickering emergency light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "You hid her face to keep the promise you made to her.",
+      "hi": "तुमने उसका चेहरा छुपाया ताकि तुमने जो वादा किया था वह निभा सको।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Mira tears the blank spot, revealing a tiny metal shard shaped like a bolt",
+    "camera": "tight on the shard",
+    "action": "the shard slides into the engine slot",
+    "lighting": "glint of metal",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "It was never a missing bolt; it was her memory.",
+      "hi": "यह कभी बोल्ट नहीं था; यह उसकी याद थी।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "Insertion complete.",
+      "hi": "इन्सर्शन पूरा हुआ।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "Ferry bursts through the trench, lanterns blazing, Old Mumbai’s seawall visible ahead",
+    "camera": "crane up, then forward",
+    "action": "the vessel surges forward",
+    "lighting": "warm gold from Mumbai",
+    "weather": "silent",
+    "expression": "",
+    "sfx": "rise",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The ferry left Lantern City with a dead passenger.",
+      "hi": "फेरी लैन्टर्न सिटी से एक मृत यात्री के साथ निकली।"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Market of the Empty Bowl",
+  "category": "L",
+  "premise": "At a drifting orbital night market, a bowl of rice reveals a hidden family.",
+  "hook": "The night market sold a bowl of darkness.",
+  "conflict": "A stranger claims a lost kinship amidst a bustling market.",
+  "stakes": "A missing brother could be lost forever if the truth is denied.",
+  "twist": "The stranger is the protagonist's sibling, presumed dead in a shipwreck.",
+  "ending": "The empty bowl becomes the proof of reunion.",
+  "continuation": "Will the market ever serve a bowl that isn't empty?",
+  "tags": [
+   "family",
+   "orbit",
+   "market"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "orbital ring lit by lantern stalls, crowds flowing like neon rivers",
+    "camera": "slow dolly left",
+    "action": "lights flicker as a vendor hands a steaming bowl",
+    "lighting": "cool blue with warm stall glows",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The night market sold a bowl of darkness.",
+      "hi": "रात के बाजार ने अंधेरे का एक कटोरा बेचा।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who handed me the steaming bowl?",
+      "hi": "किसने मुझे वो गरम कटोरा दिया?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira at a stall, grains of rice glinting under LED lights",
+    "camera": "locked off",
+    "action": "she scoops rice into the bowl",
+    "lighting": "warm amber from the stall",
+    "weather": "none",
+    "expression": "",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I cooked the rice from the old Earth seed.",
+      "hi": "मीरा: मैंने पुरानी धरती के बीज से चावल पकाए।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris watching a lone figure sit across the table, neon reflections on his visor",
+    "camera": "slow push in",
+    "action": "the stranger lifts the bowl",
+    "lighting": "sharp neon pink",
+    "weather": "none",
+    "expression": "",
+    "sfx": "voices",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The stranger sat opposite, eyes like the market's neon.",
+      "hi": "इदरीस: अजनबी सामने बैठा था, उसकी आँखें बाजार की नीयन जैसी थीं।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "Kael hovering nearby, thrusters humming, glances between Mira and the stranger",
+    "camera": "steady pan",
+    "action": "the stranger speaks",
+    "lighting": "mixed shadows and stall light",
+    "weather": "none",
+    "expression": "",
+    "sfx": "static",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "He claimed to be my brother, lost in the void.",
+      "hi": "केल: उसने कहा कि वह मेरा भाई है, जो खालीपन में खो गया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira's hand trembles, a scar on the stranger's cheek catches the glow",
+    "camera": "slow drift right",
+    "action": "she recognizes the mark",
+    "lighting": "soft halo from a nearby lantern",
+    "weather": "none",
+    "expression": "",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I recognized his scar from the shipwreck years ago.",
+      "hi": "मीरा: मैंने उसकी जख्म को सालों पहले के जहाज़ डुबकी से पहचाना।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "the bowl now empty, steam rising like ghostly sighs",
+    "camera": "tight tilt up",
+    "action": "the stranger places his hand over the rim",
+    "lighting": "dim, focus on the bowl",
+    "weather": "none",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The bowl was empty, but his story filled it.",
+      "hi": "इदरीस: कटोरा खाली था, पर उसकी कहानी ने उसे भर दिया।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the market ring from above, stalls glowing, a lone figure and a bowl under a single light",
+    "camera": "slow crane up",
+    "action": "the camera circles back to the opening stall",
+    "lighting": "cool twilight of the ring",
+    "weather": "none",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The night market sold a bowl of darkness.",
+      "hi": "रात के बाजार ने अंधेरे का एक कटोरा बेचा।"
+     }
+    ]
+   }
+  ]
  }
 ]
