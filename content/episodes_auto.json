@@ -7806,5 +7806,310 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Ladder to Dawn",
+  "category": "M",
+  "premise": "A school aboard a slow starship records a child's laugh that becomes a farewell and a seed.",
+  "hook": "The starship's syllabus erased the last lesson.",
+  "conflict": "A recorded laugh is lost before the final transmission.",
+  "stakes": "Students may never remember the day the ship left the void.",
+  "twist": "The laugh was a code to open a hidden hatch, the goodbye a launch.",
+  "ending": "They step into new stars, the ladder they pulled down becomes the climb forward.",
+  "continuation": "What will the first class find beyond the sealed hatch?",
+  "tags": [
+   "school",
+   "starship",
+   "mystery"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "interior of a dim hallway, rows of floating desks, a glowing ladder descending into darkness",
+    "camera": "slow dolly forward",
+    "action": "soft lights flicker as the ladder slides down",
+    "lighting": "cold blue, pulse from the ladder",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The starship's syllabus erased the last lesson.",
+      "hi": "स्टारशिप का पाठ्यक्रम आखिरी पाठ मिटा गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen at a console, eyes on a holo-screen showing a child's laugh waveform",
+    "camera": "tight on screen",
+    "action": "she presses play",
+    "lighting": "green data glow",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I hear the laugh again, like a secret in the wind.",
+      "hi": "मैं फिर से वो हँसी सुनती हूँ, जैसे हवा में कोई राज़।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale's hand holding a worn wooden ladder rung, etched with symbols",
+    "camera": "steady close",
+    "action": "he turns it over",
+    "lighting": "warm amber from his wrist lamp",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "It feels like a goodbye I never gave.",
+      "hi": "लगता है जैसे वो अलविदा जो मैंने कभी नहीं कहा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "A small recorder blinking red, the playback button flashing",
+    "camera": "quick cut",
+    "action": "Mira taps it",
+    "lighting": "red LED glow",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Play it one more time.",
+      "hi": "इसे एक बार और चलाओ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "The recorded laugh echoes, reverberating through the corridor, lights pulse in rhythm",
+    "camera": "pan along the ladder",
+    "action": "students gather, faces lit by the sound",
+    "lighting": "synchronised pulse",
+    "weather": "none",
+    "sfx": "voices",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A farewell hidden in the child's joy.",
+      "hi": "बच्चे की खुशी में छिपा एक विदाई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira and Idris stare as the ladder's base shifts, revealing a sealed hatch opening",
+    "camera": "push in on hatch",
+    "action": "the hatch slides, starfield floods in",
+    "lighting": "bright white starlight",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "The laugh was a key.",
+      "hi": "वो हँसी एक चाबी थी।"
+     },
+     {
+      "speaker": "FV-C02",
+      "text": "Our goodbye just became a beginning.",
+      "hi": "हमारी विदाई अब एक शुरुआत बन गई।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "The starship glides into a nebula, the ladder now a bridge of light toward new worlds",
+    "camera": "slow crane up",
+    "action": "the ship accelerates, stars streak",
+    "lighting": "vivid nebula colors",
+    "weather": "none",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The starship's syllabus erased the last lesson.",
+      "hi": "स्टारशिप का पाठ्यक्रम आखिरी पाठ मिटा गया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
+ },
+ {
+  "title": "The Kitchen Light",
+  "category": "J",
+  "premise": "In a lone lighthouse kitchen, a recorded laugh and an unsolicited kindness reveal a hidden truth.",
+  "hook": "The night the kitchen lights never burned again.",
+  "conflict": "A power surge threatens the keeper’s only heat source.",
+  "stakes": "Cold will claim the keeper before sunrise.",
+  "twist": "The recorded laugh belongs to the keeper’s lost child, stored in the old GPU parser’s echo.",
+  "ending": "He shares the laugh, and the old machine hums back to life, lighting the kitchen anew.",
+  "continuation": "What will the keeper do with the sudden warmth?",
+  "tags": [
+   "lighthouse",
+   "kindness",
+   "memory"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "dim kitchen, copper stove, rain pattering on the window",
+    "camera": "static",
+    "action": "the flame sputters out",
+    "lighting": "flickering orange then darkness",
+    "weather": "rain",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The night the kitchen lights never burned again.",
+      "hi": "रात जब रसोई की बत्तियाँ फिर कभी नहीं जलीं।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen at the counter, hands on a cracked ceramic mug",
+    "camera": "slow push in",
+    "action": "she leans forward",
+    "lighting": "soft lamplight",
+    "weather": "rain",
+    "sfx": "water",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I heard the recorder click when the power died.",
+      "hi": "मीरा सोलेन: बिजली गिरते ही मैंने रिकॉर्डर की क्लिक आवाज़ सुनी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "old handheld recorder glowing faintly",
+    "camera": "tight focus",
+    "action": "a red LED pulses",
+    "lighting": "emerald glow",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A laugh loops forever, a child's echo trapped in code.",
+      "hi": "एक हँसी अनंत तक दोहराती रही, बच्चे की गूँज कोड में फँसी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale checking a tangled wire bundle behind the stove",
+    "camera": "handheld",
+    "action": "he pulls a thin copper strand",
+    "lighting": "dim",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "If I reroute this, the parser might wake.",
+      "hi": "इदरीस वैले: अगर मैं इसे फिर से रूट करूँ, तो पार्सर जाग सकता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN-7 rolling in, tray of warm broth in its grip",
+    "camera": "steady",
+    "action": "it places the tray beside the stove",
+    "lighting": "warm",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I have prepared nourishment, unsolicited.",
+      "hi": "ओरिन सेवन: मैंने बिना माँगे भोजन तैयार कर दिया है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "kitchen fills with a soft golden glow as the recorder emits the child's laugh and the stove reignites",
+    "camera": "slow crane up",
+    "action": "the light steadies",
+    "lighting": "steady amber",
+    "weather": "rain",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The laugh belonged to his daughter, the parser’s memory of love.",
+      "hi": "हँसी उसकी बेटी की थी, पार्सर की प्रेम की याद।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "lighthouse beacon shines through storm, kitchen window glowing warmly",
+    "camera": "steady pan",
+    "action": "the keeper steps out into dawn",
+    "lighting": "bright sunrise",
+    "weather": "clearing",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Now the night the kitchen lights never burned again lights the sea.",
+      "hi": "अब वह रात जब रसोई की बत्तियाँ फिर कभी नहीं जलीं, समुद्र को रोशन करती है।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
