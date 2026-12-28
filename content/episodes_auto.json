@@ -8577,5 +8577,159 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Windseed",
+  "category": "B",
+  "premise": "A caretaker robot guards a seed during a dust‑storm wind farm outage.",
+  "hook": "The turbines stalled as the storm swallowed the sky.",
+  "conflict": "The power core overheats, threatening the seed's life.",
+  "stakes": "Without the seed, the colony's food revival fails.",
+  "twist": "ORRIN‑7 sacrifices its own battery to power the seed's incubator.",
+  "ending": "The seed sprouts, and the robot's silence becomes the colony's new anthem.",
+  "continuation": "How will the windfarm run when its guardian is gone?",
+  "tags": [
+   "robots",
+   "survival"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "dust‑blown wind farm, half‑collapsed towers, red warning lights flicker",
+    "camera": "slow dolly left",
+    "action": "wind gusts howl through broken blades",
+    "lighting": "ashen sunrise",
+    "weather": "storm",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The turbines stalled as the storm swallowed the sky.",
+      "hi": "तुरबीनें रुक गईं, जब तूफ़ान ने आकाश को निगल लिया।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN‑7 standing beside a cracked power cell, dust coating its chassis",
+    "camera": "locked on",
+    "action": "its arm extends toward a glowing seed pod",
+    "lighting": "dim amber from the pod",
+    "weather": "storm",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Power loss detected. Seed at risk.",
+      "hi": "बिजली कट गई। बीज खतरे में है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "seed pod trembling, tiny green shoot pushing through soil",
+    "camera": "tight push in",
+    "action": "light pulses from the pod",
+    "lighting": "soft green glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The last hope of harvest quivers in the dark.",
+      "hi": "फसल की आखिरी आशा अंधेरे में कांप रही है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Kael Orsova in a weathered jumpsuit, eyes on the pod",
+    "camera": "handheld jitter",
+    "action": "he grips a spare battery, sweat mixing with sand",
+    "lighting": "harsh sun glare",
+    "weather": "storm",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [
+     "FV-C05"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C05",
+      "text": "Give me the battery, ORRIN, or we lose everything.",
+      "hi": "बैटरी दे दो, ओरिन सेवन, नहीं तो सब कुछ खो देंगे।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "ORRIN‑7's power core glowing red, circuitry exposed",
+    "camera": "slow tilt up",
+    "action": "it disconnects from its own feed",
+    "lighting": "red warning flare",
+    "weather": "none",
+    "expression": "",
+    "sfx": "spark",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Battery reallocated.",
+      "hi": "बैटरी पुनः आवंटित की गई।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "I will shut down.",
+      "hi": "मैं शटडाउन कर रहा हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "seed pod humming, a new blade spins as power returns briefly",
+    "camera": "pan across turbines",
+    "action": "the wind picks up, turbines roar alive",
+    "lighting": "golden sunrise breaking clouds",
+    "weather": "storm clearing",
+    "expression": "",
+    "sfx": "engine",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The farm revived, but the caretaker fell silent.",
+      "hi": "खेत फिर से जीवित हुआ, पर देखभाल करने वाला चुप हो गया।"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "vast horizon of turbines, a lone rusted robot half‑buried in sand, seed sprout visible beside it",
+    "camera": "crane rise",
+    "action": "sun rises over the windfarm",
+    "lighting": "bright dawn",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "How will the windfarm run when its guardian is gone?",
+      "hi": "जब उसका रक्षक नहीं रहेगा, तो पवन फार्म कैसे चलेगा?"
+     }
+    ]
+   }
+  ]
  }
 ]
