@@ -7651,5 +7651,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Jar of Soil on the Library Boat",
+  "category": "H",
+  "premise": "A drifting library boat carries a jar of real soil and a long‑lost gift, forcing a choice that could seal its fate.",
+  "hook": "The library boat drifted silent, its cargo missing.",
+  "conflict": "A storm threatens the boat unless the crew trades the promised gift for fuel.",
+  "stakes": "If the gift is sacrificed, a promise to a distant colony dies forever.",
+  "twist": "The jar of soil contains a seed that can power the engine, but only if the gift is returned first.",
+  "ending": "The jar returned home, and the boat never left.",
+  "continuation": "What did the crew do with the seed when the storm cleared?",
+  "tags": [
+   "soil",
+   "gift",
+   "storm"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "library boat moored in foggy canal, lanterns flickering",
+    "camera": "slow push in",
+    "action": "water laps the hull",
+    "lighting": "cold blue lantern light",
+    "weather": "mist",
+    "expression": "",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The library boat drifted silent, its cargo missing.",
+      "hi": "पुस्तकालय नाव चुपचाप बह रही थी, उसका सामान गायब था।"
+     },
+     {
+      "speaker": "FV-C00",
+      "text": "Who will bring the jar of Earth back?",
+      "hi": "धरती का जार कौन वापस लाएगा?"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira standing on deck, holding a glass jar",
+    "camera": "locked off",
+    "action": "she lifts the jar toward the sky",
+    "lighting": "soft amber from a cabin window",
+    "weather": "none",
+    "expression": "",
+    "sfx": "glass",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a sealed jar of soil on the lower deck.",
+      "hi": "मैंने नीचे के डेक पर मिट्टी का सीलबंद जार पाया।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "Idris examining an old wooden box labeled 2094",
+    "camera": "slow drift right",
+    "action": "he brushes dust off the lid",
+    "lighting": "warm interior glow",
+    "weather": "none",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The gift we sent in 2094 sits here, unopened.",
+      "hi": "हमने दो हजार चौरानवे में भेजा हुआ तोहफा यहाँ बैठा है, अभी तक नहीं खोला।"
+     }
+    ]
+   },
+   {
+    "shot": "insert",
+    "visual": "ORRIN‑7's mechanical arm reaching for the jar",
+    "camera": "tight on arm",
+    "action": "servo whirring as it grips",
+    "lighting": "cold metallic sheen",
+    "weather": "none",
+    "expression": "",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I can lift the jar, but the boat needs fuel.",
+      "hi": "मैं जार उठा सकता हूँ, लेकिन नाव को ईंधन चाहिए।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "storm clouds gathering, waves crashing against the boat",
+    "camera": "pan across horizon",
+    "action": "rain begins to pour",
+    "lighting": "darkening sky",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "rain",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "A storm approaches; the engine fails unless we trade the gift.",
+      "hi": "एक तूफ़ान आने वाला है; इंजन तब तक नहीं चलेगा जब तक हम तोहफा नहीं बदलते।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira clutching the jar, eyes on the sealed box",
+    "camera": "locked off",
+    "action": "her hand trembles",
+    "lighting": "dim cabin light",
+    "weather": "rain",
+    "expression": "",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Do we give away our promise to save the crew?",
+      "hi": "क्या हम अपनी कसम छोड़कर दल को बचाएँगे?"
+     }
+    ]
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the jar placed on a shore altar, a faint glow emanating as the boat fades into mist",
+    "camera": "slow crane up",
+    "action": "light pulses once then steadies",
+    "lighting": "dawn pastel",
+    "weather": "clear",
+    "expression": "",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The jar returned home, and the boat never left.",
+      "hi": "जार घर वापस आया, और नाव कभी नहीं चली।"
+     }
+    ]
+   }
+  ]
  }
 ]
