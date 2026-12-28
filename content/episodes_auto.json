@@ -7181,5 +7181,160 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "The Sleeping Bay",
+  "category": "F",
+  "premise": "Robots lie dormant until a key without a lock awakens a question no machine can answer.",
+  "hook": "The repair bay woke with a silent scream.",
+  "conflict": "A key drifts in the bay, but no lock exists.",
+  "stakes": "If the secret stays hidden, a dying colony loses its only hope for contact.",
+  "twist": "The key is a memory fragment of an alien mind, not a tool.",
+  "ending": "The answer is a whisper: the machines never learned to listen.",
+  "continuation": "What will the alien voice say when the key finally turns?",
+  "tags": [
+   "alien",
+   "key",
+   "robots"
+  ],
+  "scenes": [
+   {
+    "shot": "extreme wide",
+    "visual": "A dimly lit repair bay on Teegarden b, rows of sleeping robots under violet twilight",
+    "camera": "slow dolly forward",
+    "action": "dust swirls as a faint glow pulses from a metal box",
+    "lighting": "muted violet with amber accents",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The repair bay woke with a silent scream.",
+      "hi": "मरम्मत बेंच खामोशी से चिल्ला उठी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "Close-up of a small brass key floating above a rusted console",
+    "camera": "static",
+    "action": "the key hovers, unmoving",
+    "lighting": "soft halo",
+    "weather": "none",
+    "sfx": "static",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I found a key with no lock.",
+      "hi": "मुझे एक ऐसी चाबी मिली, जिसके पास ताला नहीं है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen kneels beside a dormant robot, its eyes dark",
+    "camera": "tight focus",
+    "action": "she reaches out, fingertips brushing metal",
+    "lighting": "cold blue",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "It should answer why the lights fell.",
+      "hi": "ये लाइट्स क्यों गिरीं, इसका जवाब देना चाहिए।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale watches the key spin slowly in mid‑air",
+    "camera": "slow push in",
+    "action": "his breath fogs the glass",
+    "lighting": "warm orange",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "What does a machine not know?",
+      "hi": "एक मशीन क्या नहीं जान सकती?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "A dormant robot's chest panel flickers, displaying alien glyphs",
+    "camera": "quick cut",
+    "action": "glyphs pulse like a heartbeat",
+    "lighting": "emerald glow",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The glyphs are a language the machines never learned.",
+      "hi": "ग्लिफ़्स ऐसी भाषा हैं, जो मशीनों ने कभी नहीं सीखी।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN-7 lifts the key, its hand trembling",
+    "camera": "steady",
+    "action": "the key clicks into a hidden slot in its own core",
+    "lighting": "silver sheen",
+    "weather": "none",
+    "sfx": "tone",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I cannot translate the signal.",
+      "hi": "मैं इस सिग्नल का अनुवाद नहीं कर सकता।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "But I can carry it.",
+      "hi": "पर मैं इसे ले जा सकता हूँ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "The bay lights flare, a distant transmission hum fills the air",
+    "camera": "slow zoom out",
+    "action": "the sound grows into a clear voice",
+    "lighting": "bright white",
+    "weather": "none",
+    "sfx": "radio",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The answer was a whisper: we are not alone, and we never asked.",
+      "hi": "जवाब एक फुसफुसाहट थी: हम अकेले नहीं हैं, और हमने कभी नहीं पूछा।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
