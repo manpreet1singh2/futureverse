@@ -11,6 +11,11 @@ BAD = "blurry, out of focus, low quality, jpeg artifacts, deformed, bad anatomy,
 
 PEOPLE = re.compile(r"\b(person|people|man|woman|child|girl|boy|figure|silhouette|crowd|hand|hands|crew|family|baby|face|eyes?)\b", re.I)
 SAFE = "nsfw, nude, cleavage, bare midriff, crop top, lingerie"
+# This image model can draw a bare body where a person or a human-shaped robot is asked for, and Facebook removed reels for that. So no bodies are drawn at all.
+BODY = re.compile(r"\b(persons?|people|humans?|humanoid|androids?|man|men|woman|women|lady|child(ren)?|kids?|girl|boy|baby|patients?|figures?|silhouettes?|crowd|crew|family|body|bodies|skin|wrist|hands?|arm in arm|faces?|eyes?|bed)\b", re.I)
+NO_BODIES = "(nude:1.5), (naked:1.5), (bare skin:1.4), breasts, nipples, torso, (person:1.4), human, body, woman, man, figure, silhouette, mannequin"
+PLACES = ("a dark server room with rows of glowing amber lights", "a futuristic city skyline at night seen from far away", "an empty steel corridor with a closed door",
+          "a factory floor full of industrial machines, nobody there", "a satellite above the earth at night", "a close view of a glowing circuit board")
 
 
 def _people(scene):
@@ -30,7 +35,10 @@ def _person(c):
 def prompt(scene):
     """Person first, then the place: this small model reads the start of a prompt best and otherwise draws whoever it likes."""
     who = ", ".join(_person(c) for c in _people(scene))
-    bits = [f"RAW photo of {who}" if who else "RAW photo", "science-fiction film still", f"{scene['shot']} shot", scene["visual"],
+    visual = scene["visual"]
+    if not who and BODY.search(visual):
+        visual = PLACES[sum(map(ord, visual)) % len(PLACES)]
+    bits = [f"RAW photo of {who}" if who else "RAW photo", "science-fiction film still", f"{scene['shot']} shot", visual,
             scene["expression"] and who and f"{scene['expression']} expression", scene["lighting"], scene["weather"] not in ("", "none") and scene["weather"],
             "photorealistic, " + ("natural skin texture, " if who else "") + "cold blue and steel grey with small amber lights, 35mm film grain, highly detailed, sharp focus"]
     return ", ".join(b.strip(". ") for b in bits if b)
@@ -41,7 +49,7 @@ def negative(scene):
     locks = " ".join(c["face_lock"] for c in _people(scene))
     men, women = bool(re.search(r"\bman\b", locks)), bool(re.search(r"\bwoman\b", locks))
     wrong = "(woman:1.4), girl, (female:1.3), feminine, breasts, lipstick, makeup, long hair" if men and not women else "man, beard, masculine" if women and not men else "" if locks or PEOPLE.search(scene["visual"]) else "face, portrait, person, astronaut"
-    return ", ".join(x for x in (wrong, SAFE, stories.universe()["negative"], BAD) if x)
+    return ", ".join(x for x in (wrong, SAFE, stories.universe()["negative"], BAD, "" if locks else NO_BODIES) if x)
 
 
 def film(still, out, seconds, move):
