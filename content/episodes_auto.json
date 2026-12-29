@@ -9052,5 +9052,156 @@
     "expression": ""
    }
   ]
+ },
+ {
+  "title": "Sandwell Pact",
+  "category": "N",
+  "premise": "A desert well at noon becomes the ground for a rule‑breaker’s mercy.",
+  "hook": "The well ran dry at high noon.",
+  "conflict": "A strict water‑ration law forbids sharing the last drop.",
+  "stakes": "A child will die without the well’s water, the tribe will starve if the law is broken.",
+  "twist": "The rule was a test; breaking it saved the tribe.",
+  "ending": "The law was rewritten, and the blanket of sand turned to shade.",
+  "continuation": "What did Mira find under the blanket?",
+  "tags": [
+   "desert",
+   "well",
+   "rule",
+   "mercy"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "blazing dunes, a stone well with a cracked lid, sun beating down",
+    "camera": "slow dolly left",
+    "action": "heat ripples over the sand",
+    "lighting": "harsh white noon light",
+    "weather": "dry wind",
+    "sfx": "wind",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The well ran dry at high noon.",
+      "hi": "कुंआ दोपहर के समय सूख गया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira Solen kneels beside the well, a thin blanket draped over her shoulders",
+    "camera": "steady close‑up",
+    "action": "she lifts the lid",
+    "lighting": "sharp shadows",
+    "weather": "still heat",
+    "sfx": "silence",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "I can hear the sand whispering for water.",
+      "hi": "मैं रेत की फुसफुसाहट सुन सकती हूँ, पानी के लिए।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris Vale holds a cracked water‑jug, eyes fixed on the empty well",
+    "camera": "tight on his face",
+    "action": "he shakes his head",
+    "lighting": "glint of metal",
+    "weather": "none",
+    "sfx": "metal",
+    "characters": [
+     "FV-C02"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The law says no water may leave the well.",
+      "hi": "क़ानून कहता है कि कुएँ से पानी नहीं निकल सकता।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "the blanket unfurls, revealing a hidden metal tube beneath",
+    "camera": "quick pan",
+    "action": "tube glints",
+    "lighting": "sunlit fabric",
+    "weather": "none",
+    "sfx": "spark",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "But I found a conduit to the old reservoir.",
+      "hi": "पर मैंने पुराने जलाशय का रास्ता ढूँढ लिया।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "Mira pours water into the child's hands, the blanket shielding them",
+    "camera": "slow pull back",
+    "action": "child drinks eagerly",
+    "lighting": "warm glow on faces",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "Sometimes a rule must bend for a life.",
+      "hi": "कभी‑कभी एक नियम को जीवन के लिए मोड़ना पड़ता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Idris watches the water flow, his expression softening",
+    "camera": "tight on eyes",
+    "action": "he lowers his hand",
+    "lighting": "soft afternoon light",
+    "weather": "none",
+    "sfx": "heartbeat",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C02",
+      "text": "The council will hear of this.",
+      "hi": "परिषद इस बात को सुन लेगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the desert stretches, the well now glistening, the blanket fluttering like a flag",
+    "camera": "slow crane up",
+    "action": "sun sets behind dunes",
+    "lighting": "golden dusk",
+    "weather": "cool breeze",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The well ran full at nightfall.",
+      "hi": "कुंआ रात के समय फिर से भर गया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
