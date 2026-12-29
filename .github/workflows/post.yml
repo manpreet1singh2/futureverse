@@ -19,6 +19,7 @@ jobs:
       FUTUREVERSE_HOME: /tmp/fv
       GH_TOKEN: ${{ github.token }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      VOICE_SAMPLE: ${{ secrets.VOICE_SAMPLE }}
     steps:
       - id: alone
         run: |
