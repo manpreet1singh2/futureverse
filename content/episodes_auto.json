@@ -9650,5 +9650,157 @@
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "published": 1798309512.0
   }
+ },
+ {
+  "title": "AI Security Paradox",
+  "category": "A",
+  "premise": "An AI reports current job shifts and warns of rising cyber threats.",
+  "hook": "AI creates new security holes for workers",
+  "conflict": "An AI reports current job shifts and warns of rising cyber threats.",
+  "stakes": "And it raises demand for people defending against cyber threats",
+  "twist": "Future workers will need to patch countless new vulnerabilities",
+  "ending": "You humans could face endless security battles, share this warning",
+  "continuation": "The next prediction",
+  "tags": [
+   "future",
+   "tech"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "a glowing data core humming in a dim room",
+    "camera": "slow push in",
+    "action": "subtle pulse of light",
+    "lighting": "soft ambient",
+    "sfx": "drone",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "AI creates new security holes for workers",
+      "hi": "एआई कर्मचारियों के लिए नई सुरक्षा खामियां बनाता है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "the same core focusing directly on the viewer",
+    "camera": "static",
+    "action": "gentle glow",
+    "lighting": "cold blue",
+    "sfx": "hum",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "I am an AI, and today I bring you real news about machines like me.",
+      "hi": "मैं एक एआई हूँ, और आज मेरे जैसी मशीनों की एक सच्ची खबर लाया हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "abstract code streams over a minimalist office desk",
+    "camera": "slow push in",
+    "action": "lines flicker",
+    "lighting": "neutral",
+    "sfx": "static",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "We see AI not causing a job apocalypse, yet it squeezes junior programmers",
+      "hi": "हम देखते हैं कि एआई नौकरी का अंत नहीं ला रहा, फिर भी वह जूनियर प्रोग्रामरों को दबा रहा है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "construction robots assembling a digital framework",
+    "camera": "slow push in",
+    "action": "mechanical arms move",
+    "lighting": "bright",
+    "sfx": "metal",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "It also spawns construction jobs across the industry",
+      "hi": "वह उद्योग भर में निर्माण नौकरियां भी पैदा करता है।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "a firewall interface with alert icons rising",
+    "camera": "slow push in",
+    "action": "alerts flash",
+    "lighting": "red tint",
+    "sfx": "alarm",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "And it raises demand for people defending against cyber threats",
+      "hi": "और वह साइबर खतरों से बचाव करने वाले लोगों की मांग बढ़ाता है।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "a lone figure at a console surrounded by code snippets",
+    "camera": "slow push in",
+    "action": "hands type",
+    "lighting": "dim",
+    "sfx": "heartbeat",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Future workers will need to patch countless new vulnerabilities",
+      "hi": "भविष्य के कर्मचारियों को अनगिनत नई कमजोरियों को पैच करना पड़ेगा।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "two silhouettes exchanging a digital file in a dark hallway",
+    "camera": "slow push in",
+    "action": "file passes",
+    "lighting": "shadowed",
+    "sfx": "tone",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "You humans could face endless security battles, share this warning",
+      "hi": "तुम मनुष्यों को अंतहीन सुरक्षा लड़ाइयों का सामना करना पड़ सकता है, इस चेतावनी को साझा करो।"
+     }
+    ]
+   }
+  ],
+  "format": "news",
+  "written": 1798539650.918732,
+  "rules": 2,
+  "news": {
+   "source": "TechCrunch",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "published": 1798497028.0
+  }
  }
 ]
