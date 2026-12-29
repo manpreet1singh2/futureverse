@@ -21,7 +21,7 @@ def main(path):
             ref = line["ref_file"]
             if ref not in refs:
                 if not os.path.exists(ref):         # the character's voice is made once and kept, also for a second try
-                    torch.manual_seed(job.get("seed", 0) + line["speaker_no"])
+                    torch.manual_seed(line.get("voice_seed") or job.get("seed", 0) + line["speaker_no"])
                     sf.write(ref, model.generate(text=f"({line['design']}){line['sample']}", cfg_value=2.0, inference_timesteps=10), rate)
                 refs[ref] = ref
             torch.manual_seed(job.get("seed", 0) + n + 1000 * attempt)
