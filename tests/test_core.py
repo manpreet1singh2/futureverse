@@ -582,7 +582,8 @@ def test_voxcpm_gets_one_written_voice_per_character(tmp_path, monkeypatch):
     assert voice.prepare(story, a, {"on": True, "reference": "builtin", "engine": "voxcpm"}) == 3
     lines = json.loads((a / "voice_job.json").read_text(encoding="utf-8"))["lines"]
     assert lines[0]["ref_file"] == lines[2]["ref_file"] != lines[1]["ref_file"] and lines[0]["speaker_no"] != lines[1]["speaker_no"]
-    assert "woman" in lines[1]["design"] and "urgent" in lines[1]["design"] and "man" in lines[0]["design"] and "woman" not in lines[0]["design"]
+    assert "woman" in lines[1]["design"] and "urgent" in lines[1]["design"] and "young woman" in lines[0]["design"]
+    assert lines[0]["voice_seed"] == lines[2]["voice_seed"] == 2024 and lines[1]["voice_seed"] is None
 
 
 def test_jobs_on_github_get_a_name_for_their_commits(monkeypatch):
