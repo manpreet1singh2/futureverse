@@ -747,3 +747,10 @@ def test_facebook_falls_back_to_the_page_in_settings_when_the_account_list_is_em
     import pytest
     with pytest.raises(facebook.ApiError):
         facebook.page()
+
+
+def test_photos_never_show_a_body():
+    from futureverse import photo
+    scene = {"characters": [], "shot": "wide", "visual": "a humanoid robot facing the camera", "expression": "", "lighting": "cold", "weather": ""}
+    assert "humanoid" not in photo.prompt(scene) and any(p in photo.prompt(scene) for p in photo.PLACES) and "(nude:1.5)" in photo.negative(scene)
+    assert "a dark tower" in photo.prompt({**scene, "visual": "a dark tower"}) and not any(photo.BODY.search(p) for p in photo.PLACES)
