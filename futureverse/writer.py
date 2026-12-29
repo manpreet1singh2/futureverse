@@ -17,7 +17,7 @@ from .security import mask
 AUTO = ROOT / "content/episodes_auto.json"
 PROVIDERS = {  # name: (secret, base URL of its OpenAI-style API, model names to prefer, most-wanted first)
     "gemini": ("GEMINI_API_KEY", "https://generativelanguage.googleapis.com/v1beta/openai", [r"gemini-[\d.]+-flash$", r"flash(?!-lite)", r"flash"]),
-    "groq": ("GROQ_API_KEY", "https://api.groq.com/openai/v1", [r"gpt-oss-120b", r"llama-3\.3-70b", r"70b|gpt-oss-20b"]),
+    "groq": ("GROQ_API_KEY", "https://api.groq.com/openai/v1", [r"gpt-oss-120b", r"llama-3\.3-70b", r"70b"]),
     "openrouter": ("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1", [r"^openrouter/free$", r":free$"]),
 }
 AGENT = "futureverse-writer/1.0 (+https://github.com/manpreet1singh2/futureverse)"  # the default Python agent is refused (error 1010)
@@ -141,7 +141,7 @@ def expand(reply, kind, item=None):
     said, tags = [sc["lines"][0]["text"] for sc in scenes], reply.get("tags")
     premise = str(reply.get("premise") or "").strip()
     story = {"title": str(reply.get("title") or "").strip(), "category": "A" if kind == "news" else "N", "premise": premise, "hook": said[0], "conflict": premise, "stakes": said[4], "twist": said[5], "ending": said[6],
-             "continuation": "The next prediction", "tags": [str(t) for t in tags if str(t).strip()][:2] if isinstance(tags, list) else [], "scenes": scenes, "format": kind, "written": time.time()}
+             "continuation": "The next prediction", "tags": [str(t) for t in tags if str(t).strip()][:2] if isinstance(tags, list) else [], "scenes": scenes, "format": kind, "written": time.time(), "rules": 2}
     story["tags"] = story["tags"] or ["AI", "robots"]
     if item:
         story["news"] = {k: item[k] for k in ("source", "title", "url", "published")}
@@ -164,6 +164,8 @@ def tense_problems(story, hindi=False):
     key, future, past = ("hi", FUTURE_HI, PAST_HI) if hindi else ("text", FUTURE_EN, PAST_EN)
     name = "Hindi" if hindi else "English"
     said = [sc["lines"][0].get(key, "") for sc in story["scenes"]]
+    if not hindi and any(re.search(r"^\W*\w+:|\b(we|us) humans\b", t, re.I) for t in said):
+        return ["no labels such as 'Future:'; and the speaker is an AI, so it says 'you humans', never 'we humans'"]
     if story["format"] == "news":
         return [] if _tense(said[5:], future, past)[0] else [f"{name}: scenes 6 and 7 must say what will or could happen"]
     ahead, behind = _tense(said[:1] + said[2:], future, past)
@@ -177,15 +179,17 @@ def number_problems(story):
     item = story["news"]
     known = set(re.findall(r"\d+(?:\.\d+)?", (item["title"] + " " + item["summary"]).replace(",", "")))
     said = " ".join(sc["lines"][0]["text"] for sc in story["scenes"][:5]).replace(",", "")
+    if re.search(r"\b(reportedly|alleged\w*)\b", item["title"], re.I) and not re.search(r"\b(report\w*|alleged\w*|according)\b", said, re.I):
+        return ["the news says 'reportedly'; the film must say so too"]
     wrong = [n for n in re.findall(r"\d+(?:\.\d+)?", said) if n not in known]
     return ["these numbers are not in the news: " + ", ".join(wrong)] if wrong else []
 
 
 def fact_check(provider, model, story, item):
     """A second, separate look at a news film: is every statement really in the source? Anything but a clear yes means the film is not made."""
-    said = "\n".join(f"{i + 1}. {story['scenes'][i]['lines'][0]['text']}" for i in (0, 2, 3, 4))
+    said = "\n".join(f"{i + 1}. {story['scenes'][i]['lines'][0]['text']} | Hindi: {story['scenes'][i]['lines'][0].get('hi', '')}" for i in (0, 2, 3, 4))
     reply = ask(provider, model, f"SOURCE:\n{item['title']}\n{item['summary']}\n\nCLAIMS:\n{said}\nSUMMARY: {story['premise']}\n\n"
-                'List every claim that the source does not support, or that exaggerates it or leaves out its doubt. Return JSON: {"unsupported": ["claim and reason", ...]}. An empty list means all are supported.',
+                'List every claim that the source does not support, or that exaggerates it or leaves out its doubt, and every Hindi line whose meaning, number or currency differs from its English line. Return JSON: {"unsupported": ["claim and reason", ...]}. An empty list means all are supported.',
                 temperature=0.0, system="You are a strict news fact checker. Reply with one JSON object only.")
     bad = reply.get("unsupported") if isinstance(reply, dict) else None
     if not isinstance(bad, list):
@@ -196,16 +200,20 @@ def fact_check(provider, model, story, item):
 NAMES_HI = "Mira = मीरा, Idris = इदरीस, ORRIN-7 = ओरिन सेवन, Saanvi = सान्वी, Kael = केल, LATTICE = लैटिस, Kestrel = केस्ट्रेल, Teegarden = टीगार्डन, Europa = यूरोपा"
 
 
+AMOUNTS = {"million": "मिलियन", "billion": "बिलियन", "trillion": "ट्रिलियन", "dollar": "डॉलर", "$": "डॉलर"}
+
+
 def add_hindi(provider, model, story):
     """Second step: every spoken line into plain spoken Hindi. Returns a list of problems; empty means every line now has its Hindi."""
     lines = [line for sc in story["scenes"] for line in sc["lines"] if not (story.get("format") and line.get("hi"))]      # the introduction already has its own Hindi
     cast = stories.characters()
-    numbered = "\n".join(f"{i + 1}. [{cast.get(line.get('speaker'), {}).get('name', 'Narrator')}] {line.get('text', '')}" for i, line in enumerate(lines))
+    numbered = "\n".join(f"{i + 1}. " + ("" if story.get("format") else f"[{cast.get(line.get('speaker'), {}).get('name', 'Narrator')}] ") + line.get("text", "") for i, line in enumerate(lines))
     prompt = "\n".join([
         "Translate these lines of a short film into Hindi for a voice actor to speak. Story: " + str(story.get("premise", "")),
         "Use simple, natural, everyday spoken Hindi, the way people in Delhi actually talk. Correct grammar and gender. Devanagari script only: no English letters and no digits; write numbers as Hindi words.",
         "Translate the meaning, not word for word. Keep each line about as short as the English. " + (
             "The speaker is an AI with a man's voice talking about itself: मैं करूँगा, मैं देखता हूँ. It calls the viewer तुम. Write AI as एआई and robot as रोबोट, and company names in Devanagari. "
+            "Never convert money or amounts: dollars stay डॉलर, million = मिलियन, billion = बिलियन, trillion = ट्रिलियन, and 6.3 = छह दशमलव तीन. No labels such as नैरेटर. "
             "Keep the tense exactly: an English line with 'will' MUST end in the Hindi future (होगा, करेंगे, जाएगी), never in the past (था, गया, चुका है)." if story.get("format") else "Names: " + NAMES_HI + "."),
         f'Return JSON: {{"hi": [...]}} with exactly {len(lines)} strings, in the same order.', numbered])
     reply = ask(provider, model, prompt, temperature=0.2, system="You are a professional Hindi dubbing translator. Reply with one JSON object only.")
@@ -216,6 +224,8 @@ def add_hindi(provider, model, story):
         text = text.strip()
         if re.search(r"[A-Za-z0-9\u0966-\u096F]", text) or not re.search(r"[\u0900-\u097F]{2}", text):
             return ["a Hindi line contains English letters or digits"]
+        if ":" in text or any(en in line.get("text", "").lower() and hi_word not in text for en, hi_word in AMOUNTS.items()) or ("रुपय" in text and "rupee" not in line.get("text", "").lower()):
+            return ["a Hindi line has a label, or its amount or currency differs from the English line"]
         if not 0.4 <= len(text) / max(1, len(line.get("text", ""))) <= 2.5:
             return ["a Hindi line is far longer or shorter than its English line"]
         line["hi"] = text
@@ -293,12 +303,12 @@ def make(kind, item, existing, routes, dead, spark=None):
                 if item:
                     story["news"]["summary"] = item["summary"]
                 errs = [e for e in problems_with(story, existing) if "Hindi" not in e] or tense_problems(story) or (number_problems(story) if item else [])
-                if not errs and item:
-                    PAUSE(GAP[provider]); errs = fact_check(provider, model, story, item)
                 if not errs:                                                        # the English must be sound before it is translated
                     hp, hm = next((r for r in live if re.search(s["hindi_model"], r[1])), (provider, model))
                     for _ in range(2):
                         errs = add_hindi(hp, hm, story) or tense_problems(story, hindi=True) or problems_with(story, existing)
+                        if not errs and item:
+                            PAUSE(GAP[provider]); errs = fact_check(provider, model, story, item)      # last, so that it also reads the Hindi that will be spoken
                         if not errs:
                             story.get("news", {}).pop("summary", None)
                             print(f"Wrote ({kind}) with {provider} {model}: {story['title']}")
