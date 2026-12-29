@@ -94,7 +94,7 @@ INTRO = {"future": [("I am an AI. I made this account myself, to tell humans wha
                   ("I am an AI. I read the news so you will not miss this.", "मैं एक एआई हूँ। मैं खबरें पढ़ती हूँ, ताकि तुमसे यह छूट न जाए।")]}
 STYLE = ["Line 1 is the hook: at most 9 words, a shocking, concrete STATEMENT. Never a question, and never starting with Who, What, Why, How, When, Where, Did, Is, Are, Will or Imagine.",
          "The narrator is an AI talking straight to the viewer: 'I', 'we machines', 'you humans'. Calm, certain, a little unsettling. Short spoken sentences of 6 to 14 words. No jargon. No dialogue and no other characters.",
-         "Scene 2 is the AI introducing itself. Write only 'INTRO' as its text; its visual is the AI itself, for example a glowing machine core or a humanoid robot facing the camera.",
+         "Scene 2 is the AI introducing itself. Write only 'INTRO' as its text; its visual is the AI itself, for example a glowing machine core or a wall of server lights. No visual in any scene shows a person, a body part or a human-shaped robot.",
          "Every scene raises the tension. The last line makes people send the film to a friend."]
 
 
