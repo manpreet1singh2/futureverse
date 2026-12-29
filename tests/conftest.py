@@ -6,6 +6,7 @@ def private_home(tmp_path, monkeypatch):
     monkeypatch.setenv("FUTUREVERSE_HOME", str(tmp_path))
     for k in ("IG_USER_ID", "IG_ACCESS_TOKEN", "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
         monkeypatch.delenv(k, raising=False)
+    (tmp_path / "settings.local.json").write_text('{"cloud_posts_per_24h": 24}')      # the pacing tests describe an hourly account, whatever the live pace is
     return tmp_path
 
 
