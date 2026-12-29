@@ -38,7 +38,8 @@ def limit():
 def container(caption):
     """An empty container for one Reel. Nothing is public yet."""
     return _call("POST", f"{creds()[0]}/media", "create container", form={
-        "media_type": "REELS", "upload_type": "resumable", "caption": caption, "is_ai_generated": "true"})["id"]
+        "media_type": "REELS", "upload_type": "resumable", "caption": caption, "is_ai_generated": "true",
+        "share_to_feed": "true", "thumb_offset": "500"})["id"]
 
 
 def send(box, video):
