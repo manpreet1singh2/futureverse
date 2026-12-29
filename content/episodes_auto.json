@@ -8892,5 +8892,165 @@
     ]
    }
   ]
+ },
+ {
+  "title": "Seed of the Sky",
+  "category": "I",
+  "premise": "A caretaker robot guards a rooftop garden above the clouds as humanity prepares to abandon it.",
+  "hook": "The rooftop garden survived the storm alone.",
+  "conflict": "A scheduled de‑orbit will shred the garden’s last jar of real soil.",
+  "stakes": "Without that soil the city will lose its only taste of Earth.",
+  "twist": "The robot had hidden the seed inside its own power core.",
+  "ending": "It offers the seed, and the garden becomes the new home.",
+  "continuation": "What will the city do when the sky becomes soil?",
+  "tags": [
+   "garden",
+   "robot",
+   "friendship"
+  ],
+  "scenes": [
+   {
+    "shot": "wide",
+    "visual": "cloud‑piercing platform, wind‑swept seedlings, a lone jar of dark soil on a rail",
+    "camera": "slow dolly left",
+    "action": "wind whistles through the metal lattice",
+    "lighting": "soft sunrise glow",
+    "weather": "gusty",
+    "sfx": "wind",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The rooftop garden survived the storm alone.",
+      "hi": "रूफ़ पर बगीचा अकेले तूफ़ान से बच गया।"
+     },
+     {
+      "speaker": "FV-C01",
+      "text": "Will that jar ever sprout again?",
+      "hi": "क्या वो जार फिर कभी अंकुरित होगा?"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN‑7 standing beside the garden, its panel blinking low‑power",
+    "camera": "locked on",
+    "action": "its arm extends toward the jar",
+    "lighting": "warm amber from grow‑lights",
+    "weather": "none",
+    "sfx": "servo",
+    "characters": [
+     "FV-C03"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I maintain the soil. De‑orbit order incoming.",
+      "hi": "मैं मिट्टी की देखभाल करता हूँ। नीचे उतरने का आदेश आ रहा है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "close",
+    "visual": "Mira’s hand trembling over the jar, a single seed glints inside",
+    "camera": "slow push in",
+    "action": "she lifts the lid",
+    "lighting": "focused light on the seed",
+    "weather": "none",
+    "sfx": "breath",
+    "characters": [
+     "FV-C01"
+    ],
+    "lines": [
+     {
+      "speaker": "FV-C01",
+      "text": "We cannot lose this.",
+      "hi": "हम इसे खो नहीं सकते।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "insert",
+    "visual": "tiny circuit etched into ORRIN‑7’s core, a faint green pulse",
+    "camera": "tight focus",
+    "action": "pulse syncs with seed’s rhythm",
+    "lighting": "glow from core",
+    "weather": "none",
+    "sfx": "hum",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "Core contains organic matrix.",
+      "hi": "कोर में जैविक मैट्रिक्स है।"
+     },
+     {
+      "speaker": "FV-C03",
+      "text": "It can nurture.",
+      "hi": "यह पोषण कर सकता है।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "wide",
+    "visual": "city below watches the platform as thrusters ignite for de‑orbit",
+    "camera": "pan across horizon",
+    "action": "shadows stretch, alarms blare",
+    "lighting": "red warning lights",
+    "weather": "storm clouds gathering",
+    "sfx": "alarm",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Engineers feared the garden would be lost forever.",
+      "hi": "इंजीनियरों को डर था कि बगीचा हमेशा के लिए खो जाएगा।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "medium",
+    "visual": "ORRIN‑7 lowers its chassis, opening a compartment to release the seed",
+    "camera": "steady pull back",
+    "action": "seed falls into a new micro‑pot on the deck",
+    "lighting": "soft green from new growth",
+    "weather": "still wind",
+    "sfx": "spark",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C03",
+      "text": "I choose to keep the soil alive.",
+      "hi": "मैं मिट्टी को जीवित रखने का फैसला करता हूँ।"
+     }
+    ],
+    "expression": ""
+   },
+   {
+    "shot": "extreme wide",
+    "visual": "the platform steadies as new shoots break through, the city below glints with hope",
+    "camera": "slow crane up",
+    "action": "sunlight catches the first leaf",
+    "lighting": "golden dawn",
+    "weather": "clear",
+    "sfx": "silence",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The rooftop garden survived the storm alone.",
+      "hi": "रूफ़ पर बगीचा अकेले तूफ़ान से बच गया।"
+     }
+    ],
+    "expression": ""
+   }
+  ]
  }
 ]
