@@ -69,14 +69,19 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
 Style: Sub,Inter,66,&H00FFFFFF,&H00FFFFFF,&H00100A06,&H90000000,-1,0,0,0,100,100,0,0,1,4,2,2,120,120,500,1
+Style: Hook,Inter,96,&H00FFFFFF,&H00FFFFFF,&H00100A06,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,8,90,90,360,1
 Style: End,Inter,58,&H00FFFFFF,&H00FFFFFF,&H00100A06,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,130,130,0,1
 Style: Brand,Inter,34,&H006BC4FF,&H00FFFFFF,&H00100A06,&H00000000,-1,0,0,0,100,100,14,0,1,0,0,5,100,100,0,1
 
 [Events]
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
 """
-    rows = []
+    first = pl["scenes"][0]      # the hook stands large from the very first frame, so a scrolling thumb has something to stop for
+    hook = " ".join(l["text"] for l in first["lines"])
+    rows = [f"Dialogue: 0,{_ts(0)},{_ts(first['dur'])},Hook,,0,0,0,,{_safe(hook)}"]
     for c in cues(pl):
+        if c["start"] < first["dur"]:
+            continue
         h = cast[c["speaker"]]["subtitle_color"].lstrip("#")
         rows.append(f"Dialogue: 0,{_ts(c['start'])},{_ts(c['end'])},Sub,,0,0,0,,{{\\c&H{h[4:6]}{h[2:4]}{h[0:2]}&\\fad(60,40)}}{_safe(c['text'])}")
     a, b = pl["total"] - END + .3, pl["total"]
