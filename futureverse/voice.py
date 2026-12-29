@@ -75,7 +75,7 @@ def _design(speaker, line):
     woman = (c.get("voice_hi") or c["voice"])["name"][1] == "f"
     who = "A woman, warm and low, natural and unhurried" if woman else "A deep calm man, natural and unhurried"
     if speaker == "FV-C00":
-        who = "A deep calm man, slow and hushed, a tense suspense storyteller"
+        return "A young woman with a clear, clean, bright voice, warm and confident, talking naturally like a real person" + (", excited and urgent" if line.get("urgent") else ", with lively expression")
     return who + (", breathless and urgent" if line.get("urgent") else ", speaking softly with small spooky pauses")
 
 
@@ -149,7 +149,7 @@ def prepare(story, where, variant=None, keep=False):
                              "speaker": l["speaker"], "design": _design(l["speaker"], l), "sample": ". ".join(SAMPLE.get(lang, SAMPLE["en"]).split(". ")[:2])})
     if not jobs:
         return 0
-    if _voice_engine(cfg) == "voxcpm" and own_voice(where):
+    if _voice_engine(cfg) == "voxcpm" and cfg.get("own_voice") and own_voice(where):
         for x in jobs:
             if x["speaker"] == "FV-C00":                    # the sample decides who speaks; the words only guide the mood
                 x["design"] = "Loud, clear and confident, full of energy and suspense"
@@ -157,6 +157,7 @@ def prepare(story, where, variant=None, keep=False):
     vox, nos = _voice_engine(cfg) == "voxcpm", sorted({x["speaker"] for x in jobs})
     for x in jobs:
         x["ref_file"], x["speaker_no"] = str(where / f"vox_ref_{x['speaker']}.wav"), nos.index(x["speaker"])
+        x["voice_seed"] = 2024 if x["speaker"] == "FV-C00" else None      # the narrator is the same woman in every film
     job, report, end = where / "voice_job.json", where / "voice_report.json", time.time() + cfg["timeout_s"]
     for attempt in range(cfg.get("tries", 3)):
         todo = [x for x in jobs if not x["good"]]
@@ -165,7 +166,7 @@ def prepare(story, where, variant=None, keep=False):
         for x in todo:                          # each new try is a little calmer and sticks closer to the text
             Path(x["out"]).unlink(missing_ok=True)
             x.update(tries=attempt + 1, temperature=max(.5, cfg["temperature"] - .12 * attempt), cfg=min(.5, cfg["cfg"] + .1 * attempt))
-        job.write_text(json.dumps({"lines": [{k: x[k] for k in ("text", "language", "out", "ref", "exaggeration", "cfg", "temperature", "speaker", "design", "sample", "ref_file", "speaker_no")} for x in todo], "threads": os.cpu_count() or 4,
+        job.write_text(json.dumps({"lines": [{k: x[k] for k in ("text", "language", "out", "ref", "exaggeration", "cfg", "temperature", "speaker", "design", "sample", "ref_file", "speaker_no", "voice_seed")} for x in todo], "threads": os.cpu_count() or 4,
                                    "attempt": attempt, "seed": int(hashlib.sha256(story["title"].encode()).hexdigest()[:6], 16), "report": str(report)}, ensure_ascii=False), encoding="utf-8")
         try:
             subprocess.run([str(_python()), str(SCRIPT_VOX if vox else SCRIPT), str(job)], timeout=max(60, end - time.time()), env={**os.environ, "HF_HOME": str(folder("voice") / "hf"), "TQDM_DISABLE": "1"})
