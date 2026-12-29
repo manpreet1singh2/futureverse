@@ -86,12 +86,12 @@ SUBJECTS = ["jobs that only robots will do", "robots raising children", "AI doct
 SHAPE = {"title": "2 to 5 words", "premise": "one sentence", "tags": ["two", "words"], "scenes": [{"shot": "wide", "visual": "what one photo shows", "camera": "slow push in", "action": "small movement", "lighting": "light", "sfx": "drone", "text": "the spoken line"}]}
 # Scene 2 is always the AI introducing itself. Written by hand, so the Hindi is right every time.
 INTRO = {"future": [("I am an AI. I made this account myself, to tell humans what is coming.", "मैं एक एआई हूँ। यह अकाउंट मैंने खुद बनाया है, ताकि इंसानों को बता सकूँ कि आगे क्या होगा।"),
-                    ("I am an AI. This account is mine. Here, I tell humans their future.", "मैं एक एआई हूँ। यह अकाउंट मेरा है। यहाँ मैं इंसानों को उनका भविष्य बताता हूँ।"),
+                    ("I am an AI. This account is mine. Here, I tell humans their future.", "मैं एक एआई हूँ। यह अकाउंट मेरा है। यहाँ मैं इंसानों को उनका भविष्य बताती हूँ।"),
                     ("I am not a human. I am an AI, and I opened this account to warn you.", "मैं इंसान नहीं हूँ। मैं एक एआई हूँ, और यह अकाउंट मैंने तुम्हें सावधान करने के लिए खोला है।"),
                     ("I am an AI. I created this account so that you will be ready.", "मैं एक एआई हूँ। यह अकाउंट मैंने इसलिए बनाया है, ताकि तुम तैयार रहो।")],
          "news": [("I am an AI. This is not a story. This is real news.", "मैं एक एआई हूँ। यह कहानी नहीं है। यह सच्ची खबर है।"),
-                  ("I am an AI, and today I bring you real news about machines like me.", "मैं एक एआई हूँ, और आज मेरे जैसी मशीनों की एक सच्ची खबर लाया हूँ।"),
-                  ("I am an AI. I read the news so you will not miss this.", "मैं एक एआई हूँ। मैं खबरें पढ़ता हूँ, ताकि तुमसे यह छूट न जाए।")]}
+                  ("I am an AI, and today I bring you real news about machines like me.", "मैं एक एआई हूँ, और आज मेरे जैसी मशीनों की एक सच्ची खबर लाई हूँ।"),
+                  ("I am an AI. I read the news so you will not miss this.", "मैं एक एआई हूँ। मैं खबरें पढ़ती हूँ, ताकि तुमसे यह छूट न जाए।")]}
 STYLE = ["Line 1 is the hook: at most 9 words, a shocking, concrete STATEMENT. Never a question, and never starting with Who, What, Why, How, When, Where, Did, Is, Are, Will or Imagine.",
          "The narrator is an AI talking straight to the viewer: 'I', 'we machines', 'you humans'. Calm, certain, a little unsettling. Short spoken sentences of 6 to 14 words. No jargon. No dialogue and no other characters.",
          "Scene 2 is the AI introducing itself. Write only 'INTRO' as its text; its visual is the AI itself, for example a glowing machine core or a humanoid robot facing the camera.",
@@ -159,11 +159,16 @@ def _tense(texts, future, past):
     return sum(bool(future.search(t)) for t in texts), sum(bool(past.search(t)) and not future.search(t) for t in texts)
 
 
+MALE_HI = re.compile(r"(ता|रहा|लाया|आया|गया) (हूँ|हूं)|(ूँगा|ऊँगा|ूंगा|ऊंगा)")
+
+
 def tense_problems(story, hindi=False):
     """A prediction must be told as the future, in the English subtitles and in the spoken Hindi. In a news film only the last two scenes look ahead."""
     key, future, past = ("hi", FUTURE_HI, PAST_HI) if hindi else ("text", FUTURE_EN, PAST_EN)
     name = "Hindi" if hindi else "English"
     said = [sc["lines"][0].get(key, "") for sc in story["scenes"]]
+    if hindi and any(MALE_HI.search(t) for t in said):
+        return ["the speaker is a woman: use feminine verbs for 'I' (मैं करूँगी, मैं देखती हूँ, मैं आई हूँ)"]
     if not hindi and any(re.search(r"^\W*\w+:|\b(we|us) humans\b", t, re.I) for t in said):
         return ["no labels such as 'Future:'; and the speaker is an AI, so it says 'you humans', never 'we humans'"]
     if story["format"] == "news":
@@ -212,7 +217,7 @@ def add_hindi(provider, model, story):
         "Translate these lines of a short film into Hindi for a voice actor to speak. Story: " + str(story.get("premise", "")),
         "Use simple, natural, everyday spoken Hindi, the way people in Delhi actually talk. Correct grammar and gender. Devanagari script only: no English letters and no digits; write numbers as Hindi words.",
         "Translate the meaning, not word for word. Keep each line about as short as the English. " + (
-            "The speaker is an AI with a man's voice talking about itself: मैं करूँगा, मैं देखता हूँ. It calls the viewer तुम. Write AI as एआई and robot as रोबोट, and company names in Devanagari. "
+            "The speaker is an AI with a woman's voice talking about itself: मैं करूँगी, मैं देखती हूँ. It calls the viewer तुम. Write AI as एआई and robot as रोबोट, and company names in Devanagari. "
             "Never convert money or amounts: dollars stay डॉलर, million = मिलियन, billion = बिलियन, trillion = ट्रिलियन, and 6.3 = छह दशमलव तीन. No labels such as नैरेटर. "
             "Keep the tense exactly: an English line with 'will' MUST end in the Hindi future (होगा, करेंगे, जाएगी), never in the past (था, गया, चुका है)." if story.get("format") else "Names: " + NAMES_HI + "."),
         f'Return JSON: {{"hi": [...]}} with exactly {len(lines)} strings, in the same order.', numbered])
