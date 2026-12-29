@@ -152,7 +152,7 @@ def prepare(story, where, variant=None, keep=False):
     if _voice_engine(cfg) == "voxcpm" and own_voice(where):
         for x in jobs:
             if x["speaker"] == "FV-C00":                    # the sample decides who speaks; the words only guide the mood
-                x["design"] = "Natural, calm and suspenseful, a storyteller sharing a secret"
+                x["design"] = "Loud, clear and confident, full of energy and suspense"
         print("The narrator speaks in the owner's own voice.", flush=True)
     vox, nos = _voice_engine(cfg) == "voxcpm", sorted({x["speaker"] for x in jobs})
     for x in jobs:
