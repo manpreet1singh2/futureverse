@@ -14,6 +14,11 @@ FREE_HOSTS = {
     "api.groq.com": ("groq", "Free plan; excess is refused unless a payment method is added", 120),
     "hn.algolia.com": ("trends", "Free public read-only API, no key", 60),
     "trends.google.com": ("trends", "Free public RSS feed, no key", 60),
+    "techcrunch.com": ("news", "Free public RSS feed, no key", 60),
+    "spectrum.ieee.org": ("news", "Free public RSS feed, no key", 60),
+    "www.therobotreport.com": ("news", "Free public RSS feed, no key", 60),
+    "news.mit.edu": ("news", "Free public RSS feed, no key", 60),
+    "www.sciencedaily.com": ("news", "Free public RSS feed, no key", 60),
     "openrouter.ai": ("openrouter", "Free models only; excess is refused unless credits are bought", 45),
 }
 LOCAL = {"127.0.0.1", "localhost", "::1"}

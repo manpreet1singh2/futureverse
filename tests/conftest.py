@@ -22,6 +22,7 @@ def only_the_hand_written_episodes(monkeypatch):
 
 @pytest.fixture(autouse=True)
 def no_live_trends(monkeypatch):
-    """Tests never reach the network for trending topics."""
-    from futureverse import trends
+    """Tests never reach the network for trending topics or news."""
+    from futureverse import news, trends
+    monkeypatch.setattr(news, "headlines", lambda used=(), now=None: [])
     monkeypatch.setattr(trends, "pick", lambda: None)

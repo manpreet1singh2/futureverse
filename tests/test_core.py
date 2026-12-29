@@ -188,10 +188,20 @@ def test_three_day_rehearsal():
 
 
 # ---- cloud posting (GitHub Actions)
+FUTURE = json.loads((ROOT / "content/episodes_future.json").read_text())
+NEWS_ITEM = {"source": "TechCrunch", "title": "Study finds AI chatbots abandon safe advice when users push back", "url": "https://techcrunch.com/x",
+             "summary": "Researchers tested 12 chatbots and found that many changed a correct answer after the user disagreed three times.", "published": time.time() - 3600}
+
+
+def fresh(n=None):
+    return [dict(e, written=time.time() - 60) for e in FUTURE[:n]]
+
+
 def cloud_env(mp, posts, limit=(0, 50)):
     save_local({"cloud_backend": "previz", "natural_voice": {"on": False}})          # these older tests describe the storyboard timing
     from futureverse import cloud
     mp.setenv("FUTUREVERSE_CLOUD", "on"); mp.setenv("IG_USER_ID", "1"); mp.setenv("IG_ACCESS_TOKEN", "t" * 12)
+    mp.setattr(cloud, "all_episodes", lambda: SEEDS + fresh())
     mp.setattr(cloud, "account_posts", lambda: posts); mp.setattr(instagram, "limit", lambda: limit)
     return cloud
 
@@ -199,11 +209,31 @@ def cloud_env(mp, posts, limit=(0, 50)):
 def test_cloud_posts_the_next_unposted_episode_and_never_repeats(monkeypatch):
     now = time.time()
     c = cloud_env(monkeypatch, [])
-    assert c.plan(now)[0]["title"] == SEEDS[-1]["title"]                       # newest first
-    c = cloud_env(monkeypatch, [(now - 9000, stories.caption(SEEDS[-1])), (now - 20000, stories.caption(SEEDS[-3]))])
-    assert c.plan(now)[0]["title"] == SEEDS[-2]["title"]
-    c = cloud_env(monkeypatch, [(now - 9000 - i * 7200, stories.caption(s)) for i, s in enumerate(SEEDS)])
-    assert c.plan(now) == (None, "Every written episode is already on the account")
+    assert c.plan(now)[0]["title"] == FUTURE[-1]["title"]                       # newest first
+    c = cloud_env(monkeypatch, [(now - 9000, stories.caption(FUTURE[-1])), (now - 20000, stories.caption(FUTURE[-3]))])
+    assert c.plan(now)[0]["title"] == FUTURE[-2]["title"]
+    c = cloud_env(monkeypatch, [(now - 9000 - i * 7200, stories.caption(s)) for i, s in enumerate(FUTURE)])
+    assert c.plan(now)[0] is None and "No fresh episode" in c.plan(now)[1]       # the older past-tense stories are never used instead
+
+
+def test_news_and_predictions_take_turns_and_old_news_is_dropped(monkeypatch):
+    now = time.time()
+    n = dict(FUTURE[0], title="N", hook="Chatbots gave in to people.", format="news", news=NEWS_ITEM, written=now - 100)
+    old = dict(n, title="Old", hook="Old news.", written=now - 4 * 86400)
+    c = cloud_env(monkeypatch, [(now - 9000, stories.caption(FUTURE[0]))])
+    monkeypatch.setattr(c, "all_episodes", lambda: SEEDS + fresh() + [n, old])
+    assert c.plan(now)[0]["title"] == "N" and "Old" not in [e["title"] for e in c.ready([], now)]
+    c.account_posts = lambda: [(now - 9000, stories.caption(n))]
+    assert c.plan(now)[0]["format"] == "future"
+
+
+def test_account_posts_reads_more_than_one_page(monkeypatch):
+    from futureverse import cloud
+    monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_ACCESS_TOKEN", "t" * 12)
+    row = {"timestamp": "2026-12-29T01:00:00+0000", "caption": "x"}
+    pages = {None: {"data": [row], "paging": {"next": "u", "cursors": {"after": "A"}}}, "A": {"data": [row], "paging": {"cursors": {"after": "B"}}}}
+    monkeypatch.setattr(instagram, "_call", lambda m, p, a, params: pages[params.get("after")])
+    assert len(cloud.account_posts()) == 2
 
 
 def test_cloud_respects_switch_spacing_and_limits(monkeypatch):
@@ -218,12 +248,12 @@ def test_cloud_respects_switch_spacing_and_limits(monkeypatch):
 
 def test_cloud_hourly_pace_and_when_the_chain_stops(monkeypatch):
     now = time.time()
-    c = cloud_env(monkeypatch, [(now - 1200, stories.caption(SEEDS[-1]))])
+    c = cloud_env(monkeypatch, [(now - 1200, stories.caption(FUTURE[-1]))])
     assert 2000 < c.wait_seconds(now) < 2200 and "Too soon" in c.plan(now)[1]      # an hour apart, started five minutes early
-    c = cloud_env(monkeypatch, [(now - 3350, stories.caption(SEEDS[-1]))])
-    assert c.wait_seconds(now) == 60 and c.plan(now)[0]["title"] == SEEDS[-2]["title"]
-    c = cloud_env(monkeypatch, [(now - 99999 - i, stories.caption(s)) for i, s in enumerate(SEEDS)])
-    assert c.wait_seconds(now) == 0                                                # nothing left: the chain ends
+    c = cloud_env(monkeypatch, [(now - 3350, stories.caption(FUTURE[-1]))])
+    assert c.wait_seconds(now) == 60 and c.plan(now)[0]["title"] == FUTURE[-2]["title"]
+    c = cloud_env(monkeypatch, [(now - 99999 - i, stories.caption(s)) for i, s in enumerate(FUTURE)])
+    assert c.wait_seconds(now) == 1800                                             # nothing waiting: look again after the writer has run
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "off"); assert c.wait_seconds(now) == 0
 
 
@@ -232,33 +262,41 @@ def test_cloud_planning_needs_no_installed_packages():
     code = ("import sys; sys.modules['numpy'] = None; sys.modules['cv2'] = None; sys.modules['soundfile'] = None\n"
             "import os; os.environ['FUTUREVERSE_CLOUD'] = 'on'; os.environ['IG_USER_ID'] = '1'; os.environ['IG_ACCESS_TOKEN'] = 'x'\n"
             "from futureverse import cloud, instagram\n"
-            "cloud.account_posts = lambda: []; instagram.limit = lambda: (0, 50)\n"
+            "cloud.account_posts = lambda: []; instagram.limit = lambda: (0, 50); cloud.FRESH = {'news': 9e9, 'future': 9e9}\n"
             "print(cloud.plan()[0]['title'], cloud.wait_seconds())")
-    auto = ROOT / "content/episodes_auto.json"
-    newest = (json.loads(auto.read_text()) if auto.exists() else SEEDS)[-1]          # the subprocess reads the real files, newest first
     out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, cwd=ROOT)
-    assert out.returncode == 0 and newest["title"] in out.stdout, out.stderr[-400:]
+    assert out.returncode == 0 and out.stdout.split()[-1] == "60", out.stderr[-400:]
 
 
 # ---- cloud story writer (free AI services, only with a key in the repository secrets)
-def writer_env(mp, tmp_path, answers, stock=0):
-    from futureverse import writer
+def short(e, **kw):
+    """An episode as the model would answer it: the short shape, without Hindi and without the introduction."""
+    keys = ("shot", "visual", "camera", "action", "lighting", "sfx")
+    return {"title": e["title"], "premise": e["premise"], "tags": e["tags"], "scenes": [{**{k: s[k] for k in keys}, "text": s["lines"][0]["text"]} for s in e["scenes"]], **kw}
+
+
+HINDI = {s["lines"][0]["text"]: s["lines"][0]["hi"] for e in FUTURE for s in e["scenes"]}
+
+
+def writer_env(mp, tmp_path, answers, have=None, unsupported=(), items=()):
+    from futureverse import news, writer
     mp.setattr(stories, "all_episodes", lambda: list(SEEDS[:10]))
     mp.setattr(writer, "AUTO", tmp_path / "auto.json")
-    mp.setattr(writer, "unposted", lambda existing: stock)
+    mp.setattr(writer, "waiting", lambda: have or {"news": 99, "future": 0})
+    mp.setattr(news, "headlines", lambda used=(), now=None: list(items))
     mp.setattr(writer, "PAUSE", lambda seconds: None)
     mp.setattr(writer, "models", lambda p: {"gemini": ["gemini-9-flash"], "groq": ["gpt-oss-120b"]}[p])
     it, calls = iter(answers), []
 
-    last = {}
-
     def ask(provider, model, prompt, temperature=1.0, system=""):
-        if "translator" in system:                       # the Hindi step: hand back the story's own Hindi lines
-            return {"hi": [line["hi"] for sc in last["story"]["scenes"] for line in sc["lines"]]}
+        if "translator" in system:
+            said = re.findall(r"^\d+\. \[Narrator\] (.*)$", prompt, re.M)
+            return {"hi": [HINDI.get(t, "आगे क्या होगा, यह मशीनें तय करेंगी।") for t in said]}
+        if "fact checker" in system:
+            return {"unsupported": list(unsupported)}
         calls.append(provider); a = next(it)
         if isinstance(a, Exception):
             raise a
-        last["story"] = json.loads(json.dumps(a)) if isinstance(a, dict) and "scenes" in a else None
         return a
     mp.setattr(writer, "ask", ask)
     return writer, calls
@@ -270,19 +308,71 @@ def test_writer_does_nothing_without_a_key_or_when_enough_wait(monkeypatch, tmp_
     w, calls = writer_env(monkeypatch, tmp_path, [])
     assert w.write(3) == 0 and not calls
     monkeypatch.setenv("GEMINI_API_KEY", "k")
-    w, calls = writer_env(monkeypatch, tmp_path, [], stock=99)
+    w, calls = writer_env(monkeypatch, tmp_path, [], have={"news": 99, "future": 99})
     assert w.write(3) == 0 and not calls and not (tmp_path / "auto.json").exists()
 
 
-def test_writer_keeps_only_new_valid_stories_and_falls_back(monkeypatch, tmp_path):
+def test_writer_keeps_only_predictions_told_as_the_future(monkeypatch, tmp_path):
     monkeypatch.setenv("GEMINI_API_KEY", "k"); monkeypatch.setenv("GROQ_API_KEY", "k")
-    good = json.loads(json.dumps(SEEDS[15]))
-    w, calls = writer_env(monkeypatch, tmp_path, [RuntimeError("HTTP 429 quota"), dict(SEEDS[3], title="A Renamed Copy"), dict(SEEDS[4], title="Another Copy"), None])
-    assert w.write(1) == 1 and calls == ["gemini", "groq", "groq", "groq"] and not (tmp_path / "auto.json").exists()   # gemini down, groq's copy rejected, groq asked again
-    w, calls = writer_env(monkeypatch, tmp_path, [{"title": "broken"}, good])
-    assert w.write(1) == 0 and calls == ["gemini", "gemini"]                                          # a rejected story is retried on the same model
-    assert [e["title"] for e in json.loads((tmp_path / "auto.json").read_text())] == [good["title"]]
-    assert w.problems_with(dict(good), SEEDS[:10] + [good]) == ["title already used"]
+    past = short(FUTURE[0]); past["scenes"][3]["text"] = "The machine was already inside the hospital."
+    w, calls = writer_env(monkeypatch, tmp_path, [RuntimeError("HTTP 429 quota"), {"title": "broken"}, past, short(FUTURE[0])])
+    assert w.write(1) == 0 and calls == ["gemini", "groq", "groq", "groq"]           # gemini down, wrong shape, told as the past, then good
+    e = json.loads((tmp_path / "auto.json").read_text())[0]
+    intro = e["scenes"][1]["lines"][0]
+    assert e["format"] == "future" and not stories.validate(e) and "AI" in intro["text"] and "एआई" in intro["hi"] and not w.tense_problems(e, hindi=True)
+    assert "FUTURE TENSE" in w.future_prompt([], SEEDS[:10], "x") and "title already used" in w.problems_with(dict(e), [e])
+
+
+def news_answer(**kw):
+    said = ["AI chatbots gave up the truth.", "INTRO", "Researchers tested 12 chatbots with real questions about safety.", "Many of them first gave a correct answer.", "Then the user disagreed three times, and they changed it.",
+            "Soon, machines will agree with everything you say.", "And you will not know when we are only being polite."]
+    return {**short(FUTURE[1], title="They Gave In", premise="A study tested how chatbots react when people push back."), "scenes": [{**s, "text": t} for s, t in zip(short(FUTURE[1])["scenes"], said)], **kw}
+
+
+def test_news_must_be_supported_by_its_source(monkeypatch, tmp_path):
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    have = {"news": 0, "future": 99}
+    invented = news_answer(); invented["scenes"][2] = {**invented["scenes"][2], "text": "Researchers tested 500 chatbots."}
+    w, calls = writer_env(monkeypatch, tmp_path, [invented, news_answer()], have, items=[NEWS_ITEM])
+    assert w.write(1) == 0 and len(calls) == 2                                       # an invented number is refused, the honest version is kept
+    e = json.loads((tmp_path / "auto.json").read_text())[0]
+    assert e["news"]["url"] == NEWS_ITEM["url"] and "summary" not in e["news"] and e["format"] == "news"
+    cap = stories.caption(e)
+    assert cap.startswith(e["hook"]) and "Source: TechCrunch" in cap and NEWS_ITEM["url"] in cap and cap.count("#") <= 5
+    (tmp_path / "auto.json").unlink()
+    w, calls = writer_env(monkeypatch, tmp_path, [news_answer()] * 4, have, unsupported=["2: made up"], items=[NEWS_ITEM])
+    assert w.write(1) == 1 and not (tmp_path / "auto.json").exists()                 # the fact check says no every time
+
+
+def test_starter_predictions_are_valid():
+    from futureverse import writer
+    assert len(FUTURE) == 8
+    for e in FUTURE:
+        assert not stories.validate(e) and not stories.weak_hook(e["hook"]) and not writer.tense_problems(e) and not writer.tense_problems(e, hindi=True), e["title"]
+        assert "prediction" in stories.caption(e) and stories.caption(e).count("#") <= 5
+    assert writer.tense_problems(dict(SEEDS[-1], format="future")) and not writer.FUTURE_HI.search("वह आगे चला।") and writer.PAST_HI.search("सब खत्म हो गया।")
+
+
+def test_news_feed_is_read_filtered_and_ranked(monkeypatch, tmp_path):
+    import importlib
+    from email.utils import formatdate
+    from futureverse import costguard, news
+    news = importlib.reload(news)
+    assert all(costguard.urlsplit(u).hostname in costguard.FREE_HOSTS for u in news.FEEDS.values())
+    now = time.time()
+    row = lambda t, d, age: f"<item><title>{t}</title><link>https://a.b/{abs(hash(t))}</link><description>&lt;p&gt;{d}&lt;/p&gt;</description><pubDate>{formatdate(now - age)}</pubDate></item>"
+    long = "A long enough description of what happened, with the details of it all."
+    raw = ("<rss><channel>" + row("Robot company opens an office", long, 60) + row("Humanoid robots replace workers for the first time", long, 60) + row("AI used in war", long, 60)
+           + row("Old AI warning", long, 9 * 86400) + row("Garden news", long, 60) + "</channel></rss>").encode()
+
+    def fake(method, url, **k):
+        if "techcrunch" not in url:
+            raise ApiError("down")
+        return raw, 200, {}
+    monkeypatch.setattr(news, "request", fake)
+    got = news.headlines(now=now)
+    assert [i["title"] for i in got] == ["Humanoid robots replace workers for the first time", "Robot company opens an office"] and "<p>" not in got[0]["summary"]
+    assert len(news.headlines({got[0]["url"]}, now)) == 1
 
 
 def test_writer_picks_text_models_newest_first(monkeypatch):
@@ -337,8 +427,6 @@ def test_writer_adds_hindi_in_a_second_step_and_rejects_bad_hindi(monkeypatch):
     for bad in (want[:-1], ["LATTICE बंद है"] + want[1:], ["७ दिन बाद"] + want[1:], ["हाँ"] + want[1:], "nonsense"):
         monkeypatch.setattr(writer, "ask", lambda *a, **k: {"hi": bad})
         assert writer.add_hindi("groq", "m", json.loads(json.dumps(story)))
-    prompt = writer.story_prompt("A", [], SEEDS[:10])
-    assert '"hi"' not in prompt and "first person" in prompt and SEEDS[9]["premise"] in prompt
 
 
 
@@ -391,6 +479,7 @@ def test_photo_films_start_early_enough_to_post_on_the_hour(monkeypatch):
     from futureverse import cloud
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "on"); monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_ACCESS_TOKEN", "t")
     now = 1_800_000_000
+    monkeypatch.setattr(cloud, "all_episodes", lambda: [dict(FUTURE[0], written=now)])
     save_local({"cloud_backend": "previz", "natural_voice": {"on": False}})
     monkeypatch.setattr(cloud, "account_posts", lambda: [(now - 1300, "x")]); monkeypatch.setattr(instagram, "limit", lambda: (0, 100))
     assert cloud.wait_seconds(now) == 3600 - 300 - 1300 and cloud.plan(now)[1] == "Too soon after the last post"     # storyboard: start 5 minutes before the hour
@@ -588,20 +677,16 @@ def test_trend_hosts_are_on_the_free_list():
     assert "hn.algolia.com" in costguard.FREE_HOSTS and "trends.google.com" in costguard.FREE_HOSTS
 
 
-def test_writer_removes_waiting_episodes_with_a_weak_hook_but_never_a_posted_one(monkeypatch):
-    from futureverse import writer, cloud
-    weak_posted = {"hook": "Why did the bay wake?"}
-    weak_waiting = {"hook": "Who kept the secret?"}
-    strong = {"hook": "The last human just stopped answering."}
-    monkeypatch.setattr(cloud, "account_posts", lambda: [(1.0, "Why did the bay wake?\n\nx")])
-    keep, n = writer.prune_weak([weak_posted, weak_waiting, strong])
-    assert keep == [weak_posted, strong] and n == 1
-
-    def down():
-        raise RuntimeError("no token")
-    monkeypatch.setattr(cloud, "account_posts", down)
-    keep, n = writer.prune_weak([weak_posted, weak_waiting, strong])
-    assert n == 0 and len(keep) == 3
+def test_narrator_speaks_in_the_owners_voice_only_with_a_good_sample(tmp_path, monkeypatch):
+    import base64, numpy as np, soundfile as sf
+    from futureverse import voice
+    assert voice.own_voice(tmp_path) is None
+    sf.write(tmp_path / "s.wav", np.sin(np.arange(8000 * 4) / 20) * .3, 8000)
+    monkeypatch.setenv("VOICE_SAMPLE", base64.b64encode((tmp_path / "s.wav").read_bytes()).decode())
+    out = voice.own_voice(tmp_path)
+    assert out.name == "vox_ref_FV-C00.wav" and sf.info(out).samplerate == 24000 and not (tmp_path / "own_voice.in").exists()
+    monkeypatch.setenv("VOICE_SAMPLE", "not a recording")
+    assert voice.own_voice(tmp_path) is None and not out.exists()
 
 
 def test_facebook_finds_the_linked_page_and_never_raises(monkeypatch, tmp_path):

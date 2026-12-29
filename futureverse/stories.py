@@ -29,8 +29,8 @@ def universe():
 
 def all_episodes():
     """Hand-written episodes first, then the ones the cloud writer added."""
-    auto = ROOT / "content/episodes_auto.json"
-    return json.loads((ROOT / "content/episodes.json").read_text()) + (json.loads(auto.read_text()) if auto.exists() else [])
+    files = [ROOT / "content" / n for n in ("episodes.json", "episodes_future.json", "episodes_auto.json")]
+    return [e for f in files if f.exists() for e in json.loads(f.read_text())]
 
 
 def words(story):
@@ -140,11 +140,24 @@ def weak_hook(hook):
     return len(hook.split()) > 12 or bool(WEAK_HOOK.search(hook))
 
 
+SEND_NEWS = ["Send this to someone who has not heard yet.", "Is this good news or bad news? Tell me below.", "Follow. I will tell you what comes next."]
+SEND_FUTURE = ["Send this to someone who is not ready.", "Will I be right? Tell me below.", "Save this, and check whether I am right.", "Follow. I will tell you what comes next."]
+
+
 def caption(story):
-    """The hook stays first (the account is checked for it). Instagram's ranking rewards sends most, so the caption asks for one. Five tags at most."""
-    tags = ["#FUTUREVERSE", "#SciFi", "#ShortFilm"] + ["#" + "".join(w.capitalize() for w in re.findall(r"\w+", t)) for t in story["tags"][:2]]
-    ask = SEND[sum(map(ord, story["title"])) % len(SEND)]
-    return f"{story['hook']}\n\n{story['premise']}\n\n{ask}\n\nA fictional story made with AI.\n\n{' '.join(tags)}"
+    """The hook stays first (the account is checked for it). Instagram's ranking rewards sends most, so the caption asks for one. Five tags at most.
+    A prediction says that it is one, and news names its source: viewers must be able to tell the two apart."""
+    kind, pick = story.get("format"), sum(map(ord, story["title"]))
+    own = ["#" + "".join(w[:1].upper() + w[1:] for w in re.findall(r"\w+", t)) for t in story["tags"][:2]]
+    if kind == "news":
+        n = story["news"]
+        note = f"Source: {n['source']}, \"{n['title']}\"\n{n['url']}\n\nReal news, told by an AI. The pictures are AI illustrations and the last part is my prediction."
+        return f"{story['hook']}\n\n{story['premise']}\n\n{SEND_NEWS[pick % len(SEND_NEWS)]}\n\n{note}\n\n{' '.join(dict.fromkeys(['#AINews', '#Robotics', '#FUTUREVERSE'] + own))}"
+    if kind == "future":
+        return (f"{story['hook']}\n\n{story['premise']}\n\n{SEND_FUTURE[pick % len(SEND_FUTURE)]}\n\nA prediction imagined and told by an AI character, not a fact. Made with AI.\n\n"
+                f"{' '.join(dict.fromkeys(['#FUTUREVERSE', '#FutureOfAI', '#Robots'] + own))}")
+    tags = ["#FUTUREVERSE", "#SciFi", "#ShortFilm"] + own
+    return f"{story['hook']}\n\n{story['premise']}\n\n{SEND[pick % len(SEND)]}\n\nA fictional story made with AI.\n\n{' '.join(tags)}"
 
 
 def create(category=None, weights=None, is_test=False, min_novelty=0.45):

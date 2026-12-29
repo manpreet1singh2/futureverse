@@ -36,6 +36,10 @@ python -m futureverse test-videos          # 3 private storyboard films
 5. `python -m futureverse test-videos -n 1 --backend comfyui`
 6. For stories after the first ten: `ollama pull qwen3:8b`.
 
+## What it tells
+
+The narrator is an AI that speaks for itself. Two kinds of Reel take turns: a **prediction**, always in the future tense, and **real AI or robotics news** from the RSS feeds in `futureverse/news.py`, with its source in the caption. News may state only what the feed says; a second check compares every claim with it. The narrator uses your own voice when the repository secret `VOICE_SAMPLE` holds a short recording as base64 text. Never commit the recording: this repository is public.
+
 ## Every day
 
 ```bash

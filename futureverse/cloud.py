@@ -11,18 +11,38 @@ from .net import ApiError
 from .security import mask
 
 DAY = 86400
+NEWS_MARK = "\nSource: "       # only the caption of a news film has this line
 
 
-def account_posts():
+def account_posts(pages=4):
+    """The newest 400 posts (about sixteen days at one an hour), so an older episode is not taken for a new one."""
     uid, _ = instagram.creds()
-    data = instagram._call("GET", f"{uid}/media", "list posts", params={"fields": "caption,timestamp", "limit": "100"}).get("data", [])
-    return [(datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").timestamp(), m.get("caption") or "") for m in data]
+    out, after = [], None
+    for _ in range(pages):
+        r = instagram._call("GET", f"{uid}/media", "list posts", params={"fields": "caption,timestamp", "limit": "100", **({"after": after} if after else {})})
+        out += r.get("data", [])
+        after = ((r.get("paging") or {}).get("cursors") or {}).get("after")
+        if not after or not (r.get("paging") or {}).get("next"):
+            break
+    return [(datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").timestamp(), m.get("caption") or "") for m in out]
 
 
 def all_episodes():
     """Read here, not through the story engine: the planning step runs before numpy and the other packages are installed."""
-    auto = ROOT / "content/episodes_auto.json"
-    return json.loads((ROOT / "content/episodes.json").read_text()) + (json.loads(auto.read_text()) if auto.exists() else [])
+    files = [ROOT / "content" / n for n in ("episodes.json", "episodes_future.json", "episodes_auto.json")]
+    return [e for f in files if f.exists() for e in json.loads(f.read_text())]
+
+
+FRESH = {"news": 3 * DAY, "future": 14 * DAY}      # news goes stale quickly; the older stories told as the past have no format and are never posted
+
+
+def ready(posts, now=None):
+    """Episodes that may go out now, best first: news and predictions in turn, the newest of each first."""
+    now = now or time.time()
+    fresh = [e for e in reversed(all_episodes()) if e.get("format") in FRESH and now - e["written"] < FRESH[e["format"]] and not any(e["hook"] in c for _, c in posts)]
+    last = max(posts)[1] if posts else ""
+    first = "future" if NEWS_MARK in last else "news"
+    return sorted(fresh, key=lambda e: e["format"] != first)
 
 
 def pace():
@@ -38,20 +58,18 @@ def lead():
 
 
 def wait_seconds(now=None):
-    """How long the GitHub job should sleep before it starts itself again. 0 means stop: nothing is left to post or posting is off."""
+    """How long the GitHub job should sleep before it starts itself again. 0 means stop: posting is off."""
     now = now or time.time()
     if os.environ.get("FUTUREVERSE_CLOUD") != "on":
         return 0
     gap, per_day = pace()
     posts = account_posts()
-    if all(any(e["hook"] in c for _, c in posts) for e in all_episodes()):
-        return 0
     times = sorted(t for t, _ in posts)
     due = (times[-1] + gap - lead()) if times else now  # start early by the time a film takes to make
     recent = [t for t in times if t > now - DAY]
     if len(recent) >= per_day:
         due = max(due, recent[0] + DAY)
-    return int(min(max(due - now, 60), 2 * 3600))
+    return int(min(max(due - now, 60 if ready(posts, now) else 1800), 2 * 3600))      # nothing written yet: give the writer time and look again
 
 
 def plan(now=None):
@@ -71,10 +89,8 @@ def plan(now=None):
     used, total = instagram.limit()
     if used >= total:
         return None, "Instagram's own publishing limit is reached"
-    for e in reversed(all_episodes()):                      # newest first: stories written from today's trend go out while it is still trending
-        if not any(e["hook"] in c for _, c in posts):
-            return e, None
-    return None, "Every written episode is already on the account"
+    found = ready(posts, now)
+    return (found[0], None) if found else (None, "No fresh episode is waiting; the writer is making new ones")
 
 
 GATES = {"previz": "Previz footage: private test only", "photo": "Photo footage without a face check: cloud posting only"}

@@ -1,6 +1,6 @@
 """Local speech with a fixed voice and effect per character.
 Kokoro (Apache-2.0) always works. The natural voice (Chatterbox Multilingual, MIT) is used on top when it is switched on and installed."""
-import difflib, hashlib, json, os, re, subprocess, sys, threading, time
+import base64, difflib, hashlib, json, os, re, subprocess, sys, threading, time
 from pathlib import Path
 import numpy as np, soundfile as sf
 from .config import ROOT, folder, settings
@@ -79,6 +79,27 @@ def _design(speaker, line):
     return who + (", breathless and urgent" if line.get("urgent") else ", speaking softly with small spooky pauses")
 
 
+def own_voice(where):
+    """The owner's own voice for the narrator, from the VOICE_SAMPLE secret (a short recording as base64 text). Kept out of the repository, which is public.
+    Returns the sample as a WAV file, or None when there is no usable sample. The natural voice (VoxCPM2) then speaks every narrator line in that voice."""
+    text = re.sub(r"\s+", "", os.environ.get("VOICE_SAMPLE", ""))
+    if not text:
+        return None
+    raw, out = where / "own_voice.in", where / "vox_ref_FV-C00.wav"
+    try:
+        raw.write_bytes(base64.b64decode(text, validate=True))
+        ff("-i", raw, "-ac", "1", "-ar", "24000", out)
+        if not 3 <= sf.info(out).duration <= 60:
+            raise ValueError("the sample must be 3 to 60 seconds long")
+        return out
+    except Exception as err:
+        out.unlink(missing_ok=True)
+        print(f"::warning::The voice sample could not be used ({type(err).__name__}). The designed voice speaks instead.", flush=True)
+        return None
+    finally:
+        raw.unlink(missing_ok=True)
+
+
 def _reference(speaker, where, lang):
     """A few seconds of the character's own standard voice. The natural voice copies the speaker and the accent from it, then speaks with its own, human rhythm."""
     c = characters()[speaker]
@@ -128,6 +149,11 @@ def prepare(story, where, variant=None, keep=False):
                              "speaker": l["speaker"], "design": _design(l["speaker"], l), "sample": ". ".join(SAMPLE.get(lang, SAMPLE["en"]).split(". ")[:2])})
     if not jobs:
         return 0
+    if _voice_engine(cfg) == "voxcpm" and own_voice(where):
+        for x in jobs:
+            if x["speaker"] == "FV-C00":                    # the sample decides who speaks; the words only guide the mood
+                x["design"] = "Natural, calm and suspenseful, a storyteller sharing a secret"
+        print("The narrator speaks in the owner's own voice.", flush=True)
     vox, nos = _voice_engine(cfg) == "voxcpm", sorted({x["speaker"] for x in jobs})
     for x in jobs:
         x["ref_file"], x["speaker_no"] = str(where / f"vox_ref_{x['speaker']}.wav"), nos.index(x["speaker"])
