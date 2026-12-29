@@ -145,8 +145,9 @@ def post():
     r = pipeline.reel(rid)
     if q["score"] < settings()["min_quality_score"] or q["gates"] != [GATES[backend]]:
         print("Not posted. Checks failed:", q["score"], q["gates"]); return 1
-    if plan()[0] is None or plan()[0]["title"] != e["title"]:
-        print("Not posted. The account changed while rendering."); return 0
+    again, why = plan()                       # something may have been posted while the film was being made
+    if again is None or e["title"] not in [x["title"] for x in ready(account_posts())]:
+        print("Not posted.", why or "This episode is already on the account."); return 0
     times = [t for t, _ in account_posts()]
     hold = (max(times) + pace()[0] - time.time()) if times else 0
     if 0 < hold <= 3000:                      # the film was ready early: keep the posts one full gap apart
