@@ -17,7 +17,7 @@ from .security import mask
 AUTO = ROOT / "content/episodes_auto.json"
 PROVIDERS = {  # name: (secret, base URL of its OpenAI-style API, model names to prefer, most-wanted first)
     "gemini": ("GEMINI_API_KEY", "https://generativelanguage.googleapis.com/v1beta/openai", [r"gemini-[\d.]+-flash$", r"flash(?!-lite)", r"flash"]),
-    "groq": ("GROQ_API_KEY", "https://api.groq.com/openai/v1", [r"gpt-oss-120b", r"llama-3\.3-70b", r"70b"]),
+    "groq": ("GROQ_API_KEY", "https://api.groq.com/openai/v1", [r"gpt-oss-120b", r"llama-3\.3-70b", r"70b|gpt-oss-20b"]),
     "openrouter": ("OPENROUTER_API_KEY", "https://openrouter.ai/api/v1", [r"^openrouter/free$", r":free$"]),
 }
 AGENT = "futureverse-writer/1.0 (+https://github.com/manpreet1singh2/futureverse)"  # the default Python agent is refused (error 1010)
