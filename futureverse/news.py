@@ -15,7 +15,7 @@ FEEDS = {"TechCrunch": "https://techcrunch.com/category/artificial-intelligence/
 AGENT = {"User-Agent": "futureverse-news/1.0 (+https://github.com/manpreet1singh2/futureverse)"}
 MAX_AGE = 3 * 86400
 TOPIC = re.compile(r"\b(ai|a\.i\.|artificial intelligence|robot\w*|humanoids?|chatbots?|chatgpt|openai|anthropic|gemini|deepmind|neural|machine learning|autonomous|self-driving|robotaxis?|drones?|agents?|llms?)\b", re.I)
-AVOID = re.compile(r"\b(wars?|kill\w*|dead|deaths?|dies|died|murder\w*|shoot\w*|rape\w*|suicid\w*|self-harm|elections?|trump|biden|modi|putin|republicans?|democrats?|israel\w*|gaza|ukrain\w*|taiwan|hamas|"
+AVOID = re.compile(r"\b(wars?|kill\w*|dead|deaths?|dies|died|murder\w*|shoot\w*|rape\w*|suicid\w*|self-harm|elections?|trump|biden|modi|putin|republicans?|democrats?|israel\w*|gaza|ukrain\w*|taiwan|north korea\w*|iran\w*|russia\w*|hamas|"
                    r"terror\w*|porn\w*|nsfw|nud\w+|sexual\w*|child abuse|abus\w*|nazi\w*|bomb\w*|weapons?|arrest\w*|lawsuits?|sues?|sued)\b", re.I)
 DULL = re.compile(r"\b(raises|funding|series [a-e]|valuation|webinar|call for|podcast|deals?|best|top \d+|year in review|popular|video friday|how to|sponsored|ipo|stocks?|discount|newsletter)\b", re.I)
 SHOCK = re.compile(r"\b(first|warns?|warning|bann?ed|bans?|replac\w*|jobs?|layoffs?|secret\w*|hack\w*|leak\w*|lied|lies|lying|refus\w*|escap\w*|cheat\w*|beats?|outperform\w*|surpass\w*|humanoids?|without human\w*|"
