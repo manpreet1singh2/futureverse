@@ -194,7 +194,7 @@ NEWS_ITEM = {"source": "TechCrunch", "title": "Study finds AI chatbots abandon s
 
 
 def fresh(n=None):
-    return [dict(e, written=time.time() - 60) for e in FUTURE[:n]]
+    return [dict(e, written=time.time() - 60, rules=2) for e in FUTURE[:n]]
 
 
 def cloud_env(mp, posts, limit=(0, 50)):
@@ -218,11 +218,13 @@ def test_cloud_posts_the_next_unposted_episode_and_never_repeats(monkeypatch):
 
 def test_news_and_predictions_take_turns_and_old_news_is_dropped(monkeypatch):
     now = time.time()
-    n = dict(FUTURE[0], title="N", hook="Chatbots gave in to people.", format="news", news=NEWS_ITEM, written=now - 100)
+    n = dict(FUTURE[0], title="N", hook="Chatbots gave in to people.", format="news", news=NEWS_ITEM, written=now - 100, rules=2)
     old = dict(n, title="Old", hook="Old news.", written=now - 4 * 86400)
     c = cloud_env(monkeypatch, [(now - 9000, stories.caption(FUTURE[0]))])
     monkeypatch.setattr(c, "all_episodes", lambda: SEEDS + fresh() + [n, old])
     assert c.plan(now)[0]["title"] == "N" and "Old" not in [e["title"] for e in c.ready([], now)]
+    assert "Weak" not in [e["title"] for e in (monkeypatch.setattr(c, "all_episodes", lambda: [dict(n, title="Weak", rules=1)]), c.ready([], now))[1]]
+    monkeypatch.setattr(c, "all_episodes", lambda: SEEDS + fresh() + [n, old])
     c.account_posts = lambda: [(now - 9000, stories.caption(n))]
     assert c.plan(now)[0]["format"] == "future"
 
@@ -290,7 +292,7 @@ def writer_env(mp, tmp_path, answers, have=None, unsupported=(), items=()):
 
     def ask(provider, model, prompt, temperature=1.0, system=""):
         if "translator" in system:
-            said = re.findall(r"^\d+\. \[Narrator\] (.*)$", prompt, re.M)
+            said = re.findall(r"^\d+\. (.*)$", prompt, re.M)
             return {"hi": [HINDI.get(t, "आगे क्या होगा, यह मशीनें तय करेंगी।") for t in said]}
         if "fact checker" in system:
             return {"unsupported": list(unsupported)}
@@ -342,6 +344,17 @@ def test_news_must_be_supported_by_its_source(monkeypatch, tmp_path):
     (tmp_path / "auto.json").unlink()
     w, calls = writer_env(monkeypatch, tmp_path, [news_answer()] * 4, have, unsupported=["2: made up"], items=[NEWS_ITEM])
     assert w.write(1) == 1 and not (tmp_path / "auto.json").exists()                 # the fact check says no every time
+
+
+def test_hindi_amounts_and_labels_are_checked(monkeypatch):
+    from futureverse import writer
+    story = {"format": "news", "scenes": [{"lines": [{"speaker": "FV-C00", "text": "$6.3 billion was stolen from the exchange."}]}]}
+    for hi, good in (("छह सौ तीन करोड़ रुपये की चोरी हुई।", False), ("नैरेटर: छह दशमलव तीन बिलियन डॉलर चोरी हुए।", False), ("एक्सचेंज से छह दशमलव तीन बिलियन डॉलर चोरी हुए।", True)):
+        story["scenes"][0]["lines"][0].pop("hi", None)
+        monkeypatch.setattr(writer, "ask", lambda *a, **k: {"hi": [hi]})
+        assert (writer.add_hindi("groq", "m", story) == []) is good, hi
+    label = json.loads(json.dumps(FUTURE[0])); label["scenes"][5]["lines"][0]["text"] = "Future: machines will win"
+    assert writer.tense_problems(label)
 
 
 def test_starter_predictions_are_valid():
@@ -479,7 +492,7 @@ def test_photo_films_start_early_enough_to_post_on_the_hour(monkeypatch):
     from futureverse import cloud
     monkeypatch.setenv("FUTUREVERSE_CLOUD", "on"); monkeypatch.setenv("IG_USER_ID", "1"); monkeypatch.setenv("IG_ACCESS_TOKEN", "t")
     now = 1_800_000_000
-    monkeypatch.setattr(cloud, "all_episodes", lambda: [dict(FUTURE[0], written=now)])
+    monkeypatch.setattr(cloud, "all_episodes", lambda: [dict(FUTURE[0], written=now, rules=2)])
     save_local({"cloud_backend": "previz", "natural_voice": {"on": False}})
     monkeypatch.setattr(cloud, "account_posts", lambda: [(now - 1300, "x")]); monkeypatch.setattr(instagram, "limit", lambda: (0, 100))
     assert cloud.wait_seconds(now) == 3600 - 300 - 1300 and cloud.plan(now)[1] == "Too soon after the last post"     # storyboard: start 5 minutes before the hour
