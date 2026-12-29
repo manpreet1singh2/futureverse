@@ -36,10 +36,14 @@ def all_episodes():
 FRESH = {"news": 3 * DAY, "future": 14 * DAY}      # news goes stale quickly; the older stories told as the past have no format and are never posted
 
 
+RULES = 2                      # version of the writer's checks; an episode that passed only older, weaker checks is never posted
+SEEDED = 1798527600            # the hand-written predictions in episodes_future.json
+
+
 def ready(posts, now=None):
     """Episodes that may go out now, best first: news and predictions in turn, the newest of each first."""
     now = now or time.time()
-    fresh = [e for e in reversed(all_episodes()) if e.get("format") in FRESH and now - e["written"] < FRESH[e["format"]] and not any(e["hook"] in c for _, c in posts)]
+    fresh = [e for e in reversed(all_episodes()) if e.get("format") in FRESH and (e.get("rules") == RULES or e["written"] == SEEDED) and now - e["written"] < FRESH[e["format"]] and not any(e["hook"] in c for _, c in posts)]
     last = max(posts)[1] if posts else ""
     first = "future" if NEWS_MARK in last else "news"
     return sorted(fresh, key=lambda e: e["format"] != first)
