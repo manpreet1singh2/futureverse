@@ -9,14 +9,14 @@
  "wardrobe_lock": "",
  "voice": {
   "engine": "kokoro",
-  "name": "am_onyx",
-  "speed": 1.0,
+  "name": "af_heart",
+  "speed": 1.05,
   "effect": null
  },
  "voice_hi": {
   "engine": "kokoro",
-  "name": "hm_omega",
-  "speed": 1.0,
+  "name": "hf_alpha",
+  "speed": 1.05,
   "effect": null
  },
  "subtitle_color": "#ffffff",
