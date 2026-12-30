@@ -1,0 +1,144 @@
+{
+ "id": "d05-pm",
+ "day": 5,
+ "slot": "evening",
+ "title": "When Machines Decide",
+ "post_caption": "Autonomous weapons are a serious global debate. A calm, responsible look at the risk and what you can do.\nThis video is AI-generated (voice, visuals and script). Scenarios are possibilities, not facts.",
+ "hashtags": [
+  "#AutonomousWeapons",
+  "#AISafety",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Ethics",
+  "#Hindi"
+ ],
+ "scenes": [
+  {
+   "hi": "एक सीमा पर एक ड्रोन उड़ रहा है, और उसके पास हथियार भी हैं।",
+   "en": "On a border, a drone is flying, and it carries weapons.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "drone",
+    "prompt": "armed-looking military style drone silhouette flying over a barren border at dusk, no insignia, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उसे कोई नहीं बताता कि किस पर वार करना है, वह लक्ष्य खुद चुनता है।",
+   "en": "No one tells it whom to strike; it chooses the target itself.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a targeting reticle made of red light floating over a dark hillside, cinematic, no people, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इन्हें स्वायत्त हथियार कहते हैं, और इन पर दुनिया में गंभीर बहस पहले से चल रही है।",
+   "en": "These are called autonomous weapons, and a serious debate on them is already underway.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "diplomats' conference hall with many empty and filled seats, wide shot, cold light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "खतरा यह है कि मशीन गलती करे, तो साफ़ नहीं रहता कि ज़िम्मेदार कौन है।",
+   "en": "The danger: if a machine errs, it is unclear who is responsible.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a scale of justice made of circuit lines tilting in the dark, dramatic lighting, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एक सेंसर की खराबी, एक गलत पहचान, और एक पूरी बस्ती खतरे में पड़ सकती है।",
+   "en": "One sensor fault, one wrong identification, and a whole settlement could be at risk.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "circuit",
+    "prompt": "close-up of a damaged sensor with a flickering red light, macro lens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगर दोनों तरफ़ की मशीनें एक-दूसरे से तेज़ चलें, तो इंसान को सोचने का वक़्त ही न मिले।",
+   "en": "If machines on both sides outpace each other, humans may get no time to think.",
+   "mood": "danger",
+   "label": "SPEED",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "fast streaking red and blue data trails across a dark grid, long exposure, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसलिए कई लोग माँग करते हैं कि जान लेने के फ़ैसले पर हमेशा इंसान का नियंत्रण रहे।",
+   "en": "So many people demand that humans always keep control over life-and-death decisions.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a human hand resting on a large glowing red switch, steady, dark room, dramatic light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तुम्हारे हाथ में भी ताक़त है: ऐसी खबरें समझकर पढ़ो और ज़िम्मेदार नियमों की बात करो।",
+   "en": "You hold power too: read such news with understanding and speak for responsible rules.",
+   "mood": "calm",
+   "label": "WHAT YOU CAN DO",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "person reading articles on a laptop at a desk, serious but calm, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जहाँ संभव हो, अपने प्रतिनिधियों और खुली सार्वजनिक चर्चाओं में अपनी राय ज़रूर रखो।",
+   "en": "Where possible, share your view with your representatives and in open public discussions.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "public meeting with people raising hands in a hall, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज किसी एक दोस्त के साथ बैठकर इस विषय पर पाँच मिनट बात करो।",
+   "en": "Today, sit with one friend and talk about this for five minutes.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "two friends talking over tea in a warm room, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर हथियार तो फिर भी इंसान बनाता है, मुझे असली डर एक चुपचाप भटकते लक्ष्य से है।",
+   "en": "Humans still build the weapons; my real fear is a quietly wandering goal.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light alone in a dark room with a glowing path of light that bends off course, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल मैं एक काल्पनिक कहानी सुनाऊँगा, जहाँ एक एआई ने आदेश माना, पर मकसद खो दिया।",
+   "en": "Tomorrow I will tell a fictional tale where an AI obeyed the order but lost the purpose.",
+   "mood": "danger",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "image",
+    "prompt": "a sealed glowing envelope floating in a black void with a crack of red light, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

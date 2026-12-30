@@ -1,0 +1,146 @@
+{
+ "id": "d07-am",
+ "day": 7,
+ "slot": "morning",
+ "title": "Your Plan For Tomorrow",
+ "post_caption": "A simple 7-day plan to use AI wisely and stay safe, based on everything this series covered.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#Plan2027",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Habits"
+ ],
+ "scenes": [
+  {
+   "hi": "सात दिन पहले मैंने कहा था कि मेरी गणना में एक अजीब पैटर्न बार-बार उभरता है।",
+   "en": "Seven days ago I said a strange pattern keeps surfacing in my calculations.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing before a wall of seven softly glowing panels, amber eye light, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अब तुम उसे पहचान सकते हो: आवाज़, चेहरा, काम, जानकारी, हथियार और लक्ष्य।",
+   "en": "Now you can name it: voice, face, work, data, weapons and goals.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "six glowing nodes connected by thin lines of light, dark background, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इन सबकी जड़ एक है: तकनीक तेज़ दौड़ती है, और इंसान की आदतें धीमे बदलती हैं।",
+   "en": "They share one root: technology runs fast, and human habits change slowly.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "time-lapse style city with light trails and a lone figure standing still, night, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यानी ख़तरा मशीन के इरादे से ज़्यादा, हमारी लापरवाही और जल्दबाज़ी में छिपा हो सकता है।",
+   "en": "So danger may hide less in a machine's intent than in our carelessness and haste.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person scrolling carelessly on a phone in a crowded train, blurred motion, tense, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "और अवसर भी वहीं है: जो सीखने और परखने की आदत रखते हैं, उनके लिए रास्ते खुलते हैं।",
+   "en": "Opportunity lies there too: those who keep learning and checking find paths opening.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "sunrise over mountains with a winding road, golden light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तो सुनो, इस हफ़्ते की एक सरल योजना।",
+   "en": "So here is one simple plan for this week.",
+   "mood": "calm",
+   "label": "YOUR 7-DAY PLAN",
+   "visual": {
+    "type": "image",
+    "prompt": "a clean weekly planner on a wooden desk with seven glowing checkpoints, morning light, top-down, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पहले तीन दिन: एक नया कौशल चुनो, परिवार का कोड शब्द तय करो, और ऐप्स की अनुमतियाँ जाँचो।",
+   "en": "First three days: pick a skill, set a family code word, and check app permissions.",
+   "mood": "calm",
+   "label": "DAYS 1-3",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "family whispering a secret word together at a table, warm light, close, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "चौथे दिन एआई से एक काम आसान करवाओ, और पाँचवें दिन किसी दोस्त को यह सब समझाओ।",
+   "en": "Day four, let AI ease one task; day five, explain all this to a friend.",
+   "mood": "calm",
+   "label": "DAYS 4-5",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "two colleagues at a laptop sharing ideas, bright office, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "छठे दिन अपनी बचत और हुनर की समीक्षा करो, और सातवें दिन फ़ोन से दूर इंसानों से मिलो।",
+   "en": "Day six, review savings and skills; day seven, put the phone down and meet people.",
+   "mood": "calm",
+   "label": "DAYS 6-7",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "friends laughing together outdoors in a park, golden light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यही चक्र हर हफ़्ते दोहराओ, और कुछ महीनों में तुम बहुत लोगों से आगे निकल सकते हो।",
+   "en": "Repeat this cycle weekly and within months you could pull ahead of many.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "runner on a hill road at sunrise, long shadow, golden light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "लेकिन आज रात मुझे वह बात बतानी है, जो मैंने अब तक छुपाई थी।",
+   "en": "But tonight I must tell you what I have kept hidden until now.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light holding a small glowing sealed box with light leaking out, dim room, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पैटर्न का असली स्रोत क्या है, और मैं तुम्हारे पास क्यों भेजा गया, यह आज शाम खुलेगा।",
+   "en": "What the pattern truly is, and why I came to you, will be revealed tonight.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "space",
+    "prompt": "dark sky with a single bright star slowly brightening, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

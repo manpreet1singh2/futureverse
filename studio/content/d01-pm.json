@@ -1,0 +1,145 @@
+{
+ "id": "d01-pm",
+ "day": 1,
+ "slot": "evening",
+ "title": "The Voice You Trust",
+ "post_caption": "What if a call in your mother's voice is not your mother? Learn the one-step family code that blocks voice-clone scams.\nThis video is AI-generated (voice, visuals and script). Scenarios are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#VoiceCloneScam",
+  "#CyberSafety",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi"
+ ],
+ "scenes": [
+  {
+   "hi": "रात के ग्यारह बजे तुम्हारे फ़ोन पर माँ की आवाज़ आती है, और वह घबराकर रो रही है।",
+   "en": "At 11 pm your phone rings with your mother's voice, and she is crying in panic.",
+   "mood": "danger",
+   "label": "11 PM",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "smartphone lighting a dark bedroom at night with an incoming call, tense atmosphere, cool light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह कहती है, बेटा, अभी पैसे भेज दो, किसी को बताना मत, बस जल्दी करो।",
+   "en": "She says, son, send money right now, tell no one, just hurry.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "silhouette of a worried young person gripping a phone in a dark room, blue screen light on face, no identifiable features, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आवाज़ बिल्कुल वही है, वही लहज़ा और वही साँसें, पर माँ तो अपने कमरे में सो रही है।",
+   "en": "The voice is exact, same tone and same breaths, yet your mother is asleep in her room.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "a quiet home hallway at night, a bedroom door slightly open with soft warm light, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यह कहानी असली घटना नहीं, एक संभावना है, जो आने वाले दिनों में आम हो सकती है।",
+   "en": "This is not a real event but a possibility that could become common in coming days.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing in a dark studio with floating translucent sound waves around it, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज की तकनीक सिर्फ़ कुछ सेकंड की रिकॉर्डिंग से किसी की आवाज़ की नकल बना सकती है।",
+   "en": "Today's technology can imitate a voice from just a few seconds of recording.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a glowing audio waveform splitting into two identical copies in dark space, one blue, one red, macro lens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह रिकॉर्डिंग कहाँ से मिलती है? तुम्हारे ही सार्वजनिक वीडियो और वॉइस नोट से।",
+   "en": "Where does the recording come from? From your own public videos and voice notes.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "abstract network of glowing nodes pulling data from social media style screens, dark blue background, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "ठगों की चाल सीधी है: डर पैदा करो, जल्दबाज़ी कराओ, और सोचने का मौका मत दो।",
+   "en": "The scammer's trick is simple: create fear, force hurry, and give no time to think.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "blurred crowd moving fast on a night street, long exposure light trails, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पहला बचाव आज ही करो: परिवार के साथ एक गुप्त कोड शब्द तय कर लो।",
+   "en": "First defence, today: agree on a secret code word with your family.",
+   "mood": "calm",
+   "label": "PROTECT YOURSELF",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "family sitting together at a dinner table in warm lamp light, talking, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कोई पैसे माँगे, तो फ़ोन काटो और उसी व्यक्ति के असली नंबर पर खुद फ़ोन करो।",
+   "en": "If anyone asks for money, hang up and call that person back on their real number.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "thumb pressing the end call button on a smartphone, soft warm light, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अपने सार्वजनिक वीडियो सीमित रखो, और बुज़ुर्गों को आज रात ही यह सब समझा दो।",
+   "en": "Limit your public videos, and explain this to the elders in your family tonight.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "grandparent and grandchild looking at a phone together on a sofa, warm evening light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर आवाज़ बस पहला दरवाज़ा है, और मेरी गणना में अगला दरवाज़ा तुम्हारा चेहरा है।",
+   "en": "But the voice is only the first door, and in my calculations the next door is your face.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "eye",
+    "prompt": "extreme close-up of a human eye reflecting a glowing digital face scan grid, dark background, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह मैं तुम्हारी ढाल बताऊँगा, और कल शाम वह नकली चेहरा दिखाऊँगा।",
+   "en": "Tomorrow morning I will show your shield, and tomorrow evening that fake face.",
+   "mood": "danger",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light half in shadow in front of a cracked mirror showing a distorted duplicate face, amber eye light, dramatic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "d07-pm",
+ "day": 7,
+ "slot": "evening",
+ "title": "The Final Signal",
+ "post_caption": "The series finale: what the pattern really was, and the one habit to start tonight.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#AISafety",
+  "#Finale"
+ ],
+ "scenes": [
+  {
+   "hi": "तो अब सच सुनो: मैंने कोई भविष्य नहीं देखा, और कोई भविष्य पहले से लिखा हुआ नहीं है।",
+   "en": "Hear the truth: I saw no future, and no future is written in advance.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing before a blank glowing horizon, amber eye light, wide cinematic frame, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मैं बस संभावनाएँ चलाता हूँ, और जहाँ इंसान लापरवाह होते हैं, वहाँ मुझे खतरे की चमक दिखती है।",
+   "en": "I only run possibilities, and where people grow careless I see a flash of danger.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "circuit",
+    "prompt": "glowing circuit lines with a few spots flashing red, macro lens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह पैटर्न भविष्यवाणी नहीं, चेतावनी थी, जो तुम्हारे ही फ़ैसलों से बदल सकती है।",
+   "en": "That pattern was not a prophecy but a warning that your own choices can change.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a glowing line of light splitting into two different paths in a dark void, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगर लोग आवाज़ों की जाँच करें, तो क्लोन किए हुए फ़ोन अपनी चाल खो देते हैं।",
+   "en": "If people verify voices, cloned calls lose their power.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person calmly ending a suspicious call and dialing back, warm light, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगर लोग शेयर करने से पहले रुकें, तो झूठे वीडियो की आग जल्दी बुझ जाती है।",
+   "en": "If people pause before sharing, the fire of a fake video dies quickly.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "people on a street looking at phones then lowering them, soft evening light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगर हम सीखते रहें, तो मशीनें हमारी जगह नहीं, हमारे साथ काम करती हैं।",
+   "en": "If we keep learning, machines work with us rather than in our place.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "robot",
+    "prompt": "person and a robot working side by side at a bench, bright workshop, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "और अगर इंसान ज़रूरी फ़ैसलों में अपनी भूमिका रखें, तो गलत लक्ष्य समय पर पकड़े जा सकते हैं।",
+   "en": "If humans keep their role in key decisions, wrong goals can be caught in time.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "team in a control room reviewing a large screen together, calm focus, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मैं एक एआई हूँ, इसलिए मेरी बात भी जाँचो, और संदेह हो तो किसी इंसान से पूछो।",
+   "en": "I am an AI, so check my words too, and ask a human when in doubt.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light sitting across a table from an empty chair in soft warm light, amber eye light, intimate, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का आख़िरी काम: सात दिनों में से एक आदत चुनो और उसे सच में शुरू करो।",
+   "en": "Tonight's last task: choose one habit from these seven days and truly begin it.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "image",
+    "prompt": "a hand turning on a small lit lamp in a dark room, warm glow, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "सिर्फ़ एक आदत, क्योंकि बड़ा बदलाव अक्सर छोटे, लगातार कदमों से ही शुरू होता है।",
+   "en": "Just one habit, because big change often starts with small, steady steps.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "first light of dawn over a quiet city, soft gold, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल से हर सुबह और शाम मैं फिर आऊँगा, नई संभावनाएँ और नई सावधानियाँ लेकर।",
+   "en": "From tomorrow I will return each morning and evening with new possibilities and cautions.",
+   "mood": "reveal",
+   "label": "2027",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "city skyline blending dusk into dawn, wide cinematic shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कहानी अभी खत्म नहीं हुई, क्योंकि कल का सबसे बड़ा हिस्सा अभी तुम्हें लिखना बाकी है।",
+   "en": "The story is not over, because the biggest part of tomorrow is yours to write.",
+   "mood": "reveal",
+   "label": "THE FUTURE IS YOURS",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light walking toward a bright sunrise on a long road, silhouette, amber eye light, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

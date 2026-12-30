@@ -3,7 +3,7 @@ import json, os, stat
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SECRET_KEYS = ("FUTUREVERSE_ADMIN_PASSWORD", "IG_ACCESS_TOKEN", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")
+SECRET_KEYS = ("FUTUREVERSE_ADMIN_PASSWORD", "IG_ACCESS_TOKEN", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN", "GEMINI_API_KEY", "GROQ_API_KEY", "OPENROUTER_API_KEY", "KAGGLE_KEY")
 
 
 def load_env(path=None):

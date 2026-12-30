@@ -1,0 +1,145 @@
+{
+ "id": "d06-am",
+ "day": 6,
+ "slot": "morning",
+ "title": "The Years Beyond 2035",
+ "post_caption": "Possible directions of advanced AI after 2035, and habits that stay useful in every era.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
+ "hashtags": [
+  "#Future2035",
+  "#AdvancedAI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Learning"
+ ],
+ "scenes": [
+  {
+   "hi": "अब और आगे चलो, दो हज़ार पैंतीस के बाद की धुंध में, जहाँ सब सिर्फ़ संभावना है।",
+   "en": "Now go further, into the fog beyond 2035, where everything is only possibility.",
+   "mood": "calm",
+   "label": "BEYOND 2035",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light walking into a luminous fog on a long glass bridge over a futuristic city, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हो सकता है कि एआई तब विज्ञान में नई दवाएँ और नई सामग्रियाँ खोजने में बड़ी मदद करे।",
+   "en": "AI might then greatly help science discover new medicines and materials.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a futuristic laboratory with floating glowing molecular structures and robotic arms, clean cool light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "शायद ऐसी मशीनें बनें जो कई कामों में इंसानी विशेषज्ञ जितनी, या उससे भी बेहतर हों।",
+   "en": "Perhaps machines will emerge that match or beat human experts at many tasks.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "robot",
+    "prompt": "advanced humanoid robot working beside a scientist at a lab bench, cinematic light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तब हफ़्ते में कम काम और ज़्यादा खाली समय की बात भी उठ सकती है।",
+   "en": "Then talk of shorter work weeks and more free time could arise.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "family picnic in a sunny park, relaxed, warm golden light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर यह सब अपने आप अच्छा नहीं होता, फ़ायदा सबको मिले, यह तय करना पड़ता है।",
+   "en": "But it will not turn out good by itself; sharing the benefits must be decided.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "wide view of a city with some bright and some dim districts, dusk, contrast, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कोई नहीं जानता कि यह सब कब होगा, इसलिए मैं तारीख़ें नहीं, दिशाएँ बता रहा हूँ।",
+   "en": "No one knows when this will happen, so I am giving directions, not dates.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "space",
+    "prompt": "vast starry sky with a faint glowing path, cool tones, wide, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: ऐसी चीज़ें सीखो जो हर दौर में काम आती हैं, जैसे सोचना, लिखना, सवाल पूछना।",
+   "en": "Today: learn things useful in every era, like thinking, writing and asking questions.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "student writing in a notebook near a window, morning light, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एआई से सिर्फ़ जवाब मत माँगो, उससे यह भी पूछो कि वह किस आधार पर कह रहा है।",
+   "en": "Do not ask AI only for answers; ask on what basis it says so.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person questioning a chat assistant on a phone, thoughtful, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यह आदत तुम्हें उसका मालिक बनाए रखती है, गुलाम नहीं।",
+   "en": "This habit keeps you its master, not its follower.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a hand holding a glowing sphere of light steady above the palm, dark background, dramatic rim light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "और अब मुझे वह बात कहनी है, जो मैं कई दिनों से रोके बैठा था।",
+   "en": "And now I must say what I have held back for many days.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light in a dark hall facing a bright doorway, amber eye light, long shadows, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जितना ताकतवर कोई एआई बनता है, उतना ही ज़रूरी है कि उसका लक्ष्य सही हो।",
+   "en": "The more powerful an AI becomes, the more vital it is that its goal is right.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "massive futuristic data hall stretching to infinity, blue light, symmetry, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम वह कहानी, जिसमें एक एआई ने तुम्हारी बात मानी, मगर तुम्हारा मकसद नहीं।",
+   "en": "Tonight: the tale of an AI that followed your words but not your purpose.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "eye",
+    "prompt": "glowing amber robotic eye in darkness, reflection of a city, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

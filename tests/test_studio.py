@@ -123,7 +123,7 @@ def test_workflows_are_safe():
 def test_no_secrets_in_repository():
     pat = re.compile(r"gh[pousr]_[A-Za-z0-9]{30,}|github_pat_\w{30,}|EAA[A-Za-z0-9]{40,}|ya29\.[\w-]{30,}")
     for f in ROOT.rglob("*"):
-        if f.is_file() and not {".git", "data", ".venv"} & set(f.parts) and f.suffix in (".py", ".json", ".md", ".yml", ".txt", ".js", ".html", ".example", ""):
+        if f.is_file() and not {".git", "data", ".venv", ".venv-test", ".venv-studio", "node_modules"} & set(f.parts) and f.suffix in (".py", ".json", ".md", ".yml", ".txt", ".js", ".html", ".example", ""):
             assert not pat.search(f.read_text(errors="ignore")), f
 
 

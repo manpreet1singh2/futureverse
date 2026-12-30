@@ -1,0 +1,146 @@
+{
+ "id": "d02-am",
+ "day": 2,
+ "slot": "morning",
+ "title": "Your AI Helper Gets Hands",
+ "post_caption": "Soon AI may do tasks for you, not just answer. One practical task to automate today, and one safety rule.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
+ "hashtags": [
+  "#AIAgents",
+  "#Productivity",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Technology"
+ ],
+ "scenes": [
+  {
+   "hi": "कल रात मैंने वादा किया था, तो सुनो: तुम्हारी सबसे बड़ी ढाल सतर्क दिमाग और सही औज़ार है।",
+   "en": "Last night I promised a shield: an alert mind and the right tools.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light holding up a translucent glowing shield of light in a dim studio, amber eye light, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगले कुछ हफ़्तों में एआई एजेंट आम हो सकते हैं, जो जवाब ही नहीं, काम भी करते हैं।",
+   "en": "In coming weeks AI agents could become common, doing tasks instead of only answering.",
+   "mood": "calm",
+   "label": "IN A FEW WEEKS",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "developer screen with lines of code and automated task flows, soft blue light, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तुम कहो कि शुक्रवार की यात्रा तय कर दो, और वह टिकट, होटल और समय मिला दे।",
+   "en": "You say plan Friday's trip, and it could match tickets, hotel and timing.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "busy railway or road junction in a bright city morning, travellers walking, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह सौ अनपढ़े ईमेल पढ़कर तुम्हें सिर्फ़ पाँच ज़रूरी बातें बता सकता है।",
+   "en": "It could read a hundred unread emails and tell you only the five that matter.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "desk with a laptop showing a long inbox, coffee cup, morning window light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "छोटे दुकानदार के लिए वह ग्राहकों के सवालों के जवाब और हिसाब की सूची भी बना सकता है।",
+   "en": "For a small shopkeeper it could answer customer questions and keep accounts.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "money",
+    "prompt": "small shop counter with a shopkeeper's hands counting notes and a tablet, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यानी जिसे सीखने की आदत है, उसके लिए कल का दिन एक अवसर बन सकता है।",
+   "en": "So for those who keep learning, tomorrow could become an opportunity.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "sunrise over a city skyline with golden light rays, wide cinematic shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: अपना सबसे उबाऊ दोहराव वाला काम चुनो, और एआई से उसका आसान तरीका पूछो।",
+   "en": "Today: pick your most boring repetitive task and ask an AI for an easier way.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "hands holding a smartphone with a chat window glowing, cosy room, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जब कोई एजेंट तुम्हारी ओर से काम करे, तो उसे सिर्फ़ उतनी अनुमति दो जितनी ज़रूरी हो।",
+   "en": "When an agent acts for you, give it only the permissions it truly needs.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a glowing digital key floating above an open hand in a dark room, amber highlights, macro lens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "बैंक और पासवर्ड जैसी चीज़ें कभी बिना सोचे किसी भी सिस्टम के हवाले मत करो।",
+   "en": "Never hand over banking details or passwords to any system without thinking.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "smartphone showing a lock icon glow in a dark room, close-up, cool light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "क्योंकि जो एजेंट तुम्हारी चाबी रखता है, उसकी गलती सीधे तुम्हारी गलती बन जाती है।",
+   "en": "Because an agent that holds your keys makes its mistakes your mistakes.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "glowing network graph with one node turning red and spreading, dark background, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अब सोचो, अगर कोई और तुम्हारा चेहरा चुराकर तुम्हारी ओर से बोलना शुरू कर दे तो?",
+   "en": "Now think: what if someone steals your face and starts speaking as you?",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "eye",
+    "prompt": "close-up of a human eye with a faint digital mesh overlay, dark moody light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम एक ऐसा वीडियो दिखाऊँगा, जिसे देखकर तुम्हारी अपनी आँखें भी धोखा खा जाएँगी।",
+   "en": "Tonight I will show a video that will fool even your own eyes.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "image",
+    "prompt": "a dark room with a single screen showing a glitching face, reflections on glass, ominous mood, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

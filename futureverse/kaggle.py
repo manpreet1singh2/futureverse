@@ -3,7 +3,7 @@ Needs the repository secrets KAGGLE_USERNAME and KAGGLE_KEY. The free allowance 
 import hashlib, json, os, re, subprocess, sys, time
 from pathlib import Path
 from . import photo, stories
-from .config import ROOT, settings
+from .config import ROOT, SECRET_KEYS, settings
 
 SLUG = "futureverse-video"
 
@@ -28,7 +28,7 @@ def _env():
     user, key = os.environ.get("KAGGLE_USERNAME", "").strip(), os.environ.get("KAGGLE_KEY", "").strip()
     if not user or not key or "REPLACE_ME" in (user, key):
         raise RuntimeError("The Kaggle username or key is not set in the repository secrets (they still hold the placeholder).")
-    env = dict(os.environ, KAGGLE_USERNAME=user, KAGGLE_KEY=key)
+    env = {**{k: v for k, v in os.environ.items() if k not in SECRET_KEYS and not k.endswith(("_API_KEY", "_TOKEN"))}, "KAGGLE_USERNAME": user, "KAGGLE_KEY": key}
     if key.startswith("KGAT_"):
         env["KAGGLE_API_TOKEN"] = key           # the newer kind of Kaggle token
     return user, env
