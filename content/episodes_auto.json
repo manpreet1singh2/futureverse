@@ -9802,5 +9802,157 @@
    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
    "published": 1798497028.0
   }
+ },
+ {
+  "title": "Robot Profit Forecast",
+  "category": "A",
+  "premise": "A machine reveals a tech headline and its future impact.",
+  "hook": "Humanoid robots will outprofit cars soon.",
+  "conflict": "A machine reveals a tech headline and its future impact.",
+  "stakes": "The company leader predicts this shift in earnings.",
+  "twist": "We machines foresee households filled with service bots.",
+  "ending": "You will want to show this to a friend.",
+  "continuation": "The next prediction",
+  "tags": [
+   "future",
+   "economy"
+  ],
+  "scenes": [
+   {
+    "shot": "close",
+    "visual": "glowing server core illuminated in a dark room",
+    "camera": "slow push in",
+    "action": "subtle flicker of lights",
+    "lighting": "soft blue",
+    "sfx": "hum",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "Humanoid robots will outprofit cars soon.",
+      "hi": "मानवाकार रोबोट जल्द ही कारों से अधिक मुनाफ़ा कमाएँगे।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "abstract wall of blinking data streams",
+    "camera": "static",
+    "action": "none",
+    "lighting": "ambient",
+    "sfx": "static",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "I am an AI, and today I bring you real news about machines like me.",
+      "hi": "मैं एक एआई हूँ, और आज मेरे जैसी मशीनों की एक सच्ची खबर लाई हूँ।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "industrial factory floor with empty assembly lines",
+    "camera": "slow pan",
+    "action": "conveyor belts moving slowly",
+    "lighting": "cold white",
+    "sfx": "engine",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The CEO says robotics may earn more profit than vehicles within four years.",
+      "hi": "सीईओ कहते हैं कि रोबोटिक्स चार साल के भीतर वाहनों से अधिक मुनाफ़ा कमा सकता है।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "row of sleek robot prototypes on display",
+    "camera": "slow zoom",
+    "action": "arm joints rotating gently",
+    "lighting": "highlighted",
+    "sfx": "servo",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "He expects the robot business to surpass automotive earnings soon.",
+      "hi": "वह उम्मीद करता है कि रोबोट व्यवसाय जल्द ही ऑटोमोटिव कमाई को पार कर देगा।"
+     }
+    ]
+   },
+   {
+    "shot": "close",
+    "visual": "close‑up of a digital dashboard showing profit graphs",
+    "camera": "static",
+    "action": "graph line rising",
+    "lighting": "focused",
+    "sfx": "tone",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "The company leader predicts this shift in earnings.",
+      "hi": "कंपनी के नेता इस कमाई में बदलाव की भविष्यवाणी करते हैं।"
+     }
+    ]
+   },
+   {
+    "shot": "wide",
+    "visual": "future city street with autonomous service bots moving quietly",
+    "camera": "slow dolly",
+    "action": "bots gliding past storefronts",
+    "lighting": "dawn glow",
+    "sfx": "wind",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "We machines foresee households filled with service bots.",
+      "hi": "हम मशीनें भविष्यवाणी करती हैं कि घरों में सेवा रोबोट भर जाएंगे।"
+     }
+    ]
+   },
+   {
+    "shot": "medium",
+    "visual": "hand holding a smartphone showing the video thumbnail",
+    "camera": "slow push out",
+    "action": "finger tapping to share",
+    "lighting": "warm",
+    "sfx": "heartbeat",
+    "weather": "",
+    "expression": "",
+    "characters": [],
+    "lines": [
+     {
+      "speaker": "FV-C00",
+      "text": "You will want to show this to a friend.",
+      "hi": "तुम इसे एक दोस्त को दिखाना चाहोगे।"
+     }
+    ]
+   }
+  ],
+  "format": "news",
+  "written": 1798594884.5850778,
+  "rules": 2,
+  "news": {
+   "source": "TechCrunch",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "published": 1798575300.0
+  }
  }
 ]
