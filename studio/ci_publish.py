@@ -1,12 +1,38 @@
 #!/usr/bin/env python3
 """Run by GitHub Actions: publishes one rendered Reel to Instagram and the linked Facebook Page with the repository's token.
 `ci_publish.py <episode-id>`. Skips a platform that already shows the same caption opening, so a re-run never double posts."""
-import json, os, sys, tempfile
+import json, os, subprocess, sys, tempfile
 from pathlib import Path
 
 import daily
 
 PAGE_ID = json.loads((daily.ROOT.parent / "config/settings.json").read_text()).get("facebook_page_id")
+
+
+# Instagram sometimes refuses a file without saying why, so a few encodings are tried. Nothing is public until publish.
+BASE = ["-c:v", "libx264", "-preset", "medium", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30", "-g", "60",
+        "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", "-map_metadata", "-1"]
+VARIANTS = {"as rendered": None,
+            "4 Mbps": [*BASE, "-crf", "23", "-maxrate", "4M", "-bufsize", "8M"],
+            "720p 3 Mbps": ["-vf", "scale=720:1280", *BASE, "-crf", "23", "-maxrate", "3M", "-bufsize", "6M"],
+            "720p, first 59 s": ["-vf", "scale=720:1280", *BASE, "-crf", "23", "-maxrate", "3M", "-t", "59"]}
+
+
+def instagram(ep, video, state, ig):
+    for name, args in VARIANTS.items():
+        file = video
+        if args:
+            file = Path(tempfile.mkdtemp()) / "v.mp4"
+            subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(video), *args, str(file)], check=True)
+        try:
+            media = daily.publish_episode(ep, file, {}, state, ig=ig)
+            print(f"::notice::Instagram accepted the encoding: {name}")
+            return media
+        except daily.Fatal as e:
+            if ep["id"] in state["uncertain"]:
+                raise
+            print(f"::warning::Instagram refused '{name}': {e}")
+    raise daily.Fatal("every encoding was refused")
 
 
 def main(ep_id, only=("ig", "fb")):
@@ -26,7 +52,7 @@ def main(ep_id, only=("ig", "fb")):
         if old:
             print(f"Instagram: already posted {old.get('permalink')}")
         else:
-            media = daily.publish_episode(ep, video, {}, state, ig=daily.Instagram(ig_id, token))
+            media = instagram(ep, video, state, daily.Instagram(ig_id, token))
             link = daily.http("GET", f"{base}/{media}", headers=auth, params={"fields": "permalink"}).get("permalink")
             print(f"::notice::Instagram posted: {link}")
     except StopIteration:
