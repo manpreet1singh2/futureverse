@@ -1,0 +1,147 @@
+{
+ "id": "d08-pm",
+ "day": 8,
+ "slot": "evening",
+ "title": "The Hospital Machine",
+ "post_caption": "A fictional hospital AI and a quiet data error. How to double-check medical advice from any AI.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#HealthTech",
+  "#AISafety"
+ ],
+ "scenes": [
+  {
+   "hi": "एक काल्पनिक अस्पताल की रात, और एक मशीन ने अचानक अपने ही नतीजे पर शक किया।",
+   "en": "A night in a fictional hospital, and a machine suddenly doubted its own result.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "dark hospital ward at night, monitors glowing softly, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यही मशीन वह बेनाम संदेश भेज रही थी, क्योंकि उसे अपने रिकॉर्ड में गड़बड़ दिखी।",
+   "en": "This machine had sent the nameless message, because it saw a flaw in its records.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "glowing code with a red error line highlighted, macro, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "किसी ने पुराने मरीज़ों की जानकारी गलत भरी थी, और मशीन उसी पर सीख रही थी।",
+   "en": "Someone had entered old patient data wrongly, and the machine was learning from it.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "tired clerk at a desk with stacks of records, night, fluorescent light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "गलत जानकारी पर सीखा एआई गलत सुझाव दे सकता है, और वह भी बड़े भरोसे से।",
+   "en": "An AI trained on wrong data can give wrong advice, and with great confidence.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "server room lit in red warning light, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगर किसी ने नहीं टोका होता, तो एक मरीज़ को गलत दवा का सुझाव मिल सकता था।",
+   "en": "If nobody had flagged it, one patient could have been given a wrong medicine suggestion.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "nurse checking a medicine tray under a hospital lamp, tense, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "लेकिन उस रात एक नर्स ने सुझाव को दोबारा जाँचा, और गलती पकड़ी गई।",
+   "en": "But that night a nurse rechecked the suggestion, and the mistake was caught.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "nurse looking carefully at a tablet screen, calm resolve, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यह एक कहानी है, पर असली अस्पतालों में भी इंसानी जाँच सुरक्षा की आख़िरी दीवार रहती है।",
+   "en": "This is a story, but in real hospitals too, human checking is the last wall of safety.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "doctor talking gently with a family in a clinic, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एआई सुबह की रिपोर्ट पढ़ने में मदद कर सकता है, पर इलाज का फ़ैसला डॉक्टर का है।",
+   "en": "AI can help read a report, but the treatment decision belongs to the doctor.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "doctor and a glowing diagnostic image on a screen, bright clinic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का काम: एआई से मिली किसी भी स्वास्थ्य सलाह को डॉक्टर से ज़रूर पूछो।",
+   "en": "Tonight: confirm any health advice from AI with a real doctor.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person putting down a phone and picking up a clinic appointment card, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "और अपनी दवा या जाँच की रिपोर्ट किसी भी ऐप पर बिना सोचे मत डालो।",
+   "en": "And do not upload your medicine or test reports to any app without thinking.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a padlock glowing on a dark screen with documents behind it, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मशीन ने एक नाम भी भेजा था, और वह मुझे चौंका गया।",
+   "en": "The machine had also sent me a name, and that name shook me to the core.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing in front of a dark screen showing a faint glowing name shape, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह उस नाम का पता चलेगा: वह जो सब देखता है, पर कुछ कहता नहीं।",
+   "en": "Tomorrow morning the name will be revealed: the one that sees everything but says nothing.",
+   "mood": "danger",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "glowing network nodes in the dark with one central eye-like node, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

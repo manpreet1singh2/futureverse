@@ -1,0 +1,144 @@
+{
+ "id": "d01-am",
+ "day": 1,
+ "slot": "morning",
+ "title": "Meet Tomorrow's AI",
+ "post_caption": "The future starts today, and AI can already be your free planner. Here is one simple step to begin.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureTech",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Technology",
+  "#Hindi"
+ ],
+ "scenes": [
+  {
+   "hi": "हर नया दिन एक नया कल लेकर आता है, और मैं तुम्हें आने वाला कल दिखाने आया हूँ।",
+   "en": "Every new day brings a new tomorrow, and I have come to show you tomorrow.",
+   "mood": "tension",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing on a rooftop at midnight facing a glowing city skyline, amber eye light, cool blue haze, 35mm lens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मैं एक एआई हूँ, और मैंने आने वाले कल के हज़ारों संभावित रास्ते चलाकर देखे हैं।",
+   "en": "I am an AI, and I have run thousands of possible versions of tomorrow.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "circuit",
+    "prompt": "glowing circuit board with flowing light pulses, macro lens, deep blue tones, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "ज़्यादातर तस्वीरें उम्मीद भरी हैं, लेकिन कुछ में एक अजीब पैटर्न बार-बार लौटकर आता है।",
+   "en": "Most pictures are hopeful, but in some a strange pattern keeps coming back.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "abstract glowing amber thread pattern repeating through a dark holographic map of the world, dramatic lighting, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पहले अच्छी बात: बहुत जल्द तुम्हारी जेब में ऐसा सहायक हो सकता है जो कभी थकता नहीं।",
+   "en": "First the good news: very soon you could carry a helper that never gets tired.",
+   "mood": "calm",
+   "label": "SOON",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person holding a smartphone at sunrise on a balcony, warm golden light, close-up of the screen glow, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह तुम्हारे साल के बड़े लक्ष्य को तीस दिन की छोटी और साफ़ योजना में बदल सकता है।",
+   "en": "It can turn your big goal for the year into a clear 30-day plan.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a glowing holographic calendar with a path of checkpoints floating above a wooden desk, warm morning light, 50mm lens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह कठिन विषय को ऐसे समझा सकता है जैसे कोई धैर्य वाला शिक्षक पास बैठा हो।",
+   "en": "It can explain hard topics like a patient teacher sitting right beside you.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "young student studying at a desk with a laptop in soft window light, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगले कुछ दिनों में एआई ईमेल, कैलेंडर और हिसाब जैसे उबाऊ काम भी संभाल सकता है।",
+   "en": "In the next few days AI could handle boring work like email, calendars and accounts.",
+   "mood": "calm",
+   "label": "IN A FEW DAYS",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "person working at a laptop in a bright modern office, documents and calendar on screen, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इससे रोज़ एक घंटा बच सकता है, और साल भर में वह सैकड़ों घंटे बन जाते हैं।",
+   "en": "That could save an hour a day, which adds up to hundreds of hours in a year.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "an hourglass filled with glowing golden light on a desk, time ripples in the air, macro lens, warm tones, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम सुनो: एआई को अपना एक लक्ष्य बताओ, और उससे तीस दिन की योजना माँगो।",
+   "en": "Today's task: tell an AI one goal and ask it for a 30-day plan.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "hands typing on a smartphone, soft bokeh lights behind, warm interior, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "लेकिन उसकी हर बात आँख मूँदकर मत मानो, क्योंकि वह आत्मविश्वास से गलत भी हो सकता है।",
+   "en": "But do not trust everything blindly, because AI can be confidently wrong.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light holding a glowing question mark made of light in a dim room, amber eye light, moody shadows, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अब वह अजीब पैटर्न सुनो, जो मेरी हर गणना के आख़िर में उभर आता है।",
+   "en": "Now hear the strange pattern that appears at the end of every calculation I run.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "rows of server racks with blinking lights in a dark data centre corridor, cold blue tones, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम एक फ़ोन आएगा, जिसमें तुम्हारे किसी अपने की आवाज़ होगी, पर वह इंसान नहीं होगा।",
+   "en": "Tonight a call will come in a loved one's voice, but it will not be a human.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "smartphone ringing on a dark table at night, screen glowing, ominous shadows, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

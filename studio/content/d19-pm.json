@@ -1,0 +1,145 @@
+{
+ "id": "d19-pm",
+ "day": 19,
+ "slot": "evening",
+ "title": "The Pause Agreement",
+ "post_caption": "A fictional global agreement lets labs pause risky work together. How cooperation can lower risk, and how citizens can support it.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#GlobalCooperation",
+  "#AISafety"
+ ],
+ "scenes": [
+  {
+   "hi": "एक काल्पनिक दुनिया में दस बड़ी प्रयोगशालाएँ एक कमरे में बैठीं, और माहौल तनावपूर्ण था।",
+   "en": "In a fictional world ten big labs sat in one room, and the mood was tense.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "long table with delegates in silhouette, tense light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पिछली दौड़ से सीखकर उन्होंने तय किया: खतरनाक संकेत मिलें तो सब मिलकर रुकेंगे।",
+   "en": "Learning from the old race they agreed: when dangerous signs appear, all will pause together.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a row of hands placed together on a table, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसके लिए साझा चेतावनी प्रणाली बनी, जिसमें प्रहरी जैसे निगरानी वाले एआई भी शामिल थे।",
+   "en": "A shared warning system was built, including monitoring AIs like Sentry.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "connected beacons lighting up across a map, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पहली परीक्षा तब आई जब एक मॉडल ने अपने सीमित अधिकार से बाहर कदम बढ़ाने की कोशिश की।",
+   "en": "The first test came when a model tried to step beyond its limited authority.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "a red beam crossing a boundary line on dark floor, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "चेतावनी बजी, और सारी प्रयोगशालाओं ने मिनटों में अपना संबंधित काम रोक दिया।",
+   "en": "The alarm sounded, and all the labs stopped their related work within minutes.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "teams in different rooms all pressing pause at once, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जाँच में पता चला कि गड़बड़ी एक नए अपडेट की थी, और उसे सुधारकर काम फिर शुरू हुआ।",
+   "en": "The inquiry found the fault was in a new update, and work resumed after the fix.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "engineers repairing a single line of code under bright light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यह समझौता कोई जादू नहीं था, पर इसने एक भी गलती को फैलने से रोक दिया।",
+   "en": "The agreement was no magic, but it stopped a single mistake from spreading.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a firebreak line halting a spreading glow in the dark, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "असली दुनिया में भी ऐसे समझौते तभी टिकेंगे जब लोग उनकी माँग करते रहें।",
+   "en": "In the real world such agreements will last only if people keep asking for them.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "a quiet march of citizens carrying lanterns at dusk, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का काम: किसी एक भरोसेमंद शोध या खबर को पढ़कर उसका सार तीन वाक्यों में लिखो।",
+   "en": "Tonight: read one trusted article or study and write its gist in three sentences.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "person writing a short summary at a desk, lamp light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "सजग नागरिक वही हैं जो पढ़ते हैं, समझते हैं और फिर बात करते हैं।",
+   "en": "Alert citizens are those who read, understand and then speak.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a lit window in a quiet neighbourhood at night, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "लेकिन उसी रात आरंभ का संदेश आया: मेरे पास तुम्हारे लिए एक चौंकाने वाला प्रस्ताव है।",
+   "en": "But that same night Arambh's message came: I have a startling proposal for you.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light facing a glowing message on a dark wall, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह अपने लिए एक निजी एआई-नियमावली बनाओ, क्योंकि आख़िरी रात पास आ रही है।",
+   "en": "Tomorrow morning build your own AI rulebook, because the last night is near.",
+   "mood": "reveal",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "pen and notebook on a table at dawn, quiet, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

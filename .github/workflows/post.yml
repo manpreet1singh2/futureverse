@@ -53,10 +53,10 @@ jobs:
           pip install -q -r requirements.txt
           python -m futureverse get-models > /dev/null
           if grep -q '"cloud_backend": "photo"' config/settings.json; then
-            bash scripts/start_comfyui.sh || echo "::warning::ComfyUI did not start. The storyboard film is made instead."
+            env -u IG_ACCESS_TOKEN -u GH_TOKEN -u GROQ_API_KEY bash scripts/start_comfyui.sh || echo "::warning::ComfyUI did not start. The storyboard film is made instead."
           fi
           if grep -q '"natural_voice": {"on": true' config/settings.json; then
-            bash scripts/start_voice.sh || echo "::warning::The natural voice could not be installed. The standard voice is used."
+            env -u IG_ACCESS_TOKEN -u GH_TOKEN -u GROQ_API_KEY bash scripts/start_voice.sh || echo "::warning::The natural voice could not be installed. The standard voice is used."
           fi
           python -m futureverse.cloud post
       - if: always() && steps.alone.outputs.others == '0'

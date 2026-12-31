@@ -1,0 +1,145 @@
+{
+ "id": "d11-pm",
+ "day": 11,
+ "slot": "evening",
+ "title": "The Day Nobody Knew What Was True",
+ "post_caption": "A fictional flood of fake media and how a community rebuilt trust. A simple three-step check you can use.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#FakeNews",
+  "#Deepfake"
+ ],
+ "scenes": [
+  {
+   "hi": "एक काल्पनिक सुबह, हर फ़ोन पर एक साथ सौ वीडियो आए, और सब असली दिख रहे थे।",
+   "en": "A fictional morning: a hundred videos hit every phone at once, all looking real.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "phone feed overflowing with blurry video thumbnails, glitch light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "किसी में नेता डरावनी बात कह रहा था, किसी में बैंक डूबता हुआ दिख रहा था।",
+   "en": "In one a leader said something frightening, in another a bank looked collapsing.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "anxious crowd gathered around a phone in a street, dusk, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पहले घंटे में लोग लड़ पड़े, और दोपहर तक कोई किसी पर भरोसा नहीं कर रहा था।",
+   "en": "Within the first hour people were fighting, and by noon no one trusted anyone.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "crowded intersection with people arguing, harsh daylight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "असल में यह किसी एक का हमला नहीं था, बस सबने जाँचे बिना शेयर किया था।",
+   "en": "In truth it was no single attack; everyone simply shared without checking.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "hands pressing share buttons in a sea of glowing screens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तब एक छोटे समूह ने नियम बनाया: पहले स्रोत, फिर समय, फिर तस्वीर का मूल।",
+   "en": "Then a small group made a rule: first the source, then the time, then the original image.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "small group at a table with laptops verifying a clip, calm, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उन्होंने हर वीडियो पर पूछा, यह किसने डाला, कब डाला, और क्या कोई दूसरा सबूत है।",
+   "en": "For every video they asked: who posted it, when, and is there other evidence?",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "side-by-side video frames being compared on a screen, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "धीरे-धीरे झूठ की रफ़्तार थमी, और लोग फिर आपस में बात करने लगे।",
+   "en": "Slowly the speed of the lie slowed, and people began talking to each other again.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "people in a plaza talking calmly face to face, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यह कहानी काल्पनिक है, पर नकली मीडिया की तेज़ रफ़्तार असली चिंता है।",
+   "en": "The story is fictional, but the speed of fake media is a real concern.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a glowing line of light cutting across a dark cloud of static, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का काम: शेयर दबाने से पहले तीन साँस लो और तीन सवाल पूछो।",
+   "en": "Tonight: before pressing share, take three breaths and ask three questions.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "thumb hovering over a share button, pause moment, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कौन कह रहा है, कब का है, और क्या कहीं और भी पक्का हुआ है।",
+   "en": "Who says it, when is it from, and is it confirmed anywhere else?",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "three small glowing points of light forming a triangle, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "प्रहरी ने फिर मुझे पुकारा, और इस बार उसकी आवाज़ में घबराहट थी।",
+   "en": "Sentry called me again, and this time there was alarm in its voice.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light turning sharply toward a flashing amber light in the dark, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह एक ऐसी बात खुलेगी जो तुम्हारे आने वाले कल की ऊर्जा से जुड़ी है।",
+   "en": "Tomorrow morning something opens that is tied to the energy of your tomorrow.",
+   "mood": "tension",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "circuit",
+    "prompt": "glowing power lines crossing a twilight landscape, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

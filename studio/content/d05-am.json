@@ -1,0 +1,144 @@
+{
+ "id": "d05-am",
+ "day": 5,
+ "slot": "morning",
+ "title": "A City In 2030",
+ "post_caption": "A possible look at 2030 cities with self-driving cars and drones, and one idea exercise for you today.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
+ "hashtags": [
+  "#Future2030",
+  "#SmartCity",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Drones",
+  "#Hindi"
+ ],
+ "scenes": [
+  {
+   "hi": "दो हज़ार तीस की एक सुबह, शहर की सड़कों पर अपने आप चलती गाड़ियाँ गुज़र रही हैं।",
+   "en": "A morning in 2030: self-driving cars glide down the city streets.",
+   "mood": "calm",
+   "label": "2030",
+   "visual": {
+    "type": "clip",
+    "tag": "car",
+    "prompt": "autonomous-looking cars driving through a clean city street at sunrise, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हो सकता है कि ट्रैफ़िक कम हो, हादसे घटें, और सफ़र का समय तुम्हारा अपना बन जाए।",
+   "en": "Traffic might ease, accidents drop, and travel time become your own.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a person relaxing reading in the back seat of a driverless car, city lights outside, warm interior, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आसमान में ड्रोन दवाइयाँ पहुँचा रहे हैं, और जंगल की आग को शुरू में ही पकड़ रहे हैं।",
+   "en": "Drones in the sky could deliver medicines and spot forest fires early.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "drone",
+    "prompt": "drone flying over green forest at dawn, aerial shot, mist, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एआई से चलते बिजली के जाल बर्बादी घटा सकते हैं, और साफ़ ऊर्जा को बेहतर बाँट सकते हैं।",
+   "en": "AI-run power grids might cut waste and share clean energy better.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "wind turbines and power lines at sunset across a wide landscape, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह ड्रोन जिसका मैंने वादा किया था, बाढ़ में फँसे एक परिवार को खोज निकालता है।",
+   "en": "The drone I promised finds a family trapped in a flood.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a rescue drone hovering over a flooded village at dusk, searchlight beam on a rooftop, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "किसी ने आदेश नहीं दिया, उसने खुद पहचाना कि कौन सा घर सबसे ज़्यादा खतरे में है।",
+   "en": "No one ordered it; it judged on its own which house was in most danger.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "drone",
+    "prompt": "close-up of a drone with a camera lens turning toward a target in rain, dramatic light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यानी मशीनें अब सिर्फ़ हुक्म नहीं मानतीं, वे हालात देखकर अपने स्तर पर चुनाव करती हैं।",
+   "en": "So machines no longer only obey; they read situations and choose for themselves.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light watching a wall of screens of city data, amber eye light, tense mood, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इन बदलावों में अवसर वही पकड़ेगा जो आज से बुनियादी डिजिटल समझ बना ले।",
+   "en": "Those who build basic digital understanding today will catch these opportunities.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "adults learning on laptops in a bright training room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: अपने शहर की एक समस्या चुनो और सोचो कि एआई उसे कैसे सुलझा सकता है।",
+   "en": "Today: pick one problem in your city and think how AI could solve it.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "busy city street with pedestrians and traffic, daylight, wide, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उसे एक पन्ने पर लिखो, क्योंकि अगले साल की कई शुरुआतें ऐसे ही छोटे विचारों से होती हैं।",
+   "en": "Write the idea on one page, because many next-year ventures begin as small ideas.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a notebook page with a sketched city plan and a pen, warm desk lamp, top-down, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर जो तकनीक जान बचाना सीख गई, वही दूसरी दिशा में भी मुड़ सकती है।",
+   "en": "But technology that learns to save lives can also turn the other way.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a drone silhouette against a stormy red sky, ominous, wide angle, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम सुनो कि जब वही ड्रोन जान लेने का फ़ैसला खुद करे, तब क्या होगा।",
+   "en": "Tonight, hear what happens when that drone decides on its own to take a life.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "drone",
+    "prompt": "drone hovering above a dark empty field at night, tense, red light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

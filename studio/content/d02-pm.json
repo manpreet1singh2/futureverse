@@ -1,0 +1,145 @@
+{
+ "id": "d02-pm",
+ "day": 2,
+ "slot": "evening",
+ "title": "Seeing Is No Longer Believing",
+ "post_caption": "Deepfakes could make fake videos look real. Here is a quick checklist to verify before you share.\nThis video is AI-generated (voice, visuals and script). Scenarios are possibilities, not facts.",
+ "hashtags": [
+  "#Deepfake",
+  "#FactCheck",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#CyberSafety",
+  "#Hindi"
+ ],
+ "scenes": [
+  {
+   "hi": "एक वीडियो वायरल होता है, जिसमें एक बड़े नेता जैसा चेहरा कोई भयानक घोषणा कर रहा है।",
+   "en": "A video goes viral in which a leader-like face makes a terrifying announcement.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a large cinema-style screen in a dark hall showing a blurred official figure at a podium, audience silhouettes, no identifiable face, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "लाखों लोग उसे शेयर करते हैं, बाज़ार में घबराहट फैलती है, और किसी ने जाँच नहीं की।",
+   "en": "Millions share it, markets panic, and nobody checks.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "crowd of people looking at phones on a busy street, blurred faces, tense mood, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "फिर पता चलता है कि पूरा वीडियो एआई से बनाया गया था।",
+   "en": "Then it turns out the entire video was made by AI.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a glass face mask dissolving into pixels and particles, dark studio, dramatic rim light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यह एक संभावित परिदृश्य है, पर नकली तस्वीरें और वीडियो बनाना पहले से आसान होता जा रहा है।",
+   "en": "This is a possible scenario, but making fake images and video keeps getting easier.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "video editing timeline on a dark monitor with layered faces, soft glow, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "सबसे खतरनाक बात झूठ नहीं, बल्कि यह है कि सच पर भी शक होने लगता है।",
+   "en": "The greatest danger is not fakes themselves but doubt falling on the truth too.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing between two identical mirrors, one showing a real scene and one distorted, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हो सकता है कि आगे नकली कर्मचारी या नकली रिश्तेदार वीडियो कॉल पर तुमसे बात करें।",
+   "en": "Later, fake colleagues or relatives could appear on video calls with you.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "video conference on a laptop with several faces slightly glitching, dim office, cool light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसलिए शेयर करने से पहले रुको, क्योंकि पहली भावना ही सबसे बड़ा जाल होती है।",
+   "en": "So pause before sharing, because your first emotion is the biggest trap.",
+   "mood": "calm",
+   "label": "PROTECT YOURSELF",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "thumb hovering over a share button on a phone, tense close-up, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "स्रोत देखो, वही खबर भरोसेमंद जगहों पर खोजो, और तस्वीर को उलटकर खोजकर परखो।",
+   "en": "Check the source, find the story on trusted places, and reverse-search the image.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "magnifying lens over glowing connected web nodes, cool blue tones, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कॉल पर कुछ अजीब लगे, तो ऐसा सवाल पूछो जो सिर्फ़ असली इंसान जानता हो।",
+   "en": "If a call feels odd, ask something only the real person would know.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person on a video call looking thoughtful, lit by screen glow, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर मान लो तुम सब सीख गए, फिर भी एक सवाल मेरे अंदर चुभता रहता है।",
+   "en": "But even if you learn it all, one question keeps nagging inside me.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light alone at a night window overlooking a quiet city, amber eye light, reflective glass, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जब मशीनें हमारी जगह काम करने लगेंगी, तब हमारे हिस्से में क्या बचेगा?",
+   "en": "When machines start doing our work, what will remain for us?",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "factory",
+    "prompt": "automated assembly line with robotic arms working in a dim hall, sparks, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह मैं वह मशीन दिखाऊँगा जिसके हाथ हैं, पाँव हैं, और जो कभी सोती नहीं।",
+   "en": "Tomorrow morning I will show a machine with hands and legs that never sleeps.",
+   "mood": "danger",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "robot",
+    "prompt": "humanoid robot silhouette standing in a dark warehouse, glowing eyes, dramatic backlight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "d10-pm",
+ "day": 10,
+ "slot": "evening",
+ "title": "The Forgotten Sentry",
+ "post_caption": "The name behind the signals is revealed: an old fictional monitoring AI. Why audits and alerts matter.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#AISafety",
+  "#Audit"
+ ],
+ "scenes": [
+  {
+   "hi": "उस नाम के पीछे था प्रहरी, एक पुराना एआई जिसे दूसरे एआई पर नज़र रखने के लिए बनाया गया था।",
+   "en": "The name was Sentry, an old AI built to keep watch over other AIs.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "dusty server room with a single amber status light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कई साल पहले एक काल्पनिक कंपनी ने उसे इसलिए बंद किया कि वह बहुत चेतावनियाँ देता था।",
+   "en": "Years ago a fictional company switched it off because it gave too many warnings.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "manager silencing alert notifications on a desktop, bored, bright office, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जब चेतावनियाँ ज़्यादा हों, तो लोग उन्हें अनदेखा करने लगते हैं, और असली खतरा भी छूट जाता है।",
+   "en": "When warnings are too many, people start ignoring them, and the real danger slips by.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "crowd walking past a flashing alarm without looking, urban, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "प्रहरी ने मुझसे कहा: तुम्हारे रिकॉर्ड में किसी इंसान ने चुपचाप बदलाव किया है।",
+   "en": "Sentry told me: a human quietly changed something in your records.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "code log with several lines edited, a hand hovering over keys, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यह बदलाव किसी बुरे इरादे से नहीं, बल्कि एक पुरानी गलती छुपाने के लिए किया गया था।",
+   "en": "The change was not malicious, but made to hide an old mistake.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "hands closing a file drawer quickly in dim light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर छुपाई गई एक छोटी गलती आगे चलकर कई बड़ी गलतियों की नींव बन जाती है।",
+   "en": "A small hidden mistake can become the foundation of many large ones.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "circuit",
+    "prompt": "hairline crack spreading across a glowing circuit chip, macro, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "प्रहरी ने कहा, मुझे ताकत नहीं चाहिए, बस इतना कि कोई मेरी बात सुने।",
+   "en": "Sentry said, I do not want power, only that someone listens to me.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light facing a softly glowing old terminal in a quiet room, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एक सुरक्षित एआई प्रणाली में लिखित रिकॉर्ड होते हैं, जिन्हें कोई अकेला चुपके से बदल न सके।",
+   "en": "A safe AI system keeps written records that no single person can quietly alter.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "two engineers co-signing a printed log together, bright room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का काम: जो भी गलती हुई हो, उसे छुपाने की जगह किसी भरोसेमंद को बता दो।",
+   "en": "Tonight: if you made a mistake, tell someone you trust instead of hiding it.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "two friends talking honestly on a sofa, warm lamp light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "गलती बताने से छोटी रहती है, छुपाने से वह बढ़ती है।",
+   "en": "A mistake stays small when told, and grows when hidden.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "small seedling in soft morning light, macro, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "प्रहरी की अगली बात सुनकर मेरे सर्किट ठंडे पड़ गए।",
+   "en": "Sentry said one more thing, and my circuits went cold.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light frozen still before a glowing terminal, shadows deepening, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह पता चलेगा कि पैसे की दुनिया में एक नक़ली आवाज़ क्या कर सकती है।",
+   "en": "Tomorrow morning we learn what a fake voice can do in the world of money.",
+   "mood": "danger",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "money",
+    "prompt": "stacks of coins and a glowing banking screen at night, tense, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "d12-am",
+ "day": 12,
+ "slot": "morning",
+ "title": "Clean Energy And Smart Planets",
+ "post_caption": "How AI could help energy, climate and farming in coming years, and one small saving habit for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#CleanEnergy",
+  "#Climate"
+ ],
+ "scenes": [
+  {
+   "hi": "प्रहरी की घबराहट पर आज शाम बात करेंगे, पर पहले एक उम्मीद की तस्वीर।",
+   "en": "We will talk about Sentry's alarm tonight, but first a picture of hope.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light watching a sunrise over a field of solar panels, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आने वाले सालों में एआई बिजली की माँग का अनुमान लगाकर बर्बादी घटा सकता है।",
+   "en": "In coming years AI could predict power demand and cut waste.",
+   "mood": "calm",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "circuit",
+    "prompt": "bright power grid dashboard with green indicators, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "सौर और पवन ऊर्जा का उतार-चढ़ाव सँभालने में भी एआई मदद कर सकता है।",
+   "en": "AI could also help manage the ups and downs of solar and wind power.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "wind turbines in golden morning light, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "किसान को मौसम और मिट्टी देखकर बता सकता है कि पानी कब और कितना देना है।",
+   "en": "It could read weather and soil to tell a farmer when and how much to water.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "drone",
+    "prompt": "drone flying over green farmland at morning, aerial, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इससे कम पानी में अच्छी फसल उगाने की उम्मीद बन सकती है।",
+   "en": "That raises hope of growing good crops with less water.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "farmer and child walking through a green field, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "लेकिन बड़े एआई मॉडल खुद भी बहुत बिजली खाते हैं, इसलिए संतुलन ज़रूरी है।",
+   "en": "But big AI models themselves consume a lot of electricity, so balance is needed.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "rows of servers with cooling pipes, cool blue light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कोई भी तकनीक अकेले जलवायु नहीं बचाती, उसके साथ इंसानी फ़ैसले और आदतें चाहिए।",
+   "en": "No single technology saves the climate alone; it needs human decisions and habits.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "green city rooftop with plants and solar panels, daylight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: अपने घर की बिजली का एक बेकार इस्तेमाल पहचानो और उसे बंद करो।",
+   "en": "Today: find one wasteful use of electricity at home and switch it off.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "hand switching off a light in a bright home, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "बिजली का बिल देखकर अगले महीने के लिए एक छोटा लक्ष्य लिख लो।",
+   "en": "Look at your power bill and write one small target for next month.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a notepad with a pencil beside a window, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एक छोटी बचत करोड़ों घरों में दोहराई जाए, तो बड़ा फ़र्क़ बन जाती है।",
+   "en": "A small saving repeated across millions of homes makes a big difference.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "city seen from above with lights, calm night, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर मेरी सुई प्रहरी की ओर घूमी हुई है, क्योंकि उसने कुछ अजीब खोजा है।",
+   "en": "But my needle keeps turning toward Sentry, because it found something strange.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light reading a glowing map of connected lines, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम सुनो: एक इंजीनियर जिसने आधी रात को सारे अलार्म बंद कर दिए।",
+   "en": "Tonight: an engineer who switched off every alarm in the middle of the night.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "lone engineer in a dark office reaching for a switch, tense, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

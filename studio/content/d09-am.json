@@ -1,0 +1,146 @@
+{
+ "id": "d09-am",
+ "day": 9,
+ "slot": "morning",
+ "title": "The Jobs That Don't Exist Yet",
+ "post_caption": "How work may change in a few years, which skills stay valuable, and one small step to start today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#FutureOfWork",
+  "#Careers"
+ ],
+ "scenes": [
+  {
+   "hi": "जिस नाम की बात मैंने की थी, उसकी जाँच से पहले मुझे तुम्हारा काम याद आया।",
+   "en": "Before I chase the name I promised, I remembered your work.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light overlooking a city waking up at dawn from a high balcony, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगले कुछ सालों में कई दफ़्तरी और दोहराव वाले काम एआई के हिस्से जा सकते हैं।",
+   "en": "In the next few years many office and repetitive tasks could go to AI.",
+   "mood": "tension",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "office desks with screens glowing in an empty hall, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर इतिहास में हर नई तकनीक के साथ कुछ पुराने काम गए और नए काम बने भी।",
+   "en": "Yet in history, with every new technology some old jobs left and new ones appeared.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "factory",
+    "prompt": "vintage workshop turning into a modern assembly floor, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हो सकता है भविष्य में एआई सहायक का प्रशिक्षक या रोबोट का देखभालकर्ता जैसे पेशे बनें।",
+   "en": "In future there could be roles like AI-assistant trainer or robot caretaker.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "robot",
+    "prompt": "technician calibrating a robot arm in a bright lab, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "ऐसे काम जिनमें इंसानी भरोसा और संवेदना चाहिए, वे शायद सबसे लंबे समय तक सुरक्षित रहें।",
+   "en": "Work that needs human trust and empathy may stay safe the longest.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "caregiver holding an elderly person's hand, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "खतरा तब है जब बदलाव तेज़ हो और लोगों को सीखने का समय या मौका न मिले।",
+   "en": "The danger comes when change is fast and people get no time or chance to learn.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "crowd of people waiting outside a closed gate at dusk, tense, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसलिए सीखने की आदत किसी भी डिग्री से ज़्यादा मज़बूत सहारा बन सकती है।",
+   "en": "So the habit of learning may be a stronger support than any single degree.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "adult learners in a classroom around a laptop, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: अपने काम का एक हिस्सा चुनो जिसमें एआई से मदद ली जा सकती है।",
+   "en": "Today: choose one part of your work where AI could help.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "person marking tasks on a notepad at a sunlit desk, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "फिर उसे एक हफ़्ते तक आज़माओ, और देखो कि बचा हुआ समय तुम किसमें लगाते हो।",
+   "en": "Then try it for a week and see what you do with the time saved.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "hourglass beside a laptop, golden light, macro, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जो बचे समय में नया सीखता है, वह बदलाव का शिकार नहीं, उसका साथी बनता है।",
+   "en": "Whoever uses the saved time to learn becomes a partner of change, not its victim.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "sun rising over rooftops with a person watching, gold light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अब बात उस रहस्यमय नाम की, जो मेरी स्क्रीन पर बार-बार टिमटिमा रहा है।",
+   "en": "Now to that mysterious name that keeps flickering on my screen.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a dark screen with a flickering outline of a name, no readable text, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम एक शहर की बिजली बुझेगी, और वजह एक अनदेखा एआई होगा।",
+   "en": "Tonight a city's lights will go out, and an unwatched AI will be the reason.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "city skyline with half the lights switched off, dramatic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

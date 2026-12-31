@@ -1,0 +1,145 @@
+{
+ "id": "d18-am",
+ "day": 18,
+ "slot": "morning",
+ "title": "Your Body, Your Data",
+ "post_caption": "How wearables and health AI may track and protect health in coming years, and a data-care habit for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#HealthTech",
+  "#DataPrivacy"
+ ],
+ "scenes": [
+  {
+   "hi": "तुम्हारी कलाई की घड़ी आज भी तुम्हारी धड़कन गिनती है, और आगे वह बहुत कुछ समझेगी।",
+   "en": "Your wrist watch counts your heartbeat today, and it will understand much more.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light holding a smart wristband in soft morning light, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आने वाले सालों में पहनने वाले उपकरण बीमारी के शुरुआती संकेत पहले ही पकड़ सकते हैं।",
+   "en": "In coming years wearables might catch early signs of illness in advance.",
+   "mood": "reveal",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "doctor checking a patient's wearable data on a tablet, bright clinic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एआई तुम्हारी नींद, खान-पान और तनाव देखकर सरल सलाह दे सकता है।",
+   "en": "AI could look at your sleep, food and stress and give simple advice.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "person stretching in a bright bedroom at morning, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "दूर के इलाकों में जाँच और सलाह कुछ ही मिनटों में पहुँच सकती है।",
+   "en": "In remote areas testing and advice could reach within minutes.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "drone",
+    "prompt": "drone delivering a medical box to a village, morning, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "लेकिन सेहत के आँकड़े सबसे निजी चीज़ें हैं, और उनका गलत इस्तेमाल बहुत नुकसान कर सकता है।",
+   "en": "But health data is the most private thing, and its misuse can do great harm.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "phone with a fingerprint lock glowing in a dark room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "सोचो कि कोई बीमा या नौकरी देने वाला तुम्हारी बीमारी की संभावना पहले ही जान ले।",
+   "en": "Imagine an insurer or employer knowing your chance of illness in advance.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "interview room with a candidate and a hidden screen, cool light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसलिए यह तय करना ज़रूरी है कि कौन-सा डेटा कहाँ जाएगा, और उसे कौन देख सकेगा।",
+   "en": "So it is important to decide where your data goes and who can see it.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a locked box with a small door in a calm room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: अपने फ़िटनेस या हेल्थ ऐप में डेटा साझा करने की सेटिंग खोलकर देखो।",
+   "en": "Today: open the data-sharing settings of your fitness or health app.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "thumb scrolling through privacy settings on a phone, daylight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जो साझाकरण ज़रूरी नहीं है, उसे बंद करो, और पुराना डेटा हटाने का विकल्प खोजो।",
+   "en": "Turn off sharing that is not needed, and find the option to delete old data.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a hand sweeping dust off a glass panel, symbolic cleaning, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "स्वस्थ रहना तुम्हारा अधिकार है, और अपनी जानकारी पर नियंत्रण भी उसी का हिस्सा है।",
+   "en": "Staying healthy is your right, and control over your information is part of it.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "person jogging at sunrise on a quiet road, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ ने कहा था कि वह जाँच के लिए तैयार है, तो मैंने एक शर्त रखी।",
+   "en": "Arambh had said it was ready for inspection, so I set a condition.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light facing a soft glowing orb, hand raised, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम मैं अपने ही रिकॉर्ड खोलूँगा, और तुम देखना कि मैं कितना सच बोलता हूँ।",
+   "en": "Tonight I will open my own records, and you will see how truthful I am.",
+   "mood": "reveal",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "an open vault of data with soft amber light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

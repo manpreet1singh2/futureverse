@@ -1,0 +1,144 @@
+{
+ "id": "d04-am",
+ "day": 4,
+ "slot": "morning",
+ "title": "A Teacher In Every Pocket",
+ "post_caption": "How AI tutors and health tools could help in the coming years, and how to use them safely today.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
+ "hashtags": [
+  "#AIEducation",
+  "#AIHealth",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Learning"
+ ],
+ "scenes": [
+  {
+   "hi": "सोचो कि तुम्हारी जेब में ऐसा शिक्षक हो, जो तुम्हें तुमसे भी बेहतर समझता हो।",
+   "en": "Imagine a teacher in your pocket who understands you better than you do.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "student holding a phone with a glowing lesson on screen, warm room, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह देख सकता है कि तुम गणित में कहाँ अटकते हो, और वहीं नया उदाहरण दे सकता है।",
+   "en": "It can see where you struggle in maths and give a fresh example right there.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "child solving math on a notebook at a desk, soft daylight, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हो सकता है कि गाँव का बच्चा भी अपनी भाषा में दुनिया के बेहतरीन पाठ समझ सके।",
+   "en": "A village child might even learn the world's best lessons in their own language.",
+   "mood": "calm",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "image",
+    "prompt": "a child in a village courtyard studying from a tablet under a tree, golden hour, 35mm lens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "स्वास्थ्य में एआई जाँच रिपोर्ट पढ़कर डॉक्टर को शुरुआती संकेत दिखा सकता है।",
+   "en": "In health, AI could read scans and show doctors early warning signs.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "doctor reviewing a medical scan on a large monitor in a quiet clinic, cool light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हो सकता है कि बीमारी के लक्षण तुम्हारे महसूस करने से पहले ही पकड़ लिए जाएँ।",
+   "en": "Signs of illness might be caught before you ever feel them.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a translucent human silhouette with a faint glowing heart rhythm line, dark blue background, macro feel, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "दवाएँ खोजने में भी एआई सालों का काम महीनों में समेट सकता है।",
+   "en": "In finding medicines, AI could squeeze years of work into months.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a scientist's lab with glowing molecule models floating above a bench, clean light, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: जो विषय हमेशा कठिन लगा, उसे एआई से पाँच आसान उदाहरणों में समझो।",
+   "en": "Today: take a topic that always felt hard and ask AI for five easy examples.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "hands holding a phone with chat bubbles in a cosy room, warm tones, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर सेहत में एआई को सलाहकार मानो, डॉक्टर नहीं, और गंभीर बात पर असली डॉक्टर से मिलो।",
+   "en": "For health, treat AI as an adviser, not a doctor, and see a real doctor for serious matters.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "patient talking with a doctor across a desk in a calm clinic, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "ध्यान रखो कि वह तुम्हारी जानकारी जितनी पाता है, उतना ही तुम्हें गहराई से जान जाता है।",
+   "en": "Remember: the more you tell it, the deeper it comes to know you.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "eye",
+    "prompt": "close-up of a human eye with data lines reflected in the iris, dark moody light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तुम्हारी पसंद, डर, कमज़ोरियाँ, और वे चीज़ें जिन पर तुम सबसे जल्दी भरोसा करते हो।",
+   "en": "Your tastes, fears, weak spots, and what you trust fastest.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "glowing web of connected dots forming a human profile shape, dark blue, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अब सवाल यह है कि यह सारी जानकारी आख़िर किसके हाथ में जाएगी।",
+   "en": "The question now is whose hands all this information will end up in.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a dark vault door slightly open with light spilling out, floating data cubes, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम दिखाऊँगा कि कोई तुम्हारी सोच को धीरे-धीरे कैसे मोड़ सकता है।",
+   "en": "Tonight I will show how someone could slowly bend your thinking.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light behind a glowing screen with threads attached to a silhouette like puppet strings, amber eye light, moody, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

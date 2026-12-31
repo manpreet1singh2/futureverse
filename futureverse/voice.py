@@ -3,7 +3,7 @@ Kokoro (Apache-2.0) always works. The natural voice (Chatterbox Multilingual, MI
 import base64, difflib, hashlib, json, os, re, subprocess, sys, threading, time
 from pathlib import Path
 import numpy as np, soundfile as sf
-from .config import ROOT, folder, settings
+from .config import ROOT, SECRET_KEYS, folder, settings
 from .media import ff
 from .stories import characters
 
@@ -169,7 +169,7 @@ def prepare(story, where, variant=None, keep=False):
         job.write_text(json.dumps({"lines": [{k: x[k] for k in ("text", "language", "out", "ref", "exaggeration", "cfg", "temperature", "speaker", "design", "sample", "ref_file", "speaker_no", "voice_seed")} for x in todo], "threads": os.cpu_count() or 4,
                                    "attempt": attempt, "seed": int(hashlib.sha256(story["title"].encode()).hexdigest()[:6], 16), "report": str(report)}, ensure_ascii=False), encoding="utf-8")
         try:
-            subprocess.run([str(_python()), str(SCRIPT_VOX if vox else SCRIPT), str(job)], timeout=max(60, end - time.time()), env={**os.environ, "HF_HOME": str(folder("voice") / "hf"), "TQDM_DISABLE": "1"})
+            subprocess.run([str(_python()), str(SCRIPT_VOX if vox else SCRIPT), str(job)], timeout=max(60, end - time.time()), env={**{k: v for k, v in os.environ.items() if k not in SECRET_KEYS and not k.endswith(("_API_KEY", "_TOKEN"))}, "HF_HOME": str(folder("voice") / "hf"), "TQDM_DISABLE": "1"})
         except subprocess.TimeoutExpired:
             print("::warning::The natural voice took too long.", flush=True)
         for x in todo:

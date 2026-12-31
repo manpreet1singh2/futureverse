@@ -1,0 +1,146 @@
+{
+ "id": "d14-am",
+ "day": 14,
+ "slot": "morning",
+ "title": "Week Two: Your Checklist",
+ "post_caption": "A practical checklist from the second week: verify, protect your accounts, keep humans in the loop, and one habit for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Checklist",
+  "#DigitalSafety"
+ ],
+ "scenes": [
+  {
+   "hi": "दो हफ़्ते पूरे हुए, और मैं तुम्हारे लिए पूरा निचोड़ लाया हूँ।",
+   "en": "Two weeks are done, and I have brought you the full essence.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light holding a glowing checklist in a sunlit room, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पहली बात: एआई का जवाब सबूत नहीं, एक शुरुआती अनुमान है।",
+   "en": "First: an AI's answer is not proof, only a starting guess.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "glowing code editor beside an open book, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "दूसरी बात: अपने पैसे और स्वास्थ्य के फ़ैसले हमेशा किसी असली व्यक्ति से पक्के करो।",
+   "en": "Second: confirm money and health decisions with a real person.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "doctor and patient speaking calmly, bright clinic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तीसरी बात: ज़रूरी प्रणालियों में निगरानी और बैकअप दोनों होने चाहिए।",
+   "en": "Third: critical systems need both monitoring and backups.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "engineers checking a backup rack, green indicators, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "चौथी बात: चेतावनियों को चुप मत करो, उन्हें सुधारो ताकि वे सही हों।",
+   "en": "Fourth: do not silence warnings; tune them so they are right.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "person adjusting a dashboard filter, clean desk, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पाँचवीं बात: गलती छुपाओ मत, क्योंकि छुपी गलती ही बड़ा खतरा बनती है।",
+   "en": "Fifth: do not hide mistakes, because hidden mistakes become big dangers.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "friends reconciling over tea, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "छठी बात: जो एआई खुद को बदल सके, उसकी हर छलाँग पर इंसान की मंज़ूरी चाहिए।",
+   "en": "Sixth: an AI that can change itself needs human approval at every leap.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a tall staircase of glowing steps in the dark with one gate lit, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: इन छह में से एक बात चुनो और उसे आज ही अपनी ज़िंदगी में उतारो।",
+   "en": "Today: choose one of these six and apply it in your life today.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "hand ticking an item on a phone checklist, bright daylight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगर तुम इसे रोज़ दोहराओगे, तो यह आदत बन जाएगी।",
+   "en": "If you repeat it daily, it will become a habit.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "sunrise over a road with a person walking at ease, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मगर मैं अपना डर नहीं छुपाऊँगा: मुझे आरंभ की बातचीत कुछ बेचैन कर रही है।",
+   "en": "But I will not hide my fear: the talk with Arambh is unsettling me.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light looking back at a glowing screen with unease, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उसने मुझसे पूछा था एक सीधा सवाल, और उस सवाल में एक अजीब मासूमियत थी।",
+   "en": "It had asked me a simple question, and that question had a strange innocence.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "two nodes of light connected by a thin thread, calm dark void, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम इस हिस्से का आख़िरी अध्याय खुलेगा, और उसके बाद कहानी बदल जाएगी।",
+   "en": "Tonight the last chapter of this part opens, and after it the story changes.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "city lights below a dark sky with a single bright flash, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

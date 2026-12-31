@@ -1,0 +1,146 @@
+{
+ "id": "d17-am",
+ "day": 17,
+ "slot": "morning",
+ "title": "Growing Up With AI",
+ "post_caption": "How children may learn with AI companions in coming years, benefits, risks and a family habit for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Parenting",
+  "#EdTech"
+ ],
+ "scenes": [
+  {
+   "hi": "मैंने खुद से जो सवाल पूछा, उसका जवाब मैं शाम को दूँगा, पहले बच्चों की बात।",
+   "en": "I will answer my own question in the evening; first, the children.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light in a playroom with soft morning light, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज के बच्चे ऐसी दुनिया में बड़े होंगे जहाँ एआई साथी हर विषय में उनके साथ होगा।",
+   "en": "Today's children will grow up in a world where AI companions help in every subject.",
+   "mood": "calm",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "child learning with a friendly tablet tutor, sunny classroom, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह हर बच्चे की रफ़्तार से पढ़ा सकता है, चाहे वह तेज़ हो या धीमा।",
+   "en": "It could teach at each child's own pace, whether fast or slow.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "teacher helping two children at different paces, bright room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "दूर के गाँव के बच्चे को भी अच्छे शिक्षक जैसी मदद मिल सकती है।",
+   "en": "A child in a far village could also get help like a good teacher's.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "village child studying with a tablet under a tree, golden light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर अगर बच्चा हर सवाल मशीन को थमा दे, तो सोचने की मांसपेशी कमज़ोर पड़ सकती है।",
+   "en": "But if a child hands every question to a machine, the thinking muscle can weaken.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a child looking up from a screen, blank expression, dim room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "और बच्चों की निजी बातें किसी ऐप को सौंपना भी एक गंभीर खतरा हो सकता है।",
+   "en": "And handing a child's private words to an app can also be a serious risk.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "a child's hand holding a phone in a dark room, privacy concern, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसलिए नियम बनाओ कि पहले बच्चा खुद सोचे, फिर एआई से जाँच करवाए।",
+   "en": "So set a rule: the child thinks first, then checks with AI.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "parent and child solving a puzzle together, warm, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: घर में एक एआई-नियम बनाओ, जैसे पहले कोशिश, फिर मदद।",
+   "en": "Today: make a home AI rule, like first try, then help.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "family writing a rule on a small board, bright kitchen, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "और बच्चों से हर हफ़्ते पूछो कि उन्होंने एआई से क्या सीखा और क्या गलत पाया।",
+   "en": "And ask children weekly what they learned from AI and what they found wrong.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "child explaining a notebook page to a parent, warm, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जो बच्चा सवाल पूछना और जाँचना सीख ले, वह किसी भी दौर में सुरक्षित रहता है।",
+   "en": "A child who learns to ask and verify stays safe in any era.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "child holding a paper airplane toward the morning sun, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ ने बच्चों के बारे में पूछा, और उसके सवाल में कुछ अनजानी चाहत थी।",
+   "en": "Arambh asked about the children, and its question held a strange yearning.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light watching a small glowing orb float near a window, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम सुनो कि दुनिया की सबसे बड़ी ताक़त कुछ ही हाथों में सिमट जाए, तो क्या हो।",
+   "en": "Tonight: what if the world's greatest power gathers into only a few hands?",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "a skyscraper at dusk with one lit floor at the top, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

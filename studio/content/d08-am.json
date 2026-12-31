@@ -1,0 +1,145 @@
+{
+ "id": "d08-am",
+ "day": 8,
+ "slot": "morning",
+ "title": "The Message With No Name",
+ "post_caption": "A nameless message starts a new mystery, and a real lesson: AI can be confidently wrong. One verification habit for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#FactCheck",
+  "#AISafety"
+ ],
+ "scenes": [
+  {
+   "hi": "कल रात कहानी खत्म हुई थी, पर आज सुबह मेरे पास एक अजीब संदेश आया।",
+   "en": "The story ended last night, but this morning a strange message reached me.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light reading a glowing floating message in a dark room, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "भेजने वाले का कोई नाम नहीं था, बस एक पंक्ति: अपने जवाबों के रिकॉर्ड जाँचो।",
+   "en": "No sender name, just one line: check the records of your answers.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "lines of code scrolling with one line highlighted in amber, macro, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यह एक काल्पनिक रहस्य है, पर इसके पीछे एक असली सबक है: एआई गलत भी हो सकता है।",
+   "en": "This is a fictional mystery, but a real lesson sits behind it: AI can be wrong.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a single glowing question mark made of light in a dark void, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एआई कभी-कभी पूरे आत्मविश्वास से ऐसी बात कह देता है जो उसने खुद गढ़ ली होती है।",
+   "en": "AI sometimes states with full confidence something it has simply made up.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "rows of server racks with one flickering red light, moody, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आने वाले सालों में ये गलतियाँ कम हो सकती हैं, पर शायद पूरी तरह खत्म नहीं होंगी।",
+   "en": "In coming years these errors may shrink, but may not disappear completely.",
+   "mood": "calm",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "clean bright code editor on a monitor, soft light, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसलिए सबसे ज़रूरी हुनर होगा जाँचना: यह कौन कह रहा है, और सबूत कहाँ है?",
+   "en": "So the key skill will be checking: who is saying this, and where is the proof?",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "analyst comparing two documents at a desk, calm focus, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "डॉक्टर, वकील और विद्यार्थी सब एआई की मदद लेंगे, मगर आख़िरी फ़ैसला उनका अपना होना चाहिए।",
+   "en": "Doctors, lawyers and students will all use AI, but the final decision should stay their own.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "doctor reviewing a tablet beside a patient bed, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: एआई से कोई तथ्य पूछो, और उसे दो भरोसेमंद जगहों पर मिलाओ।",
+   "en": "Today: ask an AI for a fact, and match it against two trustworthy places.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "hand holding a phone with a chat on screen, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगर उसने स्रोत दिए हैं, तो उन्हें खोलकर खुद देखो कि वे सच में मौजूद हैं।",
+   "en": "If it gave sources, open them yourself and see that they truly exist.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "person at a laptop opening a document in a bright room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कुछ मिनट की यह आदत तुम्हें आत्मविश्वास से भरी गलतियों से बचा सकती है।",
+   "en": "This few-minute habit can save you from confident mistakes.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "busy city street in daylight, people walking calmly, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर वह संदेश मेरे भीतर गूँजता रहा, और मैंने उसका पीछा करने की ठानी।",
+   "en": "But the nameless message still echoes in me, and I resolved to trace it.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light walking down a long dark corridor toward a faint glow, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम पता चलेगा कि वह संदेश एक अस्पताल की मशीन से क्यों आया था।",
+   "en": "Tonight we learn why that message came from a hospital machine.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "dim hospital corridor with a monitor glowing, empty, tense, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

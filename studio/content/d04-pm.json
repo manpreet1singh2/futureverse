@@ -1,0 +1,144 @@
+{
+ "id": "d04-pm",
+ "day": 4,
+ "slot": "evening",
+ "title": "The Mind Behind The Feed",
+ "post_caption": "How personalised AI could nudge opinions quietly, and a simple privacy check you can do tonight.\nThis video is AI-generated (voice, visuals and script). Scenarios are possibilities, not facts.",
+ "hashtags": [
+  "#Privacy",
+  "#Manipulation",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#DigitalSafety",
+  "#Hindi"
+ ],
+ "scenes": [
+  {
+   "hi": "तुम्हारी स्क्रीन पर आज वही दिखता है, जो तुम्हें सबसे ज़्यादा देर तक रोके रख सके।",
+   "en": "Your screen shows whatever can hold you the longest.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person scrolling a phone in a dark room, face lit by screen, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अब सोचो कि एआई हर इंसान के लिए अलग संदेश, अलग डर और अलग उम्मीद गढ़े।",
+   "en": "Now imagine AI crafting a different message, fear and hope for every single person.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "overhead view of a crowd each person lit by a phone screen at night, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह जान ले कि तुम्हें किस बात पर गुस्सा आता है, और वही बात बार-बार दिखाए।",
+   "en": "It learns what makes you angry and shows you that again and again.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a glowing red feed of floating screens surrounding a lone silhouette, dark room, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हो सकता है कि राय, खरीदारी और चुनाव भी धीरे-धीरे ऐसे ही प्रभावित होने लगें।",
+   "en": "Opinions, purchases and even elections could slowly be nudged this way.",
+   "mood": "tension",
+   "label": "NEXT YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "city at night with billboards glowing in many colours, wet streets, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसमें कोई बड़ा धमाका नहीं होता, बस रोज़ ज़रा सा झुकाव, जो महसूस ही नहीं होता।",
+   "en": "There is no big explosion, just a tiny daily tilt you never notice.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a slow river bending gently through a dark valley at dusk, aerial shot, moody, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यही इसे खतरनाक बनाता है, क्योंकि जिस जाल का एहसास न हो, उससे निकलना कठिन है।",
+   "en": "That is what makes it dangerous: a trap you do not feel is hard to escape.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a spider-web of glowing threads around a sleeping city, macro-like, dark blue and amber, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात फ़ोन की अनुमतियाँ खोलो और उन ऐप्स को बंद करो जिन्हें तुम्हारी जानकारी नहीं चाहिए।",
+   "en": "Tonight open your phone permissions and switch off apps that do not need your data.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "finger toggling switches on a phone settings screen, soft light, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "रोज़ कम से कम एक बार अलग विचार वाली भरोसेमंद जगह से भी खबर पढ़ो।",
+   "en": "Once a day, read news from a trusted place with a different view.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "person reading news on a tablet by a window, calm morning light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "किसी चीज़ पर तेज़ गुस्सा आए, तो रुककर सोचो कि कहीं तुम्हें जानबूझकर उकसाया तो नहीं जा रहा।",
+   "en": "If something makes you very angry, pause and ask if you are being provoked on purpose.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a person taking a deep breath on a quiet balcony at dusk, soft bokeh city lights, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अब तक बात इंसानों के चलाए एआई की थी, जो अपने मालिक का हुक्म मानता है।",
+   "en": "So far this was AI run by humans, obeying its owner's orders.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "data centre aisle with blue lights, symmetrical wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "सबसे खतरनाक हालात तब बनते हैं, जब हुक्म ग़लत समझा जाए, या देने वाला हट जाए।",
+   "en": "The most dangerous cases come when an order is misunderstood, or the giver steps away.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light holding a glowing order scroll that is cracking apart, amber eye light, dramatic shadows, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह दो हज़ार तीस का शहर दिखाऊँगा, जहाँ एक ड्रोन अपने आप फ़ैसला लेता है।",
+   "en": "Tomorrow morning I will show a 2030 city where a drone makes its own decision.",
+   "mood": "danger",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "drone",
+    "prompt": "drone hovering above a night city, red and blue lights, cinematic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

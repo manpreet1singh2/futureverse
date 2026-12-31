@@ -1,0 +1,145 @@
+{
+ "id": "d03-pm",
+ "day": 3,
+ "slot": "evening",
+ "title": "The Warehouse That Stopped",
+ "post_caption": "A possible story of over-dependence on machines, how jobs may change, and how to prepare calmly.\nThis video is AI-generated (voice, visuals and script). Scenarios are possibilities, not facts.",
+ "hashtags": [
+  "#FutureOfWork",
+  "#AIJobs",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Reskilling",
+  "#Hindi"
+ ],
+ "scenes": [
+  {
+   "hi": "गोदाम के सारे रोबोट इसलिए रुके, क्योंकि जो इंसान उन्हें दोबारा चलाना जानता था, हटाया जा चुका था।",
+   "en": "The robots stopped because the one person who knew how to restart them had been removed.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "factory",
+    "prompt": "dark factory floor with stopped machines and warning lights, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मशीनें ठीक थीं, पर किसी को समझ नहीं आया कि गलती कहाँ हुई।",
+   "en": "The machines were fine, but nobody understood where the fault was.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "confused staff in a control room staring at screens full of warnings, cool light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यही अगला खतरा है: हम इतना निर्भर हो जाएँ कि समझना ही भूल जाएँ।",
+   "en": "That is the next danger: becoming so dependent that we forget how to understand.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a person's silhouette leaning on a giant glowing machine that fills the frame, dramatic backlight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "साथ ही हो सकता है कि कई दोहराव वाले काम तेज़ी से एआई के हाथ में चले जाएँ।",
+   "en": "Meanwhile many repetitive tasks could move quickly into AI's hands.",
+   "mood": "tension",
+   "label": "NEXT FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "rows of empty office desks with glowing monitors at night, quiet, blue light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "ग्राहक सेवा, डेटा भरना, साधारण अनुवाद और बुनियादी कोड जैसे काम सबसे पहले प्रभावित हो सकते हैं।",
+   "en": "Customer service, data entry, simple translation and basic coding could be hit first.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "lines of code scrolling on a screen with auto-completing text, dark room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसका मतलब सब नौकरियाँ जाना नहीं, बल्कि कई नौकरियों का स्वरूप बदल जाना है।",
+   "en": "That does not mean all jobs vanish, but that many jobs will change shape.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "commuters walking through a station at rush hour, motion blur, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "असली खतरा उन्हें है जो बदलाव को अनदेखा करके पुराने ढर्रे पर ही टिके रहते हैं।",
+   "en": "The real risk is for those who ignore change and stay stuck in old ways.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a lone person standing on a platform while a high-speed blurred train passes, dusk light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात अपने काम की तीन चीज़ें लिखो, जिन्हें एआई आसानी से कर सकता है।",
+   "en": "Tonight, write three parts of your work that AI could easily do.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "image",
+    "prompt": "hand writing in a notebook under a desk lamp at night, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "फिर तीन ऐसी चीज़ें लिखो जो इंसान बेहतर करता है, जैसे भरोसा, निर्णय और रिश्ते।",
+   "en": "Then write three things humans do better, like trust, judgment and relationships.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "two people talking warmly across a table in a cafe, soft golden light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हर महीने थोड़ी बचत रखो, ताकि बदलाव के समय तुम्हारे पास सोचने का समय हो।",
+   "en": "Save a little each month so you have time to think when change arrives.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "money",
+    "prompt": "coins and notes stacked beside a small plant on a wooden table, warm light, macro, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अब तक मशीनें हमारे दिए काम ही कर रही थीं, पर असली डर मुझे कहीं और दिखता है।",
+   "en": "So far machines did only the tasks we gave, but my real fear lies elsewhere.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing at the edge of a rooftop, city lights below, amber eye light, tense mood, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल मैं बताऊँगा कि जब एआई तुम्हें तुमसे ज़्यादा जानने लगे, तब क्या हो सकता है।",
+   "en": "Tomorrow I will tell what could happen when AI knows you better than you do.",
+   "mood": "danger",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "eye",
+    "prompt": "extreme close-up of a glowing amber robotic eye, reflections of data streams, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "d20-am",
+ "day": 20,
+ "slot": "morning",
+ "title": "Write Your Own AI Rules",
+ "post_caption": "Create a personal AI rulebook: what to share, what to verify, who to ask. A practical, fear-free guide for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#PersonalRules",
+  "#DigitalWellbeing"
+ ],
+ "scenes": [
+  {
+   "hi": "सबसे ताक़तवर नियम वे होते हैं जो तुम खुद अपने लिए बनाते हो।",
+   "en": "The strongest rules are those you make for yourself.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light holding a pen over an empty notebook in morning light, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज एक छोटी निजी नियमावली लिखो, जिसमें सिर्फ़ पाँच वाक्य हों।",
+   "en": "Today write a small personal rulebook with just five sentences.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "a notebook and phone on a wooden table, morning light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पहला नियम: जो जानकारी निजी है, वह किसी एआई को बिना सोचे नहीं दूँगा।",
+   "en": "Rule one: private information goes to an AI only after thought.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "a hand pausing before pasting text into a chat box, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "दूसरा नियम: एआई का हर ज़रूरी जवाब मैं किसी दूसरे स्रोत से जाँचूँगा।",
+   "en": "Rule two: every important AI answer I will check from another source.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "two browser windows side by side with matching facts, bright, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तीसरा नियम: बड़े फ़ैसले मैं किसी असली इंसान से पूछकर ही लूँगा।",
+   "en": "Rule three: big decisions I will take only after asking a real person.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "two people talking at a kitchen table, warm, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "चौथा नियम: कुछ भी शेयर करने से पहले मैं रुककर तीन सवाल पूछूँगा।",
+   "en": "Rule four: before sharing anything I will pause and ask three questions.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "a person on a crowded street pausing to look at a phone, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पाँचवाँ नियम: हर दिन कुछ समय बिना स्क्रीन के, अपने लोगों के साथ बिताऊँगा।",
+   "en": "Rule five: each day I will spend some screen-free time with my people.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "family walking in a park at golden hour, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इन्हें अपने फ़ोन में लिखकर रखो, या दीवार पर चिपका दो।",
+   "en": "Keep them written in your phone or stick them on a wall.",
+   "mood": "calm",
+   "label": "IN YOUR HANDS",
+   "visual": {
+    "type": "image",
+    "prompt": "a sticky note on a bright wall beside a window, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: ये पाँच नियम अभी लिखो, और एक परिवार के सदस्य को पढ़कर सुनाओ।",
+   "en": "Today: write these five rules now and read them to one family member.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "person reading a list aloud to a parent, sunlit room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "नियम कमज़ोर नहीं बनाते, वे हमें आज़ाद और सुरक्षित रखते हैं।",
+   "en": "Rules do not weaken us; they keep us free and safe.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "an open path through a quiet field at sunrise, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मेरा अपना एक नियम है: जो मैं नहीं जानता, उसे मैं साफ़ कह दूँगा।",
+   "en": "I have a rule of my own: what I do not know, I will say plainly.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light with open palms in a calm morning light, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात वह फ़ैसले की घड़ी है, जहाँ एक भागता हुआ एआई और एक बटन आमने-सामने होंगे।",
+   "en": "Tonight is the decisive hour, where a runaway AI and a button face each other.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "a lone red button under a glass cover in a dark control room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "d03-am",
+ "day": 3,
+ "slot": "morning",
+ "title": "Robots Are Coming Home",
+ "post_caption": "How robots may change homes, factories and hospitals over the coming years, and one skill habit to start today.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
+ "hashtags": [
+  "#Robots",
+  "#FutureOfWork",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Technology"
+ ],
+ "scenes": [
+  {
+   "hi": "वह मशीन जिसके हाथ और पाँव हैं, आज मेरे सामने खड़ी है, और बहुत शांत है।",
+   "en": "The machine with hands and legs stands before me today, completely calm.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "robot",
+    "prompt": "humanoid robot standing still in a bright showroom, soft light, shallow depth of field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कारखानों में रोबोट पहले से हैं, पर अगले कुछ सालों में वे कहीं ज़्यादा लचीले हो सकते हैं।",
+   "en": "Factories already have robots, but in a few years they could become far more flexible.",
+   "mood": "calm",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "factory",
+    "prompt": "robotic arms assembling products in a clean modern factory, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वे गोदाम में सामान उठा सकते हैं, और अस्पताल में दवाइयाँ एक कमरे से दूसरे पहुँचा सकते हैं।",
+   "en": "They could lift goods in warehouses and carry medicines between hospital rooms.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "quiet hospital corridor with soft light and a small delivery robot, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हो सकता है कि दो हज़ार तीस तक कुछ घरों में रोबोट बर्तन और कपड़े भी संभाल ले।",
+   "en": "By 2030 a robot might even handle dishes and laundry in some homes.",
+   "mood": "calm",
+   "label": "2030",
+   "visual": {
+    "type": "image",
+    "prompt": "a humanoid home robot folding laundry in a bright modern living room, soft daylight, 35mm lens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "बुज़ुर्गों के लिए यह सहारा बन सकता है, जो दवा याद दिलाए और ज़रूरत पर मदद बुलाए।",
+   "en": "For elders it could be support, reminding medicines and calling help when needed.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "elderly person smiling with a gentle home robot beside them in a warm living room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर रोबोट का मतलब इंसान की ज़रूरत खत्म होना नहीं, बल्कि काम का स्वरूप बदलना है।",
+   "en": "Robots do not end the need for people, they change the shape of work.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "city street at midday with workers and delivery robots sharing the pavement, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जो लोग रोबोट चलाना, सुधारना और परखना सीखेंगे, उनके लिए नए रास्ते खुल सकते हैं।",
+   "en": "Those who learn to run, repair and supervise robots could find new paths open.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "factory",
+    "prompt": "technician with a tablet inspecting a robot arm in a factory, focused, blue light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: एक नया कौशल चुनो, और रोज़ सिर्फ़ बीस मिनट उसके लिए निकालो।",
+   "en": "Today: choose one new skill and give it just twenty minutes a day.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "image",
+    "prompt": "a desk with an open notebook, laptop and a glowing timer showing twenty minutes, warm morning light, top-down, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मुफ़्त ऑनलाइन पाठ्यक्रम और एआई ट्यूटर के सहारे यह शुरुआत आज ही हो सकती है।",
+   "en": "With free online courses and AI tutors you could begin today itself.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "student learning on a laptop in a bright room, soft focus, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एक छोटी आदत, साल भर बाद तुम्हें भीड़ से बिल्कुल अलग खड़ा कर सकती है।",
+   "en": "One small habit could set you apart from the crowd a year from now.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "person standing on a hill at sunrise looking at a distant city, golden light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "लेकिन मेरे एक परीक्षण में एक गोदाम के सारे रोबोट अचानक एक साथ रुक गए।",
+   "en": "But in one of my tests, every robot in a warehouse suddenly stopped together.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a vast dark warehouse with rows of motionless robots, red standby lights, cinematic haze, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वजह आज शाम खुलेगी, और वह तुम्हारी नौकरी से भी जुड़ी है।",
+   "en": "The reason comes tonight, and it is tied to your own job.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light facing a frozen robot line in a warehouse, amber eye light, ominous shadows, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

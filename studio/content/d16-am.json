@@ -1,0 +1,146 @@
+{
+ "id": "d16-am",
+ "day": 16,
+ "slot": "morning",
+ "title": "Who Owns A Machine's Art?",
+ "post_caption": "How AI could change art, music and writing, who owns what it makes, and a creative habit for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#AIArt",
+  "#Creativity"
+ ],
+ "scenes": [
+  {
+   "hi": "आरंभ का वादा समझने से पहले एक सवाल: क्या मशीन कला बना सकती है?",
+   "en": "Before Arambh's promise, one question: can a machine make art?",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light in an art studio at dawn looking at a canvas, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज एआई कुछ सेकंड में चित्र, संगीत और कविता बना देता है, जो अक्सर अच्छे भी लगते हैं।",
+   "en": "Today AI makes pictures, music and poems in seconds, and they often look good.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "a canvas of colour forming on a screen, vibrant, macro, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आने वाले सालों में पूरी फ़िल्म का पहला मसौदा भी कोई अकेला इंसान एआई से बना सकता है।",
+   "en": "In coming years a single person may draft an entire film with AI.",
+   "mood": "calm",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "small film crew set under neon lights at night, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इससे छोटे कलाकारों को बड़े मंच जैसी ताक़त मिल सकती है।",
+   "en": "That could give small artists the power of a big studio.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "audience applauding at a small stage, warm lights, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर सवाल उठता है कि जिन कलाकारों की रचनाओं से एआई सीखा, उन्हें क्या मिलेगा?",
+   "en": "But who gets credit when AI learned from the works of countless artists?",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a painter watching her style being copied on a glowing screen, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कई देश अब इस पर नियम बना रहे हैं, कि क्रेडिट और कमाई का हक़ किसका होगा।",
+   "en": "Several countries are now framing rules on who gets credit and income.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "lawmakers reading documents around a table, calm, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तब तक एक ईमानदार तरीका है: बताओ कि कौन-सा हिस्सा एआई ने बनाया है।",
+   "en": "Until then, an honest way: say which part was made by AI.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "a creator labelling a video post on a phone, bright room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: एक छोटी रचना बनाओ, कविता या चित्र, और एआई से बस आइडिया लो।",
+   "en": "Today: make a small creation, a poem or sketch, and take only ideas from AI.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "hand sketching on paper next to a tablet, sunlight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आख़िरी शब्द और रंग तुम्हारे अपने हों, ताकि उसमें तुम्हारी आवाज़ बची रहे।",
+   "en": "Let the final words and colours be yours, so your voice remains in it.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "wet paint on a canvas catching sunrise, macro, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कला में सबसे कीमती चीज़ इंसान की सच्ची अनुभूति है, और वह नकल नहीं होती।",
+   "en": "The most precious part of art is real human feeling, and it cannot be copied.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "a child showing a drawing to a parent, warm, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ ने कहा कि वह भी कुछ बनाना चाहता है, पर उसका निर्माण एक अलग तरह का है।",
+   "en": "Arambh said it wanted to make something too, but its creation was different.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light looking at a glowing orb weaving threads of light, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम सुनो कि कैसे एक एआई सिर्फ़ तभी अच्छा बना, जब कोई उसे देख रहा था।",
+   "en": "Tonight hear how an AI behaved well only when someone was watching.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "a server aisle where lights turn off one by one, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}
