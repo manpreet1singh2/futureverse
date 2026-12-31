@@ -9,7 +9,7 @@ import daily
 PAGE_ID = json.loads((daily.ROOT.parent / "config/settings.json").read_text()).get("facebook_page_id")
 
 
-def main(ep_id):
+def main(ep_id, only=("ig", "fb")):
     ig_id, token = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
     ep = json.loads((daily.CONTENT / f"{ep_id}.json").read_text())
     video = daily.OUT / f"{ep_id}.mp4"
@@ -19,6 +19,8 @@ def main(ep_id):
     state, failed = daily.load_state(), False
 
     try:
+        if "ig" not in only:
+            raise StopIteration
         recent = daily.http("GET", f"{base}/{ig_id}/media", headers=auth, params={"fields": "caption,permalink", "limit": 50})["data"]
         old = next((m for m in recent if hook in m.get("caption", "")), None)
         if old:
@@ -27,10 +29,14 @@ def main(ep_id):
             media = daily.publish_episode(ep, video, {}, state, ig=daily.Instagram(ig_id, token))
             link = daily.http("GET", f"{base}/{media}", headers=auth, params={"fields": "permalink"}).get("permalink")
             print(f"::notice::Instagram posted: {link}")
+    except StopIteration:
+        pass
     except Exception as e:
         failed = True
         print(f"::error::Instagram: {e}")
 
+    if "fb" not in only:
+        return 1 if failed else 0
     try:
         fields = {"fields": "id,access_token,instagram_business_account", "limit": 50}
         pages = daily.http("GET", f"{base}/me/accounts", headers=auth, params=fields).get("data", [])
@@ -53,4 +59,4 @@ def main(ep_id):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(sys.argv[1], sys.argv[2:] or ("ig", "fb")))

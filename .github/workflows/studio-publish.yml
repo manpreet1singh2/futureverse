@@ -15,4 +15,4 @@ jobs:
       - env:
           IG_USER_ID: ${{ vars.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-        run: python3 studio/ci_publish.py "$(cat studio/publish.txt)"
+        run: python3 studio/ci_publish.py $(cat studio/publish.txt)   # episode id, then optionally ig and/or fb

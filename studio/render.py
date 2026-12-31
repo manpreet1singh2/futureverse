@@ -351,8 +351,8 @@ def render(episode_id):
     enc = subprocess.Popen(
         [ffmpeg(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
          "-i", str(work / "mix.wav"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-         "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR), "-ac", "2",
-         "-movflags", "+faststart", "-shortest", str(partial)], stdin=subprocess.PIPE)
+         "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", str(SR), "-ac", "2", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0",
+         "-movflags", "+faststart", "-use_editlist", "0", "-shortest", str(partial)], stdin=subprocess.PIPE)
     frame_no, moves = 0, 0
     for i, (start, end, say, said) in enumerate(spans):
         s, (kind, path) = scenes[i], plan[i]
