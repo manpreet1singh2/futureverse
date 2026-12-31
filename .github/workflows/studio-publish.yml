@@ -1,0 +1,19 @@
+# Publishes the video named in studio/publish.txt. Runs only when the `publish` branch is pushed.
+name: Studio publish
+on:
+  push:
+    branches: [publish]
+permissions: {contents: read}
+concurrency: {group: studio-publish, cancel-in-progress: false}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: command -v ffmpeg || { sudo apt-get update -q && sudo apt-get install -yq ffmpeg; }
+      - env:
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python3 studio/ci_publish.py $(cat studio/publish.txt)   # episode id, then optionally ig and/or fb
