@@ -39,6 +39,7 @@ def main(slot):
         ig_id, token = os.environ["IG_USER_ID"], os.environ["IG_ACCESS_TOKEN"]
         try:
             os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"] = facebook_page(ig_id, token)
+            print(f"::add-mask::{os.environ['FB_PAGE_TOKEN']}")
         except Exception as e:      # Instagram still goes out
             print(f"::warning::Facebook is not reachable: {e}")
         key = daily.slot_key(slot)
@@ -63,7 +64,13 @@ def main(slot):
     if 0 < wait < 2 * 3600:
         print(f"Ready. Posting at {due:%H:%M}.", flush=True)
         time.sleep(wait)
-    return daily.main([slot])
+    code = daily.main([slot])
+    if not os.environ.get("FB_PAGE_TOKEN"):      # Facebook is still owed: leave the slot open for the retry runs
+        state = daily.load_state()
+        state.get("days", {}).get(daily.slot_key(slot), {}).pop("done", None)
+        daily.save_state(state)
+        return 1
+    return code
 
 
 if __name__ == "__main__":

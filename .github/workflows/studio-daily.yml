@@ -1,10 +1,10 @@
-# Two Reels a day, made and posted entirely on GitHub. Times are IST: ready about 07:10 / 18:10, posted at 08:00 / 19:00.
+# Two Reels a day, made and posted entirely on GitHub. Times are IST: started about 06:07 / 17:07, posted at 08:00 / 19:00.
 # The later runs are retries and do nothing when the slot is already posted. Emergency stop: variable STUDIO=off.
 name: Studio daily
 on:
   schedule:
-    - cron: '37 1,3,4,6 * * *'       # morning
-    - cron: '37 12,14,15,17 * * *'   # evening
+    - cron: '37 0,2,4,6 * * *'       # morning
+    - cron: '37 11,13,15,17 * * *'   # evening
   workflow_dispatch:
     inputs:
       slot: {type: choice, options: [morning, evening], default: evening}
@@ -23,7 +23,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q edge-tts pillow numpy static-ffmpeg
-      - run: git fetch -q --depth 1 origin studio-state && git show FETCH_HEAD:state.json > studio/state.json || echo "no saved state yet"
+      # only a missing branch may start empty: any other failure stops the run, or it could post twice
+      - run: |
+          rc=0; git ls-remote -q --exit-code origin refs/heads/studio-state >/dev/null || rc=$?
+          if [ $rc = 2 ]; then echo "no saved state yet"; exit 0; fi
+          [ $rc = 0 ] && git fetch -q --depth 1 origin studio-state && git show FETCH_HEAD:state.json > studio/state.json
+      - uses: actions/cache@v4
+        with: {path: studio/assets/clips/*.mp4, key: "studio-clips-${{ hashFiles('studio/assets/clips/index.json') }}"}
       - env:
           IG_USER_ID: ${{ vars.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -31,7 +37,7 @@ jobs:
           PUBLISH: ${{ (github.event_name == 'schedule' || inputs.publish) && 'on' || 'off' }}
           CRON: ${{ github.event.schedule }}
         run: |
-          if [ -z "$SLOT" ]; then case "$CRON" in *" 1,3,4,6 "*) SLOT=morning;; *) SLOT=evening;; esac; fi
+          if [ -z "$SLOT" ]; then case "$CRON" in *" 0,2,4,6 "*) SLOT=morning;; *) SLOT=evening;; esac; fi
           python studio/ci_daily.py "$SLOT"
       - if: always()
         run: |

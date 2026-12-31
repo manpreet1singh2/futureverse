@@ -123,6 +123,9 @@ class T(unittest.TestCase):
         from datetime import datetime
         self.assertEqual(daily.slot_key("evening", datetime(2027, 1, 2, 7)), "2027-01-01-evening")
         self.assertEqual(daily.slot_key("morning", datetime(2027, 1, 2, 12)), "2027-01-02-morning")
+        self.assertEqual(daily.slot_key("morning", datetime(2027, 1, 2, 6, 7)), "2027-01-02-morning")
+        self.assertEqual(daily.slot_key("evening", datetime(2027, 1, 2, 17, 7)), "2027-01-02-evening")
+        self.assertEqual(daily.slot_key("evening", datetime(2027, 1, 3, 0, 30)), "2027-01-02-evening")
 
     def test_one_reel_per_slot_per_day(self):
         env = {"PUBLISH": "on", "IG_USER_ID": "a", "IG_ACCESS_TOKEN": "b"}

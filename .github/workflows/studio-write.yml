@@ -1,0 +1,30 @@
+# Writes new episodes with a free LLM when fewer than 8 are unposted, and commits them to main. Does nothing without a key.
+name: Studio write
+on:
+  schedule:
+    - cron: '17 20 * * *'
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: studio-write, cancel-in-progress: false}
+jobs:
+  write:
+    if: vars.STUDIO != 'off'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: git fetch -q --depth 1 origin studio-state && git show FETCH_HEAD:state.json > studio/state.json || echo "no saved state yet"
+      - run: python studio/ci_write.py
+      - run: |
+          git add studio/content
+          git diff --cached --quiet && { echo "Nothing new."; exit 0; }
+          git -c user.name=studio -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "New studio episodes"
+          git pull -q --rebase origin main
+          git push origin HEAD:main

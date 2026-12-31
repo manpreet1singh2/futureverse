@@ -75,9 +75,9 @@ def pick(slot, state, platforms=("ig",), fresh=False):
 
 
 def slot_key(slot, now=None):
-    """The day this run belongs to: a run before the slot's hour (missed while asleep) counts for the day before."""
+    """The day this run belongs to: a run long before the slot's hour (a late retry after midnight) counts for the day before."""
     now = now or datetime.now()
-    return f"{(now - timedelta(hours=SLOT_HOUR[slot])).date()}-{slot}"
+    return f"{(now - timedelta(hours=SLOT_HOUR[slot] - 3)).date()}-{slot}"      # up to 3 h early still counts as today
 
 
 def notify(text):
