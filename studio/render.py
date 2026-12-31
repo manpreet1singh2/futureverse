@@ -2,7 +2,7 @@
 
     .venv-studio/bin/python studio/render.py d01-am
 """
-import asyncio, hashlib, json, math, random, subprocess, sys, time, wave
+import asyncio, hashlib, json, math, random, subprocess, sys, time, wave, urllib.request
 from pathlib import Path
 
 import numpy as np
@@ -124,19 +124,35 @@ def put(dst, src, at, gain):
 
 
 # ---- pictures ------------------------------------------------------------
+def image_path(prompt):
+    """Pictures are filed by their prompt, so GitHub (no GPU) finds the ones the Mac made."""
+    return HERE / "assets/images" / f"{tag(prompt)}.jpg"
+
+
 def make_images(jobs):
-    """jobs: [(prompt, path, seed)]. One model load for all of them."""
+    """jobs: [(prompt, path, seed)]. One model load for all of them. Without the image model, a saved picture stands in."""
     jobs = [j for j in jobs if not j[1].exists()]
     if not jobs:
         return
-    from mflux.models.common.config.model_config import ModelConfig
-    from mflux.models.flux2.variants import Flux2Klein
+    try:
+        from mflux.models.common.config.model_config import ModelConfig
+        from mflux.models.flux2.variants import Flux2Klein
+    except ImportError:
+        saved = sorted((HERE / "assets/images").glob("*.jpg"))
+        if not saved:
+            raise RuntimeError("no pictures saved and no image model here")
+        for prompt, path, seed in jobs:
+            print(f"::warning::picture missing, a saved one stands in: {prompt[:60]}")
+            path.write_bytes(saved[seed % len(saved)].read_bytes())
+        return
     model = Flux2Klein(model_config=ModelConfig.flux2_klein_4b(), model_path=IMAGE_MODEL)
     for k, (prompt, path, seed) in enumerate(jobs, 1):
         print(f"image {k}/{len(jobs)}", flush=True)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        part = path.with_suffix(".part.jpg")
         model.generate_image(seed=seed, prompt=prompt + STYLE, width=768, height=1344, guidance=1.0,
-                             num_inference_steps=4, scheduler="flow_match_euler_discrete").image.save(path.with_suffix(".part.png"))
-        path.with_suffix(".part.png").replace(path)
+                             num_inference_steps=4, scheduler="flow_match_euler_discrete").image.save(part, quality=90)
+        part.replace(path)
     del model
     import gc, mlx.core as mx
     gc.collect()
@@ -144,15 +160,31 @@ def make_images(jobs):
 
 
 def clip_library():
+    """tag -> clip files. A clip that is not on disk is fetched from Mixkit when first used."""
     p = HERE / "assets/clips/index.json"
-    if not p.exists():
-        return {}
     lib = {}
-    for c in json.loads(p.read_text()):
-        f = HERE / "assets/clips" / c["file"]
-        if f.exists():
-            lib.setdefault(c["tag"], []).append(f)
+    for c in json.loads(p.read_text()) if p.exists() else []:
+        lib.setdefault(c["tag"], []).append(HERE / "assets/clips" / c["file"])
     return lib
+
+
+def fetch_clip(path):
+    """True when the footage is on disk."""
+    if path.exists():
+        return True
+    number = path.stem.rsplit("_", 1)[1]
+    for size in ("1080", "720"):
+        try:
+            url = f"https://assets.mixkit.co/videos/{number}/{number}-{size}.mp4"
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=120) as r:
+                part = path.with_suffix(".part")
+                part.write_bytes(r.read())
+                part.replace(path)
+            return True
+        except OSError:
+            pass
+    print(f"::warning::clip not available: {path.name}")
+    return False
 
 
 def cover(im, scale=1.0):
@@ -313,13 +345,14 @@ def render(episode_id):
     day = ep.get("day", 1) * 2 + (ep.get("slot") == "evening")
     for i, s in enumerate(scenes):
         vis = s["visual"]
-        pool = [c for c in lib.get(vis.get("tag"), []) if c not in used] if vis["type"] == "clip" else []
-        if pool:
-            clip = pool[(day + i) % len(pool)]
+        pool = lib.get(vis.get("tag"), []) if vis["type"] == "clip" else []
+        fresh = [c for c in pool if c not in used] or pool
+        clip = fresh[(day + i) % len(fresh)] if fresh else None
+        if clip and fetch_clip(clip):
             used.add(clip)
             plan.append(("clip", clip))
         else:
-            plan.append(("image", work / f"s{i:02}-{tag(vis['prompt'])}.png"))
+            plan.append(("image", image_path(vis["prompt"])))
     make_images([(scenes[i]["visual"]["prompt"], path, day * 100 + i) for i, (kind, path) in enumerate(plan) if kind == "image"])
 
     print("audio", flush=True)

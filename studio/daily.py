@@ -185,7 +185,8 @@ def wait_idle(tries=20, pause=60, sleep=time.sleep):
 
 
 def render(ep_id, python=None):
-    py = python or str(ROOT.parent / ".venv-studio/bin/python")
+    venv = ROOT.parent / ".venv-studio/bin/python"
+    py = python or (str(venv) if venv.exists() else sys.executable)
     subprocess.run([py, str(ROOT / "render.py"), ep_id], check=True)
 
 
@@ -425,7 +426,7 @@ def main(argv):
             save_state(state)
             tidy(state, ep["id"])
             following = pick(slot, state, plats, fresh=True)      # film the next one now, so it goes out on time
-            if following:
+            if following and not os.environ.get("GITHUB_ACTIONS"):      # a runner is thrown away afterwards
                 ensure_video(following)
             else:
                 notify(f"That was the last {slot} episode. Add new ones.")
