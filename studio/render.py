@@ -350,9 +350,11 @@ def render(episode_id):
     partial = out.with_suffix(".part.mp4")
     enc = subprocess.Popen(
         [ffmpeg(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-         "-i", str(work / "mix.wav"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-         "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", str(SR), "-ac", "2", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0",
-         "-movflags", "+faststart", "-use_editlist", "0", "-shortest", str(partial)], stdin=subprocess.PIPE)
+         "-i", str(work / "mix.wav"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+         # 720p at 3 Mbps: Instagram refused the 1080p uploads of d01-am and accepted this
+         "-vf", "scale=720:1280", "-c:v", "libx264", "-preset", "medium", "-profile:v", "high", "-crf", "23",
+         "-maxrate", "3M", "-bufsize", "6M", "-pix_fmt", "yuv420p", "-g", "60", "-c:a", "aac", "-b:a", "128k", "-ar", str(SR), "-ac", "2",
+         "-movflags", "+faststart", "-map_metadata", "-1", "-shortest", str(partial)], stdin=subprocess.PIPE)
     frame_no, moves = 0, 0
     for i, (start, end, say, said) in enumerate(spans):
         s, (kind, path) = scenes[i], plan[i]
