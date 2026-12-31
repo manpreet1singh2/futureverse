@@ -160,6 +160,14 @@ class T(unittest.TestCase):
                    "3 node node_modules/.bin/next build\n")
         self.assertEqual(daily.busy(listing), ["3 node node_modules/.bin/next build"])
 
+    def test_github_records_only_confirmed_platforms(self):
+        ep = daily.episodes("morning")[0]
+        with mock.patch.object(daily.github, "publish", return_value={"ig": "u"}):
+            self.assertFalse(daily.publish_github(ep, self.v, self.s))
+        with mock.patch.object(daily.github, "publish", return_value={"fb": "v"}) as again:
+            self.assertTrue(daily.publish_github(ep, self.v, self.s))
+        self.assertEqual(again.call_args.args[2], ["fb"])
+
     def test_lock_exclusive(self):
         with daily.lock(self.d / "l"):
             with self.assertRaises(daily.Fatal):

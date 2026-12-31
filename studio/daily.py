@@ -5,6 +5,8 @@ from contextlib import contextmanager
 from datetime import datetime, timedelta
 from pathlib import Path
 
+import github
+
 ROOT = Path(__file__).resolve().parent
 CONTENT, OUT, WORK = ROOT / "content", ROOT / "out", ROOT / "work"
 STATE, ENV = ROOT / "state.json", ROOT / ".env"
@@ -338,6 +340,22 @@ def publish_facebook(ep, video, state, fb):
     return vid
 
 
+def publish_github(ep, video, state):
+    """Posts through the repository's workflow. True once both platforms have the episode."""
+    need = [p for p in ("ig", "fb") if not settled(state, ep["id"], p)]
+    try:
+        done = github.publish(ep["id"], video, need) if need else {}
+    except Exception as e:
+        print(f"ERROR (GitHub): {e}", file=sys.stderr)
+        return False
+    for p, link in done.items():
+        record = state if p == "ig" else state["fb"]
+        record["posted"][ep["id"]] = {"url": link, "ts": datetime.now().isoformat()}
+        print(f"{p}: posted {ep['id']} {link}")
+    save_state(state)
+    return set(need) <= set(done)
+
+
 def platforms(env):
     """Enabled platforms from credentials; a half-set pair is an error, not a silent skip."""
     out = []
@@ -359,8 +377,9 @@ def main(argv):
         with lock():
             state = load_state()
             env = {**load_env(), **{k: v for k, v in os.environ.items() if k in ENV_KEYS}}
-            live = env.get("PUBLISH", "").lower() == "on" and "--dry" not in argv
-            plats = platforms(env) if live else []
+            mode = env.get("PUBLISH", "").lower()
+            live = mode in ("on", "github") and "--dry" not in argv
+            plats = (["ig", "fb"] if mode == "github" else platforms(env)) if live else []
             if live and not plats:
                 raise Fatal("PUBLISH=on but no credentials in studio/.env (IG_USER_ID + IG_ACCESS_TOKEN and/or FB_PAGE_ID + FB_PAGE_TOKEN)")
             key = slot_key(slot)
@@ -381,13 +400,18 @@ def main(argv):
             state["days"][key] = {"ep": ep["id"]}
             save_state(state)
             failed = False
-            if "ig" in plats and not settled(state, ep["id"], "ig"):
+            if mode == "github":
+                failed = not publish_github(ep, video, state)
+                plats_here = []
+            else:
+                plats_here = plats
+            if "ig" in plats_here and not settled(state, ep["id"], "ig"):
                 try:
                     print(f"Instagram: posted {ep['id']}, media id {publish_episode(ep, video, env, state)}")
                 except Exception as e:      # whatever goes wrong here, Facebook still gets its turn
                     failed = True
                     print(f"ERROR (Instagram): {e}", file=sys.stderr)
-            if "fb" in plats and not settled(state, ep["id"], "fb"):
+            if "fb" in plats_here and not settled(state, ep["id"], "fb"):
                 try:
                     fb = Facebook(env["FB_PAGE_ID"], env["FB_PAGE_TOKEN"])
                     print(f"Facebook: posted {ep['id']}, video id {publish_facebook(ep, video, state, fb)}")

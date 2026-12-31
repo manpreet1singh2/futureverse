@@ -50,11 +50,11 @@ def main(ep_id, only=("ig", "fb")):
         recent = daily.http("GET", f"{base}/{ig_id}/media", headers=auth, params={"fields": "caption,permalink", "limit": 50})["data"]
         old = next((m for m in recent if hook in m.get("caption", "")), None)
         if old:
-            print(f"Instagram: already posted {old.get('permalink')}")
+            print(f"::notice::DONE ig {old.get('permalink')}")
         else:
             media = instagram(ep, video, state, daily.Instagram(ig_id, token))
             link = daily.http("GET", f"{base}/{media}", headers=auth, params={"fields": "permalink"}).get("permalink")
-            print(f"::notice::Instagram posted: {link}")
+            print(f"::notice::DONE ig {link}")
     except StopIteration:
         pass
     except Exception as e:
@@ -74,10 +74,10 @@ def main(ep_id, only=("ig", "fb")):
         pauth = {"Authorization": f"Bearer {page['access_token']}"}
         reels = daily.http("GET", f"{base}/{page['id']}/video_reels", headers=pauth, params={"fields": "description", "limit": 50})["data"]
         if any(hook in r.get("description", "") for r in reels):
-            print("Facebook: already posted")
+            print("::notice::DONE fb")
         else:
             vid = daily.publish_facebook(ep, video, state, daily.Facebook(page["id"], page["access_token"]))
-            print(f"::notice::Facebook posted: https://www.facebook.com/reel/{vid}")
+            print(f"::notice::DONE fb https://www.facebook.com/reel/{vid}")
     except Exception as e:
         failed = True
         print(f"::error::Facebook: {e}")
