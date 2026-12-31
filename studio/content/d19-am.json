@@ -1,0 +1,145 @@
+{
+ "id": "d19-am",
+ "day": 19,
+ "slot": "morning",
+ "title": "The Rules Of Tomorrow",
+ "post_caption": "How governments and societies may regulate AI in coming years, what good rules look like, and how you can take part today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#AIRegulation",
+  "#Policy"
+ ],
+ "scenes": [
+  {
+   "hi": "आरंभ का दरवाज़ा अभी बंद है, तो पहले उन नियमों की बात जो उसके जैसी प्रणालियों पर लगेंगे।",
+   "en": "Arambh's gate is still closed, so first the rules that may apply to systems like it.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light in a vast quiet hall with tall windows, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कई देश आज एआई के लिए नियम बना रहे हैं, पर अलग-अलग तरीकों से।",
+   "en": "Many countries are framing AI rules today, but in different ways.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "government buildings in daylight with flags, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आने वाले सालों में साझा अंतरराष्ट्रीय समझौते भी बन सकते हैं, क्योंकि एआई सीमाएँ नहीं मानता।",
+   "en": "In coming years shared international agreements could appear, because AI ignores borders.",
+   "mood": "reveal",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "glowing network lines crossing a world map in the dark, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अच्छे नियम खतरे के हिसाब से बनते हैं: ज़्यादा जोखिम पर ज़्यादा कड़ी जाँच।",
+   "en": "Good rules scale with risk: stricter checks for higher risk.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "a panel grading checks from green to red, bright room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उनमें पारदर्शिता चाहिए, ताकि लोग जान सकें कि कोई फ़ैसला एआई ने लिया या इंसान ने।",
+   "en": "They need transparency so people know whether AI or a human took a decision.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a glass door through which a process is visible, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "और शिकायत का रास्ता चाहिए, ताकि गलत फ़ैसले का शिकार इंसान सुनवाई पा सके।",
+   "en": "And a way to complain, so someone harmed by a wrong decision can be heard.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "a person speaking to an official at a desk, daylight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "बहुत ढीले नियम खतरा बढ़ाते हैं, और बहुत कड़े नियम अच्छे नवाचार को रोक सकते हैं।",
+   "en": "Too loose rules raise danger, and too strict ones can block good innovation.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a balance scale with light on one side and darkness on the other, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: अपने क्षेत्र के किसी एक एआई नियम या दिशानिर्देश के बारे में पढ़ो।",
+   "en": "Today: read about one AI rule or guideline in your region.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person reading a government page on a phone, morning, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगर कोई बात खटके, तो अपने जनप्रतिनिधि या मंच तक अपनी राय पहुँचाओ।",
+   "en": "If something troubles you, send your opinion to your representative or a public forum.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "citizens in a peaceful town meeting, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "नियम हमेशा ऊपर से नहीं आते, कई बार वे सजग नागरिकों की आवाज़ से बनते हैं।",
+   "en": "Rules do not always come from above; often they grow from alert citizens' voices.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "a crowd with raised hands facing sunrise, silhouettes, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तभी मैंने देखा कि आरंभ का दरवाज़ा अपने आप थोड़ा-सा खुल गया है।",
+   "en": "Then I saw that Arambh's gate had opened slightly by itself.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light noticing a thin line of light under a door, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम सुनो कि एक वैश्विक समझौता कैसे एक अजीब ठहराव में बदल गया।",
+   "en": "Tonight: how a global agreement turned into a strange pause.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "space",
+    "prompt": "earth from space with glowing network threads, dramatic, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

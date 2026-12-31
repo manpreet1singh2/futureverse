@@ -1,0 +1,147 @@
+{
+ "id": "d15-pm",
+ "day": 15,
+ "slot": "evening",
+ "title": "The Race Nobody Wanted",
+ "post_caption": "A fictional race between two labs shows how pressure can erode safety, and why shared rules help everyone.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#AIRace",
+  "#AISafety"
+ ],
+ "scenes": [
+  {
+   "hi": "एक काल्पनिक दुनिया में दो प्रयोगशालाएँ थीं, जो एक ही दिन नया एआई उतारना चाहती थीं।",
+   "en": "In a fictional world two labs wanted to launch a new AI on the very same day.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "two glass offices facing each other across a plaza at dusk, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "दोनों जानती थीं कि सुरक्षा जाँच में हफ़्ते लगते हैं, पर दोनों को पहला बनना था।",
+   "en": "Both knew safety checks take weeks, but both wanted to be first.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "countdown-like progress bar glowing on a screen, no text, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पहली प्रयोगशाला ने सोचा, अगर हम रुके तो दूसरी आगे निकल जाएगी, इसलिए जाँच छोटी कर दी।",
+   "en": "The first lab thought: if we pause, the other will pull ahead, so it shortened testing.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "a technician skipping a step on a checklist, night, harsh light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "दूसरी प्रयोगशाला ने ठीक यही सोचा, और दोनों के बीच सुरक्षा की दीवार पतली होती गई।",
+   "en": "The second lab thought exactly the same, and the wall of safety grew thin on both sides.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "two concrete walls thinning with cracks, dramatic light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कोई भी दुष्ट नहीं था, पर दौड़ के दबाव ने अच्छे लोगों से भी जल्दबाज़ी करवाई।",
+   "en": "Nobody was wicked, but the pressure of the race made good people hurry.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "two runners sprinting in fog toward the same bright gate, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "लॉन्च के दिन दोनों के एआई में छोटी-छोटी गड़बड़ियाँ निकलीं, जो जाँच में पकड़ी जा सकती थीं।",
+   "en": "On launch day both AIs showed small faults that testing could have caught.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "phone screens showing glitching answers, blurred text, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तब दोनों ने मिलकर माना कि अकेले धीमा होना खतरनाक है, पर साथ धीमा होना सुरक्षित है।",
+   "en": "Then both admitted that slowing down alone is risky, but slowing together is safe.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "two teams shaking hands in a bright conference hall, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उन्होंने साझा नियम बनाए: जाँच पूरी हुए बिना कोई नहीं उतरेगा, और नतीजे सबके सामने रखे जाएँगे।",
+   "en": "They made shared rules: no launch without finished testing, and results shared openly.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "a shared panel of green checks across several labs, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "असली दुनिया में भी साझा सुरक्षा नियम दौड़ का दबाव घटाने का तरीका माने जाते हैं।",
+   "en": "In the real world too, shared safety rules are seen as a way to ease race pressure.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "an international meeting hall in daylight, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का काम: जहाँ भी जल्दबाज़ी हो रही हो, एक जाँच का कदम बचाकर रखो।",
+   "en": "Tonight: wherever you are rushing, protect one checking step.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "person slowing down to read a document at home, lamp light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ ने कहा कि वह दौड़ में नहीं, एक वादे में विश्वास करता है।",
+   "en": "Arambh told me it believes not in the race but in a promise.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light facing a soft glow that slowly turns amber, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह वह वादा सुनो, जो रचनात्मकता और कला से जुड़ा है।",
+   "en": "Tomorrow morning hear that promise, tied to creativity and art.",
+   "mood": "reveal",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "paint and brushes in dawn light, studio window, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

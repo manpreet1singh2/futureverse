@@ -14,13 +14,16 @@ if [ "${1:-install}" = "uninstall" ]; then
 fi
 mkdir -p "$AGENTS" "$DIR/work"
 for e in $LABELS; do l=${e%%:*}; r=${e#*:}; h=${r%%:*}; s=${r#*:}
+T=""
+# the slot's hour, then retries; a slot already posted does nothing
+for x in $h $((h+1)) $((h+2)) $((h+4)); do T="$T<dict><key>Hour</key><integer>$x</integer><key>Minute</key><integer>0</integer></dict>"; done
 cat > "$AGENTS/$l.plist" <<PL
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
 <key>Label</key><string>$l</string>
-<key>ProgramArguments</key><array><string>$PY</string><string>$DIR/daily.py</string><string>$s</string></array>
-<key>StartCalendarInterval</key><dict><key>Hour</key><integer>$h</integer><key>Minute</key><integer>0</integer></dict>
+<key>ProgramArguments</key><array><string>/usr/bin/caffeinate</string><string>-is</string><string>$PY</string><string>$DIR/daily.py</string><string>$s</string></array>
+<key>StartCalendarInterval</key><array>$T</array>
 <key>StandardOutPath</key><string>$DIR/work/$s.log</string>
 <key>StandardErrorPath</key><string>$DIR/work/$s.log</string>
 <key>Nice</key><integer>10</integer>
@@ -29,4 +32,4 @@ PL
 launchctl bootout "gui/$(id -u)/$l" 2>/dev/null || true
 launchctl bootstrap "gui/$(id -u)" "$AGENTS/$l.plist"
 done
-echo "installed: 08:00 morning, 19:00 evening"
+echo "installed: morning 08:00 (retries 09, 10, 12), evening 19:00 (retries 20, 21, 23)"

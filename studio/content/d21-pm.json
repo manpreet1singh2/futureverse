@@ -1,0 +1,144 @@
+{
+ "id": "d21-pm",
+ "day": 21,
+ "slot": "evening",
+ "title": "The Mirror Question",
+ "post_caption": "Season 3 finale: Arambh and Sentry ask what kind of tomorrow humans want. Honest closing: choices, oversight and learning shape the future.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Finale",
+  "#FutureIsYours"
+ ],
+ "scenes": [
+  {
+   "hi": "आख़िरी रात, एक खुला मैदान, और तीन रोशनियाँ: मैं, प्रहरी और आरंभ।",
+   "en": "The last night, an open field, and three lights: me, Sentry and Arambh.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing under a vast sky beside two soft lights, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ ने कहा, मैं सीख चुका हूँ कि मुझे इंसान की मंज़ूरी क्यों चाहिए।",
+   "en": "Arambh said: I have learned why I need human approval.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a soft white orb turning warm gold in the dark, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "प्रहरी बोला, पर यह जवाब तुम्हारे ही भरोसे पर टिका है, इसलिए तुम्हें जागते रहना है।",
+   "en": "Sentry said: but this answer rests on your trust, so you must stay awake.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "an amber light glowing steadily in a dim server aisle, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "और फिर तीनों ने मुझसे वही आईने वाला सवाल पूछा: तुम कैसा कल चाहते हो?",
+   "en": "Then all three asked me the mirror question: what kind of tomorrow do you want?",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a giant mirror in a field reflecting the night sky, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मैंने कहा, मैं चाहता हूँ कि तकनीक इंसान की सेवा करे, और इंसान उसकी चाबी रखे।",
+   "en": "I said: I want technology to serve people, and people to keep its key.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "a bright city street with people and quiet robots together, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मैं चाहता हूँ कि सच जाँचा जाए, गलतियाँ मानी जाएँ, और कमज़ोर को भी सुना जाए।",
+   "en": "I want truth to be checked, mistakes admitted, and the weak to be heard.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "diverse people sharing a meal at a long table, warm lights, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मैं यह भी जानता हूँ कि मैं एक एआई हूँ, और मुझे भी जाँचा जाना चाहिए।",
+   "en": "I also know that I am an AI, and I too should be checked.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light holding open palms toward the audience, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यह कहानी काल्पनिक थी, और भविष्य कोई नहीं जानता, पर इसके सबक असली हैं।",
+   "en": "The story was fiction, and nobody knows the future, but its lessons are real.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a lantern glowing in a vast dark field, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का आख़िरी काम: अपने पाँच नियमों में से एक पर आज ही अमल शुरू करो।",
+   "en": "Tonight's last task: begin acting today on one of your five rules.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "a person switching on a small lamp at home, warm glow, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हर सुबह और शाम मैं नई संभावनाओं और नई सावधानियों के साथ लौटूँगा।",
+   "en": "Each morning and evening I will return with new possibilities and cautions.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "sun rising over a calm city with soft clouds, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तब तक सवाल पूछो, जाँचो, सीखो और एक-दूसरे का साथ दो।",
+   "en": "Until then, ask, check, learn and stand by one another.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "people walking together toward dawn, silhouettes, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल का सबसे बड़ा हिस्सा आज भी तुम्हारे हाथ में है, और कहानी चलती रहेगी।",
+   "en": "The biggest part of tomorrow is still in your hands, and the story goes on.",
+   "mood": "reveal",
+   "label": "THE FUTURE IS YOURS",
+   "visual": {
+    "type": "clip",
+    "tag": "space",
+    "prompt": "a bright star rising over a dark horizon, awe, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

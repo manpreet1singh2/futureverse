@@ -2,7 +2,7 @@
 
     .venv-studio/bin/python studio/render.py d01-am
 """
-import asyncio, json, math, random, subprocess, sys, time, wave
+import asyncio, hashlib, json, math, random, subprocess, sys, time, wave
 from pathlib import Path
 
 import numpy as np
@@ -39,9 +39,14 @@ async def _say(text, out):
                 f.write(chunk["data"])
 
 
+def tag(text):
+    return hashlib.sha1(text.encode()).hexdigest()[:8]
+
+
 def speak(text, work, i):
     """48 kHz mono speech with silence trimmed. A failed or empty line stops the render."""
-    mp3, wav = work / f"v{i:02}.mp3", work / f"v{i:02}.wav"
+    name = f"v{i:02}-{tag(text)}"      # an edited line gets a new voice file
+    mp3, wav, part = work / f"{name}.mp3", work / f"{name}.wav", work / f"{name}.part.wav"
     if not wav.exists():
         for attempt in range(8):      # the voice service drops connections now and then
             try:
@@ -53,11 +58,11 @@ def speak(text, work, i):
                 time.sleep(min(60, 3 * 2 ** attempt))
         trim = "silenceremove=start_periods=1:start_threshold=-50dB"
         ff("-i", mp3, "-af", f"{trim},areverse,{trim},areverse,highpass=f=65,"
-           "acompressor=threshold=-18dB:ratio=2.5:attack=8:release=150:makeup=2", "-ar", SR, "-ac", 1, wav)
-    audio = read_wav(wav)
-    if len(audio) < SR // 2:
-        raise RuntimeError(f"voice line {i} is empty")
-    return audio
+           "acompressor=threshold=-18dB:ratio=2.5:attack=8:release=150:makeup=2", "-ar", SR, "-ac", 1, part)
+        if len(read_wav(part)) < SR // 2:
+            raise RuntimeError(f"voice line {i} is empty")
+        part.replace(wav)      # only a complete file is ever cached
+    return read_wav(wav)
 
 
 def read_wav(p):
@@ -130,7 +135,8 @@ def make_images(jobs):
     for k, (prompt, path, seed) in enumerate(jobs, 1):
         print(f"image {k}/{len(jobs)}", flush=True)
         model.generate_image(seed=seed, prompt=prompt + STYLE, width=768, height=1344, guidance=1.0,
-                             num_inference_steps=4, scheduler="flow_match_euler_discrete").image.save(path)
+                             num_inference_steps=4, scheduler="flow_match_euler_discrete").image.save(path.with_suffix(".part.png"))
+        path.with_suffix(".part.png").replace(path)
     del model
     import gc, mlx.core as mx
     gc.collect()
@@ -313,7 +319,7 @@ def render(episode_id):
             used.add(clip)
             plan.append(("clip", clip))
         else:
-            plan.append(("image", work / f"s{i:02}.png"))
+            plan.append(("image", work / f"s{i:02}-{tag(vis['prompt'])}.png"))
     make_images([(scenes[i]["visual"]["prompt"], path, day * 100 + i) for i, (kind, path) in enumerate(plan) if kind == "image"])
 
     print("audio", flush=True)

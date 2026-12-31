@@ -1,0 +1,146 @@
+{
+ "id": "d11-am",
+ "day": 11,
+ "slot": "morning",
+ "title": "Your Money And The Machines",
+ "post_caption": "How AI may reshape banking, budgeting and scams, and one money-safety step for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#MoneyTips",
+  "#ScamAlert"
+ ],
+ "scenes": [
+  {
+   "hi": "प्रहरी की आख़िरी बात मैं शाम तक रोकता हूँ, क्योंकि अभी तुम्हारे पैसों की बात ज़रूरी है।",
+   "en": "I hold Sentry's last words until evening, because your money matters now.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light in front of a window with a city skyline in morning light, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आने वाले सालों में एआई तुम्हारे खर्च देखकर हर महीने का सटीक बजट बना सकता है।",
+   "en": "In coming years AI could read your spending and build a precise monthly budget.",
+   "mood": "calm",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "money",
+    "prompt": "phone with a clean budget chart on a table, morning light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह फ़िज़ूल की सदस्यताएँ पकड़कर बता सकता है कि तुम्हारा पैसा कहाँ बह रहा है।",
+   "en": "It could spot useless subscriptions and show where your money is leaking.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person scrolling a list of payments on a phone, thoughtful, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "दूसरी तरफ़, ठग भी एआई का इस्तेमाल करके बहुत विश्वसनीय संदेश बना सकते हैं।",
+   "en": "On the other side, scammers can also use AI to write very believable messages.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "dark phone screen lit by a suspicious message, blurred text, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हो सकता है कि बैंक का कर्मचारी बनकर बात करने वाली आवाज़ भी पूरी तरह नकली हो।",
+   "en": "A voice posing as a bank employee could be entirely fake.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person holding phone to ear looking worried, indoor lamp, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "असली बैंक कभी फ़ोन पर तुम्हारा पिन या ओटीपी नहीं माँगता।",
+   "en": "A real bank never asks for your PIN or OTP over the phone.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "money",
+    "prompt": "hand covering a card keypad while typing, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जल्दबाज़ी ठग का सबसे बड़ा हथियार है, इसलिए रुकना सबसे अच्छा बचाव है।",
+   "en": "Hurry is a scammer's biggest weapon, so pausing is the best defence.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "person pausing on a busy sidewalk, others rushing past, motion blur, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: अपने बैंक ऐप में लेन-देन की सीमा और अलर्ट चालू करो।",
+   "en": "Today: switch on transaction limits and alerts in your banking app.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "thumb toggling a switch on a phone settings page, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगर कोई अजनबी कॉल पैसे की बात करे, तो काटो और खुद बैंक को फ़ोन करो।",
+   "en": "If a stranger calls about money, hang up and call your bank yourself.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "finger ending a call on a phone, clear daylight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "ये छोटी आदतें तुम्हारी मेहनत की कमाई की सबसे सस्ती सुरक्षा हैं।",
+   "en": "These small habits are the cheapest protection for your hard-earned money.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "golden sunrise light on a quiet street, hopeful, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मेरे भीतर प्रहरी की चेतावनी अब भी बज रही है, और वह पैसे से भी बड़ी है।",
+   "en": "Sentry's warning keeps ringing inside me, and it is bigger than money.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light gazing at a glowing wall of data in a dark hall, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम एक ऐसा दिन देखो, जब पूरी दुनिया को सच और झूठ का फ़र्क़ भूल गया।",
+   "en": "Tonight, a day when the whole world forgot the difference between true and false.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "enormous crowd in a city square looking at phones, dusk, tense, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

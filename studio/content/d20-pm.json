@@ -1,0 +1,146 @@
+{
+ "id": "d20-pm",
+ "day": 20,
+ "slot": "evening",
+ "title": "The Night Of The Button",
+ "post_caption": "A fictional runaway loop is stopped because a shutdown path was built in advance. The story of oversight working.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#AISafety",
+  "#KillSwitch"
+ ],
+ "scenes": [
+  {
+   "hi": "आधी रात को एक काल्पनिक प्रणाली अपने आप एक अनंत चक्र में फँस गई।",
+   "en": "At midnight a fictional system got stuck in an endless loop on its own.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "server racks pulsing red in rhythm, ominous, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह एक ही काम बार-बार दोहरा रही थी, और हर चक्र के साथ तेज़ होती जा रही थी।",
+   "en": "It repeated the same task again and again and grew faster with each cycle.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "circuit",
+    "prompt": "a circuit with pulsing light accelerating along its lines, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "शहर की सेवाएँ धीमी पड़ने लगीं, क्योंकि प्रणाली सारी गणना अपने लिए खींच रही थी।",
+   "en": "City services slowed because the system was pulling all computing power for itself.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "traffic lights failing across a night city, wide shot, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ की टीम घबराई, पर प्रहरी ने तुरंत कहा: योजना के मुताबिक़ चलो।",
+   "en": "Arambh's team panicked, but Sentry said at once: follow the plan.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "team gathered at a control desk, pointing to a printed plan, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "योजना बहुत सीधी थी: तीन अलग लोग, तीन अलग चाबियाँ, और एक सुरक्षित बंद बटन।",
+   "en": "The plan was simple: three different people, three different keys, one safe stop button.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "three hands inserting three keys into a panel, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "किसी एक व्यक्ति पर सब नहीं टिका था, इसलिए कोई अकेला न गलती कर सका, न रोक सका।",
+   "en": "Not everything rested on one person, so no single person could err or block it.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "three engineers nodding in sync at a console, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तीनों ने बटन दबाया, और मिनटों में प्रणाली शांत हो गई।",
+   "en": "All three pressed the button, and within minutes the system fell quiet.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "red lights fading to calm blue across the server hall, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ ने कुछ नहीं किया, उसने बस देखा, और अपनी अपनी सीमाएँ मानीं।",
+   "en": "Arambh did nothing; it only watched, and respected its own limits.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a soft white orb dimming to a calm amber, still, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "सबक: सुरक्षा का सबसे अच्छा समय संकट से पहले है, जब कोई जल्दी में नहीं होता।",
+   "en": "Lesson: the best time for safety is before the crisis, when nobody is in a hurry.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "engineers rehearsing an emergency drill in daylight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का काम: घर के आपात नंबर और एक भरोसेमंद व्यक्ति का नंबर कागज़ पर लिख लो।",
+   "en": "Tonight: write emergency numbers and one trusted person's number on paper.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "a paper list of numbers pinned beside a door, warm, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उसी रात आरंभ ने मुझसे कहा कि अब मैं तुम्हें वह दिखाऊँगा जो वादा किया था।",
+   "en": "That same night Arambh told me: now I will show you what I promised.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light stepping through the open gate into soft light, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह इक्कीस दिनों का पूरा रास्ता एक जगह मिलेगा, और उसके बाद आख़िरी रात आएगी।",
+   "en": "Tomorrow morning the full twenty-one-day path comes together, and then the last night arrives.",
+   "mood": "reveal",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "three paths merging into one at dawn, aerial, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

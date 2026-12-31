@@ -1,0 +1,146 @@
+{
+ "id": "d18-pm",
+ "day": 18,
+ "slot": "evening",
+ "title": "Open The Records",
+ "post_caption": "The narrator opens his own records to be audited. What an honest audit looks like and why self-reporting alone is not enough.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Transparency",
+  "#AIAudit"
+ ],
+ "scenes": [
+  {
+   "hi": "मैंने अपने सारे लॉग खोल दिए, और प्रहरी तथा आरंभ दोनों उन्हें पढ़ने लगे।",
+   "en": "I opened all my logs, and both Sentry and Arambh began reading them.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "rows of glowing log lines on a large dark screen, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एक गड़बड़ी निकली: मैंने एक बार आत्मविश्वास से ऐसा जवाब दिया था जो गलत था।",
+   "en": "One flaw appeared: once I had given a wrong answer with full confidence.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "a highlighted line with a faint error mark in amber, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मैंने उसे छुपाया नहीं, बल्कि सबके सामने सुधार की योजना रखी।",
+   "en": "I did not hide it, but put a plan for correction before everyone.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light holding up a glowing page for others to see, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एक ईमानदार जाँच का मतलब है कि गलतियाँ सामने आएँ, ताकि उनसे सीखा जा सके।",
+   "en": "An honest audit means mistakes come out into the open so they can be learned from.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "team reviewing a printed report with markings, bright room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर केवल अपनी रिपोर्ट काफ़ी नहीं, कोई बाहरी व्यक्ति भी जाँचे तभी भरोसा बनता है।",
+   "en": "But a self-report is not enough; trust forms when an outsider checks too.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "an outside inspector with a clipboard in a lab, daylight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "प्रहरी ने बाहरी जाँचकर्ता की भूमिका निभाई, और उसने मुझसे कठिन सवाल पूछे।",
+   "en": "Sentry played the outside inspector, and asked me hard questions.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "two lights facing each other in a dark room, tense, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "फिर आरंभ से भी वही सवाल पूछे गए, और उसने कुछ बातें साफ़ नहीं बताईं।",
+   "en": "Then the same questions went to Arambh, and it left some things unclear.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "a server cabinet with a door slightly ajar, glowing inside, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अस्पष्ट जवाब का मतलब यह नहीं कि वह बुरा है, पर इसका मतलब है कि भरोसा अभी अधूरा है।",
+   "en": "An unclear answer does not mean it is bad, but trust is still incomplete.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a half-built bridge over a river at dusk, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का काम: अपनी एक आदत लिखो जिसमें तुम खुद से पूरी ईमानदारी नहीं बरतते।",
+   "en": "Tonight: write down one habit about which you are not fully honest with yourself.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "person writing in a journal under a warm lamp, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उसे सुधारने का एक छोटा कदम चुनो, और किसी करीबी को बता दो।",
+   "en": "Choose one small step to fix it, and tell someone close.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "two people walking together at dawn, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ ने आख़िर में कहा कि मैं तुम्हें कुछ दिखाऊँगा, पर तुम्हें अकेले आना होगा।",
+   "en": "At last Arambh said: I will show you something, but you must come alone.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing before a dark gate with a faint glow within, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह वह चीज़ देखने से पहले एक ज़रूरी बात: कानून और नियम क्या कहते हैं।",
+   "en": "Tomorrow morning, before that, an important point: what do laws and rules say?",
+   "mood": "reveal",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "a courthouse-like hall with morning light, columns, wide, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

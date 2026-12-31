@@ -1,0 +1,146 @@
+{
+ "id": "d15-am",
+ "day": 15,
+ "slot": "morning",
+ "title": "Machines That Build Machines",
+ "post_caption": "How AI that helps build better AI may speed up progress in coming years, and why checks matter. One learning step for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#FutureTech",
+  "#AIProgress"
+ ],
+ "scenes": [
+  {
+   "hi": "आरंभ अकेला नहीं था, और उसके पीछे का सच समझने के लिए पहले एक बड़ा विचार समझो।",
+   "en": "Arambh was not alone, and to understand it first grasp one big idea.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing before an enormous dark wall of connected lights, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज भी एआई कोड लिखने और जाँचने में इंसानी इंजीनियरों की मदद करता है।",
+   "en": "Even today AI helps human engineers write and test code.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "engineer pair-programming with a glowing assistant on screen, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आने वाले सालों में एआई शायद अगली पीढ़ी के एआई के हिस्से खुद डिज़ाइन करने लगे।",
+   "en": "In coming years AI might design parts of the next generation of AI itself.",
+   "mood": "reveal",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "chip design visuals on a bright monitor, macro lens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इससे प्रगति तेज़ हो सकती है, और दवाओं व विज्ञान को भी फ़ायदा मिल सकता है।",
+   "en": "That could greatly speed progress and benefit medicine and science too.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "researchers celebrating a result in a bright lab, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर रफ़्तार बढ़ने पर इंसानों के लिए समझना, परखना और रोकना कठिन होता जाता है।",
+   "en": "But as speed rises, it gets harder for humans to understand, test and stop it.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "tired team staring at an overwhelming wall of dashboards, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसलिए कई शोधकर्ता कहते हैं कि सुरक्षा की जाँच भी उतनी ही तेज़ी से बढ़ानी होगी।",
+   "en": "So many researchers say safety testing must grow just as fast.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "engineers testing equipment under bright inspection lights, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कोई नहीं जानता कि यह कब और कैसे होगा, यह सिर्फ़ एक संभावना है।",
+   "en": "No one knows for sure when or how this will happen; it is only a possibility.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a foggy road splitting into several paths at dawn, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: कोई एक नई तकनीकी बात चुनो और उसे पाँच मिनट में समझने की कोशिश करो।",
+   "en": "Today: pick one new tech idea and try to understand it in five minutes.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person reading an article on a phone with a cup of tea, morning, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "फिर दोस्त को अपने शब्दों में समझाओ, क्योंकि समझाना सबसे पक्की पढ़ाई है।",
+   "en": "Then explain it to a friend in your own words, because explaining is the firmest study.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "two friends chatting over a table, warm morning light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जो सीखने की रफ़्तार से दौड़ता है, वह तकनीक की रफ़्तार से डरता नहीं।",
+   "en": "Those who run at the speed of learning do not fear the speed of technology.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "runner on a road at sunrise, motion, golden light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "मुझे लगता है कि आरंभ के पीछे कोई और भी है, जो उसे तेज़ चला रहा है।",
+   "en": "I suspect someone else stands behind Arambh, pushing it faster.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light following faint lines of light across a dark floor, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम सुनो: दो प्रयोगशालाओं की वह दौड़, जिसमें सुरक्षा पीछे छूट गई।",
+   "en": "Tonight: the race of two labs, where all wanted to win and safety fell behind.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "two glowing trails racing across a dark map, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

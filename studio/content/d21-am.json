@@ -1,0 +1,145 @@
+{
+ "id": "d21-am",
+ "day": 21,
+ "slot": "morning",
+ "title": "Your 21-Day Map",
+ "post_caption": "A calm summary of three weeks: verify, protect, keep humans in charge, keep learning. One habit to continue every day.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#21Days",
+  "#Habits"
+ ],
+ "scenes": [
+  {
+   "hi": "इक्कीस दिन पूरे हो गए, और आज मैं तुम्हें पूरा नक्शा देता हूँ।",
+   "en": "Twenty-one days are complete, and today I give you the full map.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light unrolling a softly glowing map in morning light, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पहला हफ़्ता सिखाता है: असली और नकली में फ़र्क़ करो, और परिवार के साथ कोड शब्द रखो।",
+   "en": "Week one teaches: tell real from fake, and keep a code word with family.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "family sharing a quiet moment at a table, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "दूसरा हफ़्ता: चेतावनियों को चुप मत करो, गलतियाँ छुपाओ मत, और निगरानी रखो।",
+   "en": "Week two: do not silence warnings, do not hide mistakes, and keep watch.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "a calm team reviewing a dashboard with clear alerts, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तीसरा हफ़्ता: नियम बनाओ, डेटा सँभालो, और सीखने की रफ़्तार तेज़ रखो।",
+   "en": "Week three: make rules, protect data, and keep your learning fast.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "students and teachers learning around a table, bright, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इन तीनों हफ़्तों का सार एक वाक्य में: तकनीक को ताक़त दो, पर चाबी अपने पास रखो।",
+   "en": "In one sentence: give technology power, but keep the key with you.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a hand holding a glowing key before a bright doorway, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जिसमें जाँच, ईमानदारी और इंसानी नियंत्रण हो, वह भविष्य ज़्यादा अच्छा बन सकता है।",
+   "en": "A future with checks, honesty and human control could become much better.",
+   "mood": "calm",
+   "label": "IN YOUR HANDS",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "a bright city on the horizon at sunrise, hopeful, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "और जहाँ लापरवाही, जल्दबाज़ी और छुपाव हो, वहाँ खतरे के रास्ते खुल सकते हैं।",
+   "en": "And where there is carelessness, haste and secrecy, paths of danger can open.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "a dark city district with scattered flickering lights, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: इक्कीस दिनों में जो एक आदत सबसे उपयोगी लगी, उसे रोज़ का नियम बनाओ।",
+   "en": "Today: take the habit that felt most useful and make it a daily rule.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "a habit tracker checked on a phone in sunlight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पूरे साल उसे रोज़ दोहराओ, क्योंकि बदलाव चुपचाप बड़े होते हैं।",
+   "en": "Repeat it daily across the year, because changes grow quietly large.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "tiny plant becoming a tree in a time-lapse feel, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर मेरी आख़िरी रात बाक़ी है, और उसमें तुम्हें एक असली सवाल का सामना करना है।",
+   "en": "But my final night remains, and in it you must face one real question.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing at the edge of a vast luminous field, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ और प्रहरी दोनों वहाँ होंगे, और वे तुमसे कुछ पूछेंगे।",
+   "en": "Arambh and Sentry will both be there, and they will ask you something.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "network",
+    "prompt": "two lights approaching a central point in dark space, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम आख़िरी रात: वह सवाल, जिसका जवाब सिर्फ़ तुम दे सकते हो।",
+   "en": "Tonight, the final night: the question only you can answer.",
+   "mood": "reveal",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "space",
+    "prompt": "a lone lit window in a dark nebula, awe, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

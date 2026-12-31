@@ -119,6 +119,47 @@ class T(unittest.TestCase):
             daily.publish_episode(ep, self.v, {}, self.s, ig=daily.Instagram("u", "t", h=fake))
         self.assertEqual(daily.pick("morning", self.s)["id"], "d02-am")
 
+    def test_slot_key(self):
+        from datetime import datetime
+        self.assertEqual(daily.slot_key("evening", datetime(2027, 1, 2, 7)), "2027-01-01-evening")
+        self.assertEqual(daily.slot_key("morning", datetime(2027, 1, 2, 12)), "2027-01-02-morning")
+
+    def test_one_reel_per_slot_per_day(self):
+        env = {"PUBLISH": "on", "IG_USER_ID": "a", "IG_ACCESS_TOKEN": "b"}
+        (self.d / "out").mkdir()
+        for i in (1, 2):
+            (self.d / "out" / f"d0{i}-am.mp4").write_bytes(b"x")
+        posted = []
+        def publish(ep, video, env, state):
+            posted.append(ep["id"])
+            state["uncertain"][ep["id"]] = {}
+            daily.save_state(state)
+            raise daily.Fatal("unknown outcome")
+        with mock.patch.multiple(daily, OUT=self.d / "out", WORK=self.d, load_env=lambda: env,
+                                 publish_episode=publish, notify=lambda t: None):
+            daily.main(["morning"])
+            daily.main(["morning"])      # the retry must not move on to a second episode
+        self.assertEqual(posted, ["d01-am"])
+
+    def test_rejected_publish_can_be_retried(self):
+        def fake(method, url, **kw):
+            if "media_publish" in url:
+                raise daily.Rejected("HTTP 400")
+            return fake_ok(method, url, **kw)
+        ep = daily.episodes("morning")[0]
+        with self.assertRaises(daily.Rejected):
+            daily.publish_episode(ep, self.v, {}, self.s, ig=daily.Instagram("u", "t", h=fake))
+        self.assertEqual((self.s["uncertain"], self.s["pending"]), ({}, {}))
+
+    def test_new_day_leaves_half_posted_episode(self):
+        self.s["posted"]["d01-am"] = {}
+        self.assertEqual(daily.pick("morning", self.s, ("ig", "fb"), fresh=True)["id"], "d02-am")
+
+    def test_busy_ignores_shells_that_only_mention_a_build(self):
+        listing = ("1 /bin/zsh -c pgrep -fl 'vitest|next build'\n2 node x/cli.js playwright test-server\n"
+                   "3 node node_modules/.bin/next build\n")
+        self.assertEqual(daily.busy(listing), ["3 node node_modules/.bin/next build"])
+
     def test_lock_exclusive(self):
         with daily.lock(self.d / "l"):
             with self.assertRaises(daily.Fatal):

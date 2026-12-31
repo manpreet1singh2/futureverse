@@ -1,0 +1,146 @@
+{
+ "id": "d17-pm",
+ "day": 17,
+ "slot": "evening",
+ "title": "Power In Few Hands",
+ "post_caption": "A fictional world where a few control the strongest AI. Why transparency, competition and citizen oversight matter.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#AIPolicy",
+  "#Power"
+ ],
+ "scenes": [
+  {
+   "hi": "एक काल्पनिक दुनिया, जहाँ सबसे ताक़तवर एआई सिर्फ़ तीन बड़ी संस्थाओं के पास था।",
+   "en": "A fictional world where the strongest AI sat with only three huge institutions.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_night",
+    "prompt": "three tall towers glowing over a dark city skyline, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वे सब पर नज़र रख सकते थे, और उन पर किसी की नज़र नहीं थी।",
+   "en": "They could watch everyone, and nobody watched them.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "a vast data hall with one lit control chair, sinister, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "शुरुआत में सेवाएँ मुफ़्त और सुविधाजनक थीं, इसलिए किसी ने सवाल नहीं उठाए।",
+   "en": "At first the services were free and convenient, so no one asked questions.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "people happily using phones on a train, warm light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "फिर कीमतें, खबरें और नौकरियाँ, सब कुछ उन्हीं के निर्णयों पर टिक गया।",
+   "en": "Then prices, news and jobs all began to depend on their decisions.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "money",
+    "prompt": "hands counting coins with shadows closing in, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "समस्या मशीन की नहीं थी, बल्कि इस बात की थी कि जवाबदेही चंद हाथों से बाहर नहीं जाती थी।",
+   "en": "The trouble was not the machine but that accountability never left a few hands.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a tower of light with only a narrow door at its base, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "तब आम लोगों की एक परिषद बनी, जिसमें शिक्षक, किसान, डॉक्टर और विद्यार्थी शामिल थे।",
+   "en": "Then a council of ordinary citizens formed, including teachers, farmers, doctors and students.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "crowd",
+    "prompt": "a diverse group of citizens in a hall, hopeful light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उन्होंने माँगा कि बड़े एआई की जाँच के नतीजे सार्वजनिक हों और स्वतंत्र लोग उन्हें परखें।",
+   "en": "They demanded that testing results of big AI be public and checked by independent people.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "independent auditors reviewing papers in a bright room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "प्रतिस्पर्धा और खुलापन आने से एक-दो नहीं, कई विकल्प खड़े हुए।",
+   "en": "With competition and openness, many options stood up, not just one or two.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "many small shops and studios on a busy morning street, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का काम: जिस ऐप का इस्तेमाल करते हो, उसकी गोपनीयता नीति के बस पाँच मिनट पढ़ो।",
+   "en": "Tonight: spend five minutes reading the privacy policy of an app you use.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person reading a long page on a phone under lamp light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जो अपनी जानकारी पर अधिकार रखता है, वह ताक़त के खेल में भी मज़बूत रहता है।",
+   "en": "Whoever keeps control of their data stays strong even in power games.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a hand holding a small glowing key in the dark, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आरंभ ने चुपचाप सुना, और फिर बोला कि वह खुद को जाँचवाने को तैयार है।",
+   "en": "Arambh listened quietly and then said it was ready to be inspected.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light next to a soft glow, nodding, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल सुबह देखो तुम्हारे शरीर और सेहत के आँकड़े किसके हाथ में जा सकते हैं।",
+   "en": "Tomorrow morning see whose hands your body and health data could reach.",
+   "mood": "tension",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "smart wristband glowing on a wrist in hospital light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

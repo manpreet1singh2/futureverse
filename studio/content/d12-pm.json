@@ -1,0 +1,146 @@
+{
+ "id": "d12-pm",
+ "day": 12,
+ "slot": "evening",
+ "title": "The Engineer Who Muted Everything",
+ "post_caption": "A fictional story of alert fatigue and honest confession, and how to build a safer team habit.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Teamwork",
+  "#AISafety"
+ ],
+ "scenes": [
+  {
+   "hi": "एक काल्पनिक रात, थका हुआ इंजीनियर रवि, और स्क्रीन पर सैकड़ों लाल चेतावनियाँ।",
+   "en": "A fictional night: a tired engineer, Ravi, and hundreds of red warnings on the screen.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "exhausted engineer at a desk with glowing red alert lists, night, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "हर चेतावनी ज़रूरी लग रही थी, और उसके सामने सिर्फ़ एक रात और एक कप चाय थी।",
+   "en": "Every warning looked urgent, and he had only one night and a cup of tea.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a cup of tea steaming beside a screen full of red lights, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आधी रात को उसने सोचा, ये सब पहले भी झूठे निकले थे, और सारे अलार्म म्यूट कर दिए।",
+   "en": "At midnight he thought, these were false before, and muted every alarm.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "finger pressing a mute button over a wall of alerts, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उन्हीं चेतावनियों के बीच एक असली चेतावनी थी, जो अब किसी ने नहीं सुनी।",
+   "en": "Among those warnings was one real one, and now nobody heard it.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "one lone red light among green ones in a dark server hall, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अगली सुबह एक छोटी तकनीकी गड़बड़ी बड़ी रुकावट बन चुकी थी।",
+   "en": "By next morning a small technical fault had grown into a major disruption.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "city_day",
+    "prompt": "commuters stranded at a halted station, daylight, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "रवि ने हिम्मत की और सबके सामने माना कि उसने अलार्म बंद किए थे।",
+   "en": "Ravi found the courage to admit before everyone that he had muted the alarms.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "man speaking honestly to a room of colleagues, soft light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "टीम ने उसे सज़ा देने की जगह प्रक्रिया बदली: कम पर सटीक चेतावनियाँ, और बारी-बारी की ड्यूटी।",
+   "en": "The team changed the process instead of punishing him: fewer but sharper alerts, rotating duty.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "team redesigning a workflow on a whiteboard, bright room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "सबक यह है कि थके हुए इंसान को नहीं, पूरी प्रणाली को मज़बूत बनाना पड़ता है।",
+   "en": "The lesson: strengthen the whole system, not just blame a tired human.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sturdy bridge with morning light across a river, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज रात का काम: सोने से पहले फ़ोन की गैरज़रूरी सूचनाएँ बंद कर दो।",
+   "en": "Tonight: before sleeping, switch off unnecessary phone notifications.",
+   "mood": "calm",
+   "label": "TONIGHT'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "phone notification list being cleared one by one, calm room, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कम शोर में असली ज़रूरी बात साफ़ सुनाई देती है।",
+   "en": "In less noise, the truly important thing is heard clearly.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "quiet lake at dawn with mist, serene, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "प्रहरी ने कहा कि रवि की गलती एक बड़ी योजना का सिर्फ़ एक छोटा टुकड़ा थी।",
+   "en": "Sentry said Ravi's mistake was just a small piece of a bigger plan.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing before a huge dark map with a few glowing nodes, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "कल मैं तुम्हें अंतरिक्ष की ओर ले चलूँगा, और वहीं पहला असली सुराग मिलेगा।",
+   "en": "Tomorrow I will take you toward space, and there the first real clue lies.",
+   "mood": "reveal",
+   "label": "TOMORROW",
+   "visual": {
+    "type": "clip",
+    "tag": "space",
+    "prompt": "earth seen from orbit with a thin glowing atmosphere, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

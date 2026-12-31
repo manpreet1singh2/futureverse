@@ -2,11 +2,11 @@
  "id": "d01-am",
  "day": 1,
  "slot": "morning",
- "title": "Your First Day of 2027",
- "post_caption": "Tomorrow is 2027, and AI can already be your free planner. Here is one simple step to start the year.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
+ "title": "Meet Tomorrow's AI",
+ "post_caption": "The future starts today, and AI can already be your free planner. Here is one simple step to begin.\nThis video is AI-generated (voice, visuals and script). Predictions are possibilities, not facts.",
  "hashtags": [
   "#AI",
-  "#Future2027",
+  "#FutureTech",
   "#FutureVerse",
   "#AIGenerated",
   "#Technology",
@@ -14,8 +14,8 @@
  ],
  "scenes": [
   {
-   "hi": "आज रात बारह बजते ही नया साल शुरू होगा, और मैं तुम्हें आने वाला कल दिखाने आया हूँ।",
-   "en": "At midnight a new year begins, and I have come to show you tomorrow.",
+   "hi": "हर नया दिन एक नया कल लेकर आता है, और मैं तुम्हें आने वाला कल दिखाने आया हूँ।",
+   "en": "Every new day brings a new tomorrow, and I have come to show you tomorrow.",
    "mood": "tension",
    "label": "TOMORROW",
    "visual": {
@@ -45,10 +45,10 @@
    }
   },
   {
-   "hi": "पहले अच्छी बात: कल सुबह से तुम्हारी जेब में ऐसा सहायक हो सकता है जो कभी थकता नहीं।",
-   "en": "First the good news: from tomorrow morning you could carry a helper that never gets tired.",
+   "hi": "पहले अच्छी बात: बहुत जल्द तुम्हारी जेब में ऐसा सहायक हो सकता है जो कभी थकता नहीं।",
+   "en": "First the good news: very soon you could carry a helper that never gets tired.",
    "mood": "calm",
-   "label": "2027",
+   "label": "SOON",
    "visual": {
     "type": "clip",
     "tag": "phone",

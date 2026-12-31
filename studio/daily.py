@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Twice-daily posting: `daily.py morning|evening [--dry]`. Publishes (Instagram Reel, then Facebook Page Reel) only when studio/.env has PUBLISH=on."""
-import fcntl, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import fcntl, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from contextlib import contextmanager
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 CONTENT, OUT, WORK = ROOT / "content", ROOT / "out", ROOT / "work"
 STATE, ENV = ROOT / "state.json", ROOT / ".env"
 SLOTS = {"morning": "am", "evening": "pm"}
+SLOT_HOUR = {"morning": 8, "evening": 19}
 API = "v26.0"
 ENV_KEYS = ("PUBLISH", "IG_USER_ID", "IG_ACCESS_TOKEN", "FB_PAGE_ID", "FB_PAGE_TOKEN")
 BUSY = r"next build|next-build|playwright test"
@@ -16,6 +17,10 @@ BUSY = r"next build|next-build|playwright test"
 
 class Fatal(Exception):
     pass
+
+
+class Rejected(Fatal):
+    """The server answered and said no (HTTP 4xx): nothing was published, so it is safe to try again."""
 
 
 def load_env(path=None):
@@ -58,11 +63,47 @@ def settled(state, ep_id, platform):
     return ep_id in d["posted"] or ep_id in d["uncertain"]
 
 
-def pick(slot, state, platforms=("ig",)):
+def pick(slot, state, platforms=("ig",), fresh=False):
+    """fresh: a new day. An episode that already went out somewhere is left behind, so one failing platform never stalls the series."""
     for e in episodes(slot):
-        if not all(settled(state, e["id"], p) for p in platforms):
+        done = [settled(state, e["id"], p) for p in platforms]
+        if not (all(done) or fresh and any(done)):
             return e
     return None
+
+
+def slot_key(slot, now=None):
+    """The day this run belongs to: a run before the slot's hour (missed while asleep) counts for the day before."""
+    now = now or datetime.now()
+    return f"{(now - timedelta(hours=SLOT_HOUR[slot])).date()}-{slot}"
+
+
+def notify(text):
+    """macOS notification, so a problem is seen without reading logs."""
+    try:
+        subprocess.run(["osascript", "-e", f"display notification {json.dumps(text[:200])} with title \"FutureVerse\""],
+                       capture_output=True, timeout=15)
+    except (OSError, subprocess.SubprocessError):
+        pass
+
+
+def ensure_video(ep):
+    video = OUT / f"{ep['id']}.mp4"
+    if not video.exists():
+        wait_idle()
+        print(f"Rendering {ep['id']} ...", flush=True)
+        render(ep["id"])
+        if not video.exists():
+            raise Fatal(f"render did not produce {video}")
+    return video
+
+
+def tidy(state, ep_id, days=7):
+    """Keeps the disk from filling: drops a posted episode's working files, and posted videos after a week."""
+    shutil.rmtree(WORK / ep_id, ignore_errors=True)
+    for f in OUT.glob("*.mp4"):
+        if f.stem in state["posted"] and time.time() - f.stat().st_mtime > days * 86400:
+            f.unlink()
 
 
 MAX_TAGS = 5  # Instagram allows up to 5 hashtags per post/Reel since Dec 2025
@@ -120,9 +161,16 @@ def lock(path=None):
         f.close()
 
 
-def busy():
-    r = subprocess.run(["pgrep", "-fl", BUSY], capture_output=True, text=True)
-    return [l for l in r.stdout.splitlines() if l.strip() and "pgrep" not in l]
+def busy(listing=None):
+    """Real build or test processes only. A shell or a search that merely mentions "next build" is not one."""
+    if listing is None:
+        listing = subprocess.run(["pgrep", "-fl", BUSY], capture_output=True, text=True).stdout
+    found = []
+    for line in listing.splitlines():
+        words = line.split()[1:]
+        if words and Path(words[0]).name not in ("sh", "bash", "zsh", "pgrep", "grep", "caffeinate") and "test-server" not in words:
+            found.append(line)
+    return found
 
 
 def wait_idle(tries=20, pause=60, sleep=time.sleep):
@@ -149,10 +197,14 @@ def http(method, url, headers=None, data=None, form=None, params=None, timeout=3
         with urllib.request.urlopen(req, timeout=timeout) as r:
             body = r.read()
     except urllib.error.HTTPError as e:
-        raise Fatal(f"HTTP {e.code} from {url.split('?')[0]}: {e.read()[:300]!r}")
+        kind = Rejected if 400 <= e.code < 500 else Fatal
+        raise kind(f"HTTP {e.code} from {url.split('?')[0]}: {e.read()[:300]!r}")
     except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
         raise Fatal(f"network error for {url.split('?')[0]}: {e}")
-    return json.loads(body or b"{}")
+    try:
+        return json.loads(body or b"{}")
+    except ValueError:
+        raise Fatal(f"unreadable reply from {url.split('?')[0]}")
 
 
 class Instagram:
@@ -166,13 +218,15 @@ class Instagram:
 
     def container(self, cap):
         return self.http("POST", f"{self.base}/{self.user}/media", headers=self._auth(), form={
-            "media_type": "REELS", "upload_type": "resumable", "caption": cap, "share_to_feed": "true"})["id"]
+            "media_type": "REELS", "upload_type": "resumable", "caption": cap, "share_to_feed": "true", "is_ai_generated": "true"})["id"]
 
     def send(self, box, video):
         data = Path(video).read_bytes()
-        self.http("POST", f"https://rupload.facebook.com/ig-api-upload/{API}/{box}", data=data, timeout=900, headers={
+        r = self.http("POST", f"https://rupload.facebook.com/ig-api-upload/{API}/{box}", data=data, timeout=900, headers={
             "Authorization": f"OAuth {self.token}", "offset": "0", "file_size": str(len(data)),
             "Content-Type": "application/octet-stream"})
+        if r.get("success") is False:
+            raise Fatal(f"Instagram upload failed: {r}")
 
     def wait_ready(self, box, tries=20, pause=15, sleep=time.sleep):
         for _ in range(tries):
@@ -204,8 +258,10 @@ class Facebook:
 
     def send(self, vid, video):
         data = Path(video).read_bytes()
-        self.http("POST", f"https://rupload.facebook.com/video-upload/{API}/{vid}", data=data, timeout=900, headers={
+        r = self.http("POST", f"https://rupload.facebook.com/video-upload/{API}/{vid}", data=data, timeout=900, headers={
             **self._auth(), "offset": "0", "file_size": str(len(data)), "Content-Type": "application/octet-stream"})
+        if r.get("success") is False:
+            raise Fatal(f"Facebook upload failed: {r}")
 
     def finish(self, vid, cap):
         r = self.http("POST", f"{self.base}/{self.page}/video_reels", headers=self._auth(), timeout=180, form={
@@ -237,6 +293,11 @@ def publish_episode(ep, video, env, state, ig=None, sleep=time.sleep):
     save_state(state)
     try:
         media = ig.publish(box)
+    except Rejected:
+        state["uncertain"].pop(ep["id"], None)
+        state["pending"].pop(ep["id"], None)
+        save_state(state)
+        raise
     except Exception:
         raise Fatal(f"publish of {ep['id']} had an unknown outcome; check Instagram, then edit state.json")
     state["uncertain"].pop(ep["id"], None)
@@ -263,6 +324,11 @@ def publish_facebook(ep, video, state, fb):
     save_state(state)
     try:
         fb.finish(vid, caption(ep))
+    except Rejected:
+        f["uncertain"].pop(ep["id"], None)
+        f["pending"].pop(ep["id"], None)
+        save_state(state)
+        raise
     except Exception:
         raise Fatal(f"Facebook publish of {ep['id']} had an unknown outcome; check the Page, then edit state.json")
     f["uncertain"].pop(ep["id"], None)
@@ -293,43 +359,60 @@ def main(argv):
         with lock():
             state = load_state()
             env = {**load_env(), **{k: v for k, v in os.environ.items() if k in ENV_KEYS}}
-            plats = platforms(env) if env.get("PUBLISH", "").lower() == "on" else ["ig"]
-            ep = pick(slot, state, plats or ["ig"])
-            if not ep:
-                print(f"No unposted {slot} episode left.")
-                return 0
-            video = OUT / f"{ep['id']}.mp4"
-            if not video.exists():
-                wait_idle()
-                print(f"Rendering {ep['id']} ...", flush=True)
-                render(ep["id"])
-                if not video.exists():
-                    raise Fatal(f"render did not produce {video}")
-            if env.get("PUBLISH", "").lower() != "on" or "--dry" in argv:
-                print(f"READY FOR REVIEW: {video}\nNot published (set PUBLISH=on in studio/.env to post).")
-                return 0
-            if not plats:
+            live = env.get("PUBLISH", "").lower() == "on" and "--dry" not in argv
+            plats = platforms(env) if live else []
+            if live and not plats:
                 raise Fatal("PUBLISH=on but no credentials in studio/.env (IG_USER_ID + IG_ACCESS_TOKEN and/or FB_PAGE_ID + FB_PAGE_TOKEN)")
+            key = slot_key(slot)
+            day = state.setdefault("days", {}).get(key, {})
+            if live and day.get("done"):
+                print(f"{key} is already posted.")
+                return 0
+            # a slot stays on one episode all day, so a retry can never publish a second Reel
+            ep = next((e for e in episodes(slot) if e["id"] == day.get("ep")), None) if live else None
+            ep = ep or pick(slot, state, plats or ["ig"], fresh=live)
+            if not ep:
+                raise Fatal(f"No unposted {slot} episode left. Add new ones to studio/content.")
+            video = ensure_video(ep)
+            if not live:
+                print(f"READY FOR REVIEW: {video}\nNot published (set PUBLISH=on in studio/.env to post).")
+                notify(f"{ep['id']} is ready but NOT posted: posting is switched off.")
+                return 0
+            state["days"][key] = {"ep": ep["id"]}
+            save_state(state)
             failed = False
             if "ig" in plats and not settled(state, ep["id"], "ig"):
                 try:
                     print(f"Instagram: posted {ep['id']}, media id {publish_episode(ep, video, env, state)}")
-                except Fatal as e:
+                except Exception as e:      # whatever goes wrong here, Facebook still gets its turn
                     failed = True
                     print(f"ERROR (Instagram): {e}", file=sys.stderr)
             if "fb" in plats and not settled(state, ep["id"], "fb"):
                 try:
                     fb = Facebook(env["FB_PAGE_ID"], env["FB_PAGE_TOKEN"])
                     print(f"Facebook: posted {ep['id']}, video id {publish_facebook(ep, video, state, fb)}")
-                except Fatal as e:
+                except Exception as e:
                     failed = True
                     print(f"ERROR (Facebook): {e}", file=sys.stderr)
-            return 1 if failed else 0
+            if failed:
+                notify(f"{ep['id']} did not post everywhere. See studio/work/{slot}.log")
+                return 1
+            state["days"][key]["done"] = True
+            save_state(state)
+            tidy(state, ep["id"])
+            following = pick(slot, state, plats, fresh=True)      # film the next one now, so it goes out on time
+            if following:
+                ensure_video(following)
+            else:
+                notify(f"That was the last {slot} episode. Add new ones.")
+            return 0
     except Fatal as e:
         print(f"ERROR: {e}", file=sys.stderr)
+        notify(str(e))
         return 1
     except subprocess.CalledProcessError as e:
         print(f"ERROR: render failed ({e.returncode})", file=sys.stderr)
+        notify(f"{slot} video failed to render; it will be tried again.")
         return 1
 
 

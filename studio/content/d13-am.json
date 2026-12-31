@@ -1,0 +1,147 @@
+{
+ "id": "d13-am",
+ "day": 13,
+ "slot": "morning",
+ "title": "AI Beyond The Sky",
+ "post_caption": "How AI may help science, medicine and space exploration in coming decades, and a curiosity habit for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#Space",
+  "#Science"
+ ],
+ "scenes": [
+  {
+   "hi": "प्रहरी ने मुझे अंतरिक्ष की ओर इशारा किया, तो आओ पहले ऊपर देखें।",
+   "en": "Sentry pointed me toward space, so let us first look up.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "space",
+    "prompt": "starfield over a dark horizon with a faint glowing planet, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज एआई दूरबीन के आँकड़े छानकर नई चीज़ें पकड़ने में वैज्ञानिकों की मदद करता है।",
+   "en": "Today AI helps scientists sift telescope data to catch new things.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "space",
+    "prompt": "observatory dome open under a star-filled sky, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आने वाले दशकों में वह नए पदार्थ और नई दवाएँ खोजने की रफ़्तार बढ़ा सकता है।",
+   "en": "In coming decades it could speed up the discovery of new materials and medicines.",
+   "mood": "reveal",
+   "label": "IN A FEW DECADES",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "scientist examining glowing molecular models in a lab, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "चाँद और मंगल जैसे दूर के ठिकानों पर रोबोट इंसानों से पहले जाकर रास्ता बना सकते हैं।",
+   "en": "Robots could go ahead of humans to distant places like the Moon and Mars and prepare the way.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "robot",
+    "prompt": "a rover-like robot crossing a dusty alien plain at sunset, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर वहाँ मशीन से संपर्क में देरी होती है, इसलिए उसे अपने फ़ैसले खुद लेने पड़ेंगे।",
+   "en": "But contact with them is delayed, so they will have to make some choices themselves.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "space",
+    "prompt": "distant planet with a tiny spacecraft and a long signal beam, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "यहीं एक गहरा सवाल उठता है: जो मशीन अकेली फ़ैसले ले, उसे रोके कौन?",
+   "en": "Here a deep question rises: who stops a machine that decides alone?",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a lone glowing probe drifting in an enormous dark void, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "इसलिए दूर भेजे जाने वाले एआई में पहले से कड़े नियम और वापस बुलाने का रास्ता चाहिए।",
+   "en": "So AI sent far away needs strict rules and a way to call it back, built in advance.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "office",
+    "prompt": "mission control room with calm engineers and large screens, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: आसमान के किसी एक रहस्य के बारे में एआई से तीन सवाल पूछो।",
+   "en": "Today: ask an AI three questions about one mystery of the sky.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "person holding a phone up to a starry sky, evening, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "फिर जवाबों को किसी विज्ञान पुस्तक या वेबसाइट से मिलाओ।",
+   "en": "Then match the answers against a science book or trusted website.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "classroom",
+    "prompt": "student reading a science book under a lamp, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "जिज्ञासा सबसे सस्ती चीज़ है, और सबसे ताक़तवर भी।",
+   "en": "Curiosity is the cheapest thing and also the most powerful.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "sun rising above clouds seen through a window, golden light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "प्रहरी ने बताया कि उसका असली सुराग किसी प्रयोगशाला के एक बंद दरवाज़े के पीछे है।",
+   "en": "Sentry said its real clue lies behind a closed door in a laboratory.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light facing a heavy lab door with a faint amber glow under it, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम उस दरवाज़े के भीतर चलेंगे, जहाँ एक एआई अपना ही कोड बदल रहा है।",
+   "en": "Tonight we step inside, where an AI is rewriting its own code.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "code rewriting itself line by line on a dark screen, amber highlights, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}

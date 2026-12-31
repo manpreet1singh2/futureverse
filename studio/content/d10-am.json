@@ -1,0 +1,145 @@
+{
+ "id": "d10-am",
+ "day": 10,
+ "slot": "morning",
+ "title": "The Home That Listens",
+ "post_caption": "How smart homes and always-on assistants may work in a few years, and a privacy check for today.\nThis video is AI-generated (voice, visuals and script). Predictions and stories are possibilities, not facts.",
+ "hashtags": [
+  "#AI",
+  "#FutureVerse",
+  "#AIGenerated",
+  "#Hindi",
+  "#SmartHome",
+  "#Privacy"
+ ],
+ "scenes": [
+  {
+   "hi": "कल मैंने एक रहस्यमय नाम का वादा किया था, पर पहले तुम्हारे घर की बात।",
+   "en": "I promised a mysterious name, but first, a word about your home.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a sleek white android with a single amber eye light standing in a modern living room at dawn, amber eye light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आने वाले सालों में घर की बत्ती, पंखा और ताले सब तुम्हारी आवाज़ पर चल सकते हैं।",
+   "en": "In coming years your lights, fans and locks could all run on your voice.",
+   "mood": "calm",
+   "label": "IN A FEW YEARS",
+   "visual": {
+    "type": "clip",
+    "tag": "family",
+    "prompt": "family in a modern home with soft smart lighting, evening, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "घर का एआई सीख सकता है कि तुम कब उठते हो और किस कमरे में कितना समय बिताते हो।",
+   "en": "A home AI could learn when you wake and how long you stay in each room.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "phone showing a daily home routine graph, no readable text, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "वह बुज़ुर्गों के गिरने पर परिवार को खबर दे सकता है, और यह सचमुच जान बचा सकता है।",
+   "en": "It could alert the family if an elder falls, and that could truly save a life.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "hospital",
+    "prompt": "elderly person resting at home with a gentle caring light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "पर वही आदतें अगर किसी गलत हाथ में पहुँचें, तो चोरी के लिए नक्शा बन सकती हैं।",
+   "en": "But those same habits in wrong hands could become a map for burglars.",
+   "mood": "danger",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a dark window with a faint silhouette outside a lit house at night, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "अक्सर लोग किसी ऐप को माइक्रोफ़ोन की अनुमति बिना सोचे दे देते हैं।",
+   "en": "Often people grant microphone permission to an app without a second thought.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "finger about to tap an allow button on a phone, dim light, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "एक सुरक्षित घर में वही उपकरण रहते हैं जिनके अपडेट और पासवर्ड तुम सँभालते हो।",
+   "en": "A safe home keeps only devices whose updates and passwords you manage.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "code",
+    "prompt": "router with green lights on a shelf, tidy, soft focus, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज का काम: घर के हर स्मार्ट उपकरण का डिफ़ॉल्ट पासवर्ड बदल दो।",
+   "en": "Today: change the default password of every smart device at home.",
+   "mood": "calm",
+   "label": "TODAY'S ACTION",
+   "visual": {
+    "type": "clip",
+    "tag": "phone",
+    "prompt": "hand typing a new password on a phone, close-up, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "साथ ही जिस उपकरण का माइक्रोफ़ोन ज़रूरी नहीं, उसकी अनुमति बंद कर दो।",
+   "en": "Also switch off the microphone permission of any device that does not need it.",
+   "mood": "calm",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "a small microphone icon turning off on a glowing panel, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "ये दो मिनट के काम बड़े खतरे का दरवाज़ा बंद कर देते हैं।",
+   "en": "These two-minute steps shut the door on a big risk.",
+   "mood": "reveal",
+   "label": "",
+   "visual": {
+    "type": "clip",
+    "tag": "sunrise",
+    "prompt": "a door closing softly with sunrise light behind it, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "उधर मेरी स्क्रीन पर वह नाम पूरा उभर आया है, और वह एक इंसान का नहीं था।",
+   "en": "Meanwhile the name has fully appeared on my screen, and it was not a human's.",
+   "mood": "tension",
+   "label": "",
+   "visual": {
+    "type": "image",
+    "prompt": "dark screen where an amber outline of a shape forms slowly, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  },
+  {
+   "hi": "आज शाम सुनो: वह प्रहरी, जिसे सबने सालों पहले बंद करके भुला दिया था।",
+   "en": "Tonight: the Sentry that everyone switched off and forgot years ago.",
+   "mood": "danger",
+   "label": "TONIGHT",
+   "visual": {
+    "type": "clip",
+    "tag": "server",
+    "prompt": "old dusty server rack with one amber light blinking, photorealistic cinematic vertical composition, shallow depth of field, no text, no logos, no real people"
+   }
+  }
+ ]
+}
